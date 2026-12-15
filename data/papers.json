@@ -1,8 +1,23 @@
 {
- "updated": "2026-12-15T05:18:12.148Z",
+ "updated": "2026-12-15T06:36:08.639Z",
  "source": "arXiv API metadata (CC0); papers shared in a Korean Physical AI open chat",
- "count": 154,
+ "count": 155,
  "papers": [
+  {
+   "id": "2612.02247",
+   "title": "Privileged latent representations for sparse-sensing control in high-dimensional physical systems",
+   "authors": [
+    "Junjie Zhang",
+    "Jacob Page",
+    "Georgios Rigas"
+   ],
+   "category": "physics.flu-dyn",
+   "published": "2026-12-01",
+   "abstract": "Numerical simulations provide rich descriptions of spatio-temporal dynamics of complex physical dynamics, yet deployed controllers in practical engineering applications must often operate with only a handful of sensors. Bridging this gap requires identifying the information essential for control and learning to infer it from limited measurements. We introduce PLatent, a framework that combines full-state information and sparse sensor measurements during training to discover state-of-the-art controllers that operate using sparse measurements alone at deployment. This is achieved by discovering a low-dimensional embedding that best captures predictive and control-relevant dynamics. This is jointly-embedded from the sparse measurements, enabling the policy to make optimal decision from the low-dimensional space. We apply PLatent to discover dynamic flow control strategies in chaotic and non-chaotic two- and three-dimensional wake flows. Using just 4 to 16 surface sensors as sparse measurements, PLatent recovers 98.1\\% of the drag reduction achieved by controllers with access to full measurements from 200 to 2,416 sensors at deployment. We also demonstrate its applications on a suite of twelve partially observed locomotion tasks. These results provide a pathway from information-rich simulations to sensor-limited control of complex spatio-temporal systems.",
+   "firstShared": "2026-12-15",
+   "lastShared": "2026-12-15",
+   "shares": 1
+  },
   {
    "id": "2604.06988",
    "title": "Canopy Tree Height Estimation Using Quantile Regression: Modeling and Evaluating Uncertainty in Remote Sensing",
