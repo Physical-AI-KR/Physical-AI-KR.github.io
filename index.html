@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Physical AI 논문 아카이브</title>
-<meta name="description" content="한국 Physical AI 커뮤니티 오픈채팅에 공유된 arXiv 논문을 모아둔 곳. 논문 155편, 매일 갱신.">
+<meta name="description" content="한국 Physical AI 커뮤니티 오픈채팅에 공유된 arXiv 논문을 모아둔 곳. 논문 156편, 매일 갱신.">
 <style>
   * { box-sizing: border-box; }
   body { margin: 0; background: #f7f6f2; color: #1d1d1f; font: 15px/1.55 -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", "Segoe UI", sans-serif; }
@@ -45,13 +45,13 @@
 <header><div class="in">
   <h1>Physical AI 논문 아카이브</h1>
   <p>한국 Physical AI 커뮤니티 오픈채팅에 공유된 arXiv 논문을 모아둔 곳</p>
-  <p class="stats">논문 155편 · 2026-04-28부터 · 마지막 갱신 2026-12-15 15:36 (KST)</p>
+  <p class="stats">논문 156편 · 2026-04-28부터 · 마지막 갱신 2026-12-16 23:39 (KST)</p>
 </div></header>
 <div class="bar"><div class="in">
   <input id="q" type="search" placeholder="제목, 저자, 초록, arXiv ID로 찾기" autocomplete="off">
   <button class="chip on" data-cat="">전체</button>
   <button class="chip v" data-cat="@video">▶ 영상 있음 24</button>
-  <button class="chip" data-cat="cs.RO">로보틱스 86</button>
+  <button class="chip" data-cat="cs.RO">로보틱스 87</button>
   <button class="chip" data-cat="cs.CV">컴퓨터 비전 38</button>
   <button class="chip" data-cat="cs.LG">머신러닝 17</button>
   <button class="chip" data-cat="cs.AI">AI 5</button>
@@ -59,7 +59,16 @@
   <button class="chip" data-cat="eess.SY">제어 2</button>
 </div></div>
 <main>
-<section data-month="2026-12"><h2>2026년 12월 <span class="n">4</span>편</h2>
+<section data-month="2026-12"><h2>2026년 12월 <span class="n">5</span>편</h2>
+<article class="paper" data-cat="cs.RO" data-video="" data-authors="Menghao Yin, Jiaju Yin, Ke Zhang, Kangye Ji, Zhenhui Zhang, Taoguang Dai, Xiyue Dong, Renjing Xu">
+  <h3><a href="https://arxiv.org/abs/2612.22331" target="_blank" rel="noopener">Drift-JEPA: Drift-Aware Joint-Embedding Predictive World Models for Long-Horizon Visual Planning</a></h3>
+  <p class="meta"><span class="id">2612.22331</span><span class="cat">cs.RO</span><span>Menghao Yin, Jiaju Yin, Ke Zhang 외 5명</span></p>
+  <p class="meta2">arXiv 발표 2026-12-14 · 방에 공유 2026-12-16
+    · <a href="https://arxiv.org/pdf/2612.22331" target="_blank" rel="noopener">PDF</a>
+    · <a href="https://huggingface.co/papers/2612.22331" target="_blank" rel="noopener">HF</a>
+    · <a href="https://www.alphaxiv.org/abs/2612.22331" target="_blank" rel="noopener">alphaXiv</a></p>
+  <details><summary>초록</summary><p class="abs">Action-conditioned latent world models enable visual planning without pixel reconstruction, but their long-horizon predictions suffer from a mismatch between training and autoregressive inference. The predictor is trained on clean encoder features and must then consume its own increasingly drifted predictions during planning. This mismatch causes errors to accumulate throughout autoregressive rollouts, preventing accurate prediction of distant future states. To address this problem, we present Drift-JEPA, a drift-aware latent world model for robust long-horizon prediction. Drift-JEPA combines a drift experience pool that captures model-specific self-conditioning drift with a drift risk estimator that identifies state-dependent vulnerabilities from the current context and actions. The recovery training built on these two components further teaches the predictor to forecast future states from observations affected by autoregressive drift, thereby reducing cumulative error during long-horizon autoregressive inference and improving future-prediction accuracy. As a result, Drift-JEPA substantially improves inference-time planning success across six goal-conditioned navigation and manipulation tasks while retaining the same planner and adding no inference-time module.</p></details>
+</article>
 <article class="paper" data-cat="physics.flu-dyn" data-video="" data-authors="Junjie Zhang, Jacob Page, Georgios Rigas">
   <h3><a href="https://arxiv.org/abs/2612.02247" target="_blank" rel="noopener">Privileged latent representations for sparse-sensing control in high-dimensional physical systems</a></h3>
   <p class="meta"><span class="id">2612.02247</span><span class="cat">physics.flu-dyn</span><span>Junjie Zhang, Jacob Page, Georgios Rigas</span></p>
