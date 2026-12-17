@@ -10,7 +10,13 @@
   body { margin: 0; background: #f7f6f2; color: #1d1d1f; font: 15px/1.55 -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", "Segoe UI", sans-serif; }
   a { color: #1a4fa0; }
   header { background: #16213a; color: #f4f4f4; padding: 28px 20px 22px; }
-  header .in, main, footer .in { max-width: 860px; margin: 0 auto; }
+  header .in, main, footer .in, .topnav .in { max-width: 860px; margin: 0 auto; }
+  .topnav { background: #0f1729; padding: 9px 20px; font-size: 13px; }
+  .topnav .in { display: flex; flex-wrap: wrap; gap: 4px 16px; align-items: center; }
+  .topnav .brand { color: #ffffff; font-weight: 700; margin-right: 6px; }
+  .topnav a { color: #c9cfdb; text-decoration: none; }
+  .topnav a:hover { color: #ffffff; text-decoration: underline; }
+  .topnav a.here { color: #ffffff; font-weight: 600; }
   header h1 { margin: 0 0 6px; font-size: 24px; color: #ffffff; }
   header p { margin: 0; color: #c9cfdb; font-size: 14px; }
   header .stats { margin-top: 10px; color: #9fb0cc; font-size: 13px; }
@@ -42,10 +48,17 @@
 </style>
 </head>
 <body>
+<nav class="topnav" aria-label="Physical AI KR"><div class="in">
+  <span class="brand">Physical AI KR</span>
+  <a class="here" href="./">논문 아카이브</a>
+  <a href="https://github.com/Physical-AI-KR/WeeklyPhysicalAI">Weekly Physical AI</a>
+  <a href="https://www.cv-learn.com/visual-slam-roadmap/">Visual-SLAM 로드맵</a>
+  <a href="https://github.com/Physical-AI-KR">GitHub</a>
+</div></nav>
 <header><div class="in">
   <h1>Physical AI 논문 아카이브</h1>
   <p>한국 Physical AI 커뮤니티 오픈채팅에 공유된 arXiv 논문을 모아둔 곳</p>
-  <p class="stats">논문 156편 · 2026-04-28부터 · 마지막 갱신 2026-12-16 23:39 (KST)</p>
+  <p class="stats">논문 156편 · 2026-04-28부터 · 마지막 갱신 2026-12-17 13:44 (KST)</p>
 </div></header>
 <div class="bar"><div class="in">
   <input id="q" type="search" placeholder="제목, 저자, 초록, arXiv ID로 찾기" autocomplete="off">
@@ -1502,7 +1515,7 @@
   <p>오픈채팅에 공유된 arXiv 링크만 모았고, 대화 내용이나 공유한 사람 정보는 담지 않아요. 날짜는 한국 시간 기준이에요.</p>
   <p>논문 정보는 arXiv API에서 가져왔어요. Thank you to arXiv for use of its open access interoperability.</p>
   <p>▶ 설명 영상은 arXiv 논문을 영상으로 바꿔주는 오픈소스 도구 <a href="https://github.com/SunandBean/paper2video">paper2video</a>로 만들어 <a href="https://www.youtube.com/@paper2videoai">YouTube 채널</a>에 올린 거예요.</p>
-  <p>만든 사람: <a href="https://sunandbean.com">sunandbean.com</a></p>
+  <p>maintained by <a href="https://github.com/SunandBean">@SunandBean</a> · <a href="https://github.com/Physical-AI-KR/Physical-AI-KR.github.io">GitHub 저장소</a></p>
 </div></footer>
 <script>
 (() => {
