@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Physical AI 논문 아카이브</title>
-<meta name="description" content="한국 Physical AI 커뮤니티 오픈채팅에 공유된 arXiv 논문을 모아둔 곳. 논문 156편, 매일 갱신.">
+<meta name="description" content="한국 Physical AI 커뮤니티 오픈채팅에 공유된 arXiv 논문을 모아둔 곳. 논문 157편, 매일 갱신.">
 <style>
   * { box-sizing: border-box; }
   body { margin: 0; background: #f7f6f2; color: #1d1d1f; font: 15px/1.55 -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", "Segoe UI", sans-serif; }
@@ -58,13 +58,13 @@
 <header><div class="in">
   <h1>Physical AI 논문 아카이브</h1>
   <p>한국 Physical AI 커뮤니티 오픈채팅에 공유된 arXiv 논문을 모아둔 곳</p>
-  <p class="stats">논문 156편 · 2026-04-28부터 · 마지막 갱신 2026-12-17 13:44 (KST)</p>
+  <p class="stats">논문 157편 · 2026-04-28부터 · 마지막 갱신 2026-12-18 15:11 (KST)</p>
 </div></header>
 <div class="bar"><div class="in">
   <input id="q" type="search" placeholder="제목, 저자, 초록, arXiv ID로 찾기" autocomplete="off">
   <button class="chip on" data-cat="">전체</button>
   <button class="chip v" data-cat="@video">▶ 영상 있음 24</button>
-  <button class="chip" data-cat="cs.RO">로보틱스 87</button>
+  <button class="chip" data-cat="cs.RO">로보틱스 88</button>
   <button class="chip" data-cat="cs.CV">컴퓨터 비전 38</button>
   <button class="chip" data-cat="cs.LG">머신러닝 17</button>
   <button class="chip" data-cat="cs.AI">AI 5</button>
@@ -72,7 +72,16 @@
   <button class="chip" data-cat="eess.SY">제어 2</button>
 </div></div>
 <main>
-<section data-month="2026-12"><h2>2026년 12월 <span class="n">5</span>편</h2>
+<section data-month="2026-12"><h2>2026년 12월 <span class="n">6</span>편</h2>
+<article class="paper" data-cat="cs.RO" data-video="" data-authors="Qin Zhao, Haobo Li, Yanhong Zeng, Xinyang Wang, Zeyu Lou, Yujun Shen, Bo Dai">
+  <h3><a href="https://arxiv.org/abs/2612.26425" target="_blank" rel="noopener">Correlation Is Not Agreement: Rethinking World Models as Robot Policy Evaluators</a></h3>
+  <p class="meta"><span class="id">2612.26425</span><span class="cat">cs.RO</span><span>Qin Zhao, Haobo Li, Yanhong Zeng 외 4명</span></p>
+  <p class="meta2">arXiv 발표 2026-12-16 · 방에 공유 2026-12-18
+    · <a href="https://arxiv.org/pdf/2612.26425" target="_blank" rel="noopener">PDF</a>
+    · <a href="https://huggingface.co/papers/2612.26425" target="_blank" rel="noopener">HF</a>
+    · <a href="https://www.alphaxiv.org/abs/2612.26425" target="_blank" rel="noopener">alphaXiv</a></p>
+  <details><summary>초록</summary><p class="abs">Action-conditioned world models are increasingly used to evaluate robot policies without real rollouts, and recent systems report near-perfect correlation between imagined and real success rates. Yet prior work scores open-loop replay by video fidelity and closed-loop rollouts by aggregate correlation, leaving unclear whether individual verdicts agree with the real robot and which imagined rollouts can be trusted. We introduce TwinTrial, a paired protocol on a Franka DROID setup in which open-loop replay and closed-loop rollouts start from the initial frames of the same 419 real trials of three policies and are scored by one judge calibrated on real video (97.1% agreement with human labels). To study what makes such an evaluator reliable, we design Ego-100k, a world model pretrained on egocentric human video that needs no camera calibration. With its controlled variants and Ctrl-World as an external reference, it separates the effects of human-video pretraining, post-training length, and real policy rollouts. We find that correlation is not agreement: a world model can rank policies in the exact real order ($τ=1$) while getting 46% of its verdicts wrong and underestimating success rates by 43 points. Even on measured motion, world models reproduce only 39-61% of real verdicts, and almost all errors are real successes rendered as clean failures, contrary to the optimism reported in prior work. In closed loop, agreement is only 48-52%, well below the 71% between repeated real trials. Human-video pretraining and longer post-training reduce these false failures, and real policy rollouts improve agreement in the setting they come from. Finally, single-rollout trust signals catch degraded videos and hesitant verdicts but miss the clean false failures on which the judge is most confident, so they must be validated against real outcomes for each world model.</p></details>
+</article>
 <article class="paper" data-cat="cs.RO" data-video="" data-authors="Menghao Yin, Jiaju Yin, Ke Zhang, Kangye Ji, Zhenhui Zhang, Taoguang Dai, Xiyue Dong, Renjing Xu">
   <h3><a href="https://arxiv.org/abs/2612.22331" target="_blank" rel="noopener">Drift-JEPA: Drift-Aware Joint-Embedding Predictive World Models for Long-Horizon Visual Planning</a></h3>
   <p class="meta"><span class="id">2612.22331</span><span class="cat">cs.RO</span><span>Menghao Yin, Jiaju Yin, Ke Zhang 외 5명</span></p>
