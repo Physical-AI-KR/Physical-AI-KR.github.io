@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Physical AI 논문 아카이브</title>
-<meta name="description" content="한국 Physical AI 커뮤니티 오픈채팅에 공유된 arXiv 논문을 모아둔 곳. 논문 157편, 매일 갱신.">
+<meta name="description" content="한국 Physical AI 커뮤니티 오픈채팅에 공유된 arXiv 논문을 모아둔 곳. 논문 158편, 매일 갱신.">
 <style>
   * { box-sizing: border-box; }
   body { margin: 0; background: #f7f6f2; color: #1d1d1f; font: 15px/1.55 -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", "Segoe UI", sans-serif; }
@@ -58,13 +58,13 @@
 <header><div class="in">
   <h1>Physical AI 논문 아카이브</h1>
   <p>한국 Physical AI 커뮤니티 오픈채팅에 공유된 arXiv 논문을 모아둔 곳</p>
-  <p class="stats">논문 157편 · 2026-04-28부터 · 마지막 갱신 2026-12-18 15:11 (KST)</p>
+  <p class="stats">논문 158편 · 2026-04-28부터 · 마지막 갱신 2026-12-19 14:04 (KST)</p>
 </div></header>
 <div class="bar"><div class="in">
   <input id="q" type="search" placeholder="제목, 저자, 초록, arXiv ID로 찾기" autocomplete="off">
   <button class="chip on" data-cat="">전체</button>
   <button class="chip v" data-cat="@video">▶ 영상 있음 24</button>
-  <button class="chip" data-cat="cs.RO">로보틱스 88</button>
+  <button class="chip" data-cat="cs.RO">로보틱스 89</button>
   <button class="chip" data-cat="cs.CV">컴퓨터 비전 38</button>
   <button class="chip" data-cat="cs.LG">머신러닝 17</button>
   <button class="chip" data-cat="cs.AI">AI 5</button>
@@ -72,7 +72,16 @@
   <button class="chip" data-cat="eess.SY">제어 2</button>
 </div></div>
 <main>
-<section data-month="2026-12"><h2>2026년 12월 <span class="n">6</span>편</h2>
+<section data-month="2026-12"><h2>2026년 12월 <span class="n">7</span>편</h2>
+<article class="paper" data-cat="cs.RO" data-video="" data-authors="Elie Aljalbout, Moritz Reuss, Alperen Degirmenci, Jenai Xuning Yang, Yashraj Narang, Fabio Ramos">
+  <h3><a href="https://arxiv.org/abs/2612.29375" target="_blank" rel="noopener">WAMology: What Matters in World Action Modeling</a></h3>
+  <p class="meta"><span class="id">2612.29375</span><span class="cat">cs.RO</span><span>Elie Aljalbout, Moritz Reuss, Alperen Degirmenci 외 3명</span></p>
+  <p class="meta2">arXiv 발표 2026-12-17 · 방에 공유 2026-12-19
+    · <a href="https://arxiv.org/pdf/2612.29375" target="_blank" rel="noopener">PDF</a>
+    · <a href="https://huggingface.co/papers/2612.29375" target="_blank" rel="noopener">HF</a>
+    · <a href="https://www.alphaxiv.org/abs/2612.29375" target="_blank" rel="noopener">alphaXiv</a></p>
+  <details><summary>초록</summary><p class="abs">World action models (WAMs) jointly predict future video and actions, typically building on pretrained language-conditioned video models to yield generalist robot policies. Because WAMs are expensive to train, their numerous design choices remain largely under-studied, and new models often inherit them from prior work. We perform a large-scale study of WAMs, training over 200 policies and running over 3 million closed-loop trials on four benchmarks: LIBERO-based suites, RoboDojo, RoboLab, and MolmoSpaces. We first disentangle the three components that define WAMs: video pretraining, the joint video loss, and the conditioning of actions on the predicted future. Our findings show that, first, removing the video loss barely affects LIBERO but reduces RoboLab success from 38% to 3% when training on DROID. Second, video pretraining matters most under strong visual perturbations in low-data regimes, but its importance relative to the other components diminishes as data scales. Third, conditioning on future observations matters most for generalization. We also find that the choice of architecture for coupling video and action barely affects success but affects computational cost, whereas observation history and frozen vision-language model features strongly improve success. Visual representations also matter: heavy spatial compression in the video encoder hides the benefit of larger backbones, and semantic targets yield strong WAMs even without video pretraining. Combining these findings, our 1.3B WAM trained only on DROID reaches 49.9% on RoboLab and 53.6% on MolmoSpaces, ranking first on both and outperforming larger policies that rely on robot mid-training, with 15x less training compute than the next-best model. On RoboDojo, the same recipe ranks first among policies without robot pretraining. We hope that our findings and recipe help the community build strong and efficient WAMs.</p></details>
+</article>
 <article class="paper" data-cat="cs.RO" data-video="" data-authors="Qin Zhao, Haobo Li, Yanhong Zeng, Xinyang Wang, Zeyu Lou, Yujun Shen, Bo Dai">
   <h3><a href="https://arxiv.org/abs/2612.26425" target="_blank" rel="noopener">Correlation Is Not Agreement: Rethinking World Models as Robot Policy Evaluators</a></h3>
   <p class="meta"><span class="id">2612.26425</span><span class="cat">cs.RO</span><span>Qin Zhao, Haobo Li, Yanhong Zeng 외 4명</span></p>
