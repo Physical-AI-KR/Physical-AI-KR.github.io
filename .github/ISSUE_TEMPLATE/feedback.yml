@@ -1,0 +1,33 @@
+name: 피드백
+description: 사이트에 바라는 점이나 이상한 점을 알려주세요.
+title: "[피드백] "
+body:
+  - type: markdown
+    attributes:
+      value: 남긴 내용은 누구나 볼 수 있어요. 오픈채팅 대화 내용이나 개인정보는 적지 말아 주세요.
+  - type: dropdown
+    id: kind
+    attributes:
+      label: 어떤 내용인가요?
+      options:
+        - 이런 게 있으면 좋겠어요
+        - 주제 분류가 이상해요
+        - 빠졌거나 잘못된 자료가 있어요
+        - 화면이 깨지거나 동작하지 않아요
+        - 그 밖의 의견
+    validations:
+      required: true
+  - type: textarea
+    id: detail
+    attributes:
+      label: 자세히 알려주세요
+      description: 논문 이야기라면 제목이나 arXiv 번호를 같이 적어주면 찾기 쉬워요.
+    validations:
+      required: true
+  - type: input
+    id: page
+    attributes:
+      label: 보고 있던 페이지
+      description: 피드백 버튼으로 들어오면 자동으로 채워져요.
+    validations:
+      required: false
