@@ -29,7 +29,8 @@
   header .in, main, footer .in, .topnav .in { max-width: 860px; margin: 0 auto; }
   .topnav { background: #0f1729; padding: 9px 20px; font-size: 13px; }
   .topnav .in { display: flex; flex-wrap: wrap; gap: 4px 16px; align-items: center; }
-  .topnav .brand { color: #ffffff; font-weight: 700; margin-right: 6px; }
+  .topnav a.brand { color: #ffffff; font-weight: 700; margin-right: 6px; }
+  .topnav a.brand:hover { text-decoration: none; color: #f2b84b; }
   .topnav a { color: #c9cfdb; text-decoration: none; }
   .topnav a:hover { color: #ffffff; text-decoration: underline; }
   .topnav a.here { color: #ffffff; font-weight: 600; }
@@ -69,7 +70,7 @@
 </head>
 <body>
 <nav class="topnav" aria-label="Physical AI KR"><div class="in">
-  <span class="brand">Physical AI KR</span>
+  <a class="brand" href="./">Physical AI KR</a>
   <a class="here" href="./">논문 아카이브</a>
   <a href="https://github.com/Physical-AI-KR/WeeklyPhysicalAI" target="_blank" rel="noopener">Weekly Physical AI</a>
   <a href="https://www.cv-learn.com/visual-slam-roadmap/" target="_blank" rel="noopener">Visual-SLAM 로드맵</a>
@@ -78,7 +79,7 @@
 <header><div class="in">
   <h1>Physical AI 논문 아카이브</h1>
   <p>한국 Physical AI 커뮤니티 오픈채팅에 공유된 논문을 모아둔 곳</p>
-  <p class="stats">논문 221편 · 프로젝트 페이지 89개 · 2026-04-28부터 · 마지막 갱신 2026-12-23 12:46 (KST)</p>
+  <p class="stats">논문 221편 · 프로젝트 페이지 89개 · 2026-04-28부터 · 마지막 갱신 2026-12-23 12:52 (KST)</p>
 </div></header>
 <div class="bar"><div class="in">
   <input id="q" type="search" placeholder="제목, 저자, 초록, arXiv ID로 찾기" autocomplete="off">
