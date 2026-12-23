@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T04:21:48.356Z",
+ "updated": "2026-12-23T04:32:39.045Z",
  "source": "arXiv API metadata (CC0); papers shared in a Korean Physical AI open chat",
  "count": 221,
  "papers": [
@@ -6919,14 +6919,6 @@
     "촉각",
     "비전·표현 학습"
    ]
-  },
-  {
-   "url": "https://keyu-tian-sabotage.github.io/",
-   "title": "2024 年模型训练攻击事件：受害者陈述与证据整理",
-   "firstShared": "2026-10-13",
-   "lastShared": "2026-10-13",
-   "shares": 1,
-   "topics": []
   },
   {
    "url": "https://nicehiro.github.io/pam_dp/",
