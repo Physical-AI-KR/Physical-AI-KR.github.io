@@ -1,8 +1,32 @@
 {
- "updated": "2026-12-23T05:05:05.035Z",
+ "updated": "2026-12-23T10:04:04.091Z",
  "source": "arXiv API metadata (CC0); papers shared in a Korean Physical AI open chat",
- "count": 221,
+ "count": 224,
  "papers": [
+  {
+   "id": "2612.02196",
+   "title": "FoundationFlow: Simple, Direct, and Zero-Shot Scene Flow Estimation",
+   "authors": [
+    "Tianwei Shen",
+    "Aleksandr Efitorov",
+    "Zixi Liu",
+    "Daniel Zou",
+    "Soha Pouya",
+    "Stan Birchfield",
+    "Bowen Wen",
+    "Hesam Rabeti"
+   ],
+   "category": "cs.CV",
+   "published": "2026-12-01",
+   "abstract": "Scene flow for embodied systems has to be precise, metric, and generalizable. Currently, no method achieves all three. We present FoundationFlow, a scene-flow model that, trained only on simulated data, performs strongly on out-of-distribution (OOD) benchmarks it was never trained on. To achieve this, we build the recurrent coarse-to-fine refinement over correlation volumes on top of frozen vision foundation models. To close the data gap in the missing regimes, we create the FoundationFlow Synthetic Dataset (FFSD), which covers robot manipulation and moving people. Together, this model and data let FoundationFlow predict each pixel's image motion and depth change directly, instead of the per-pixel rigid-body motion that previous methods estimate. The result is simpler and faster, with no loss in accuracy or generalization. To thoroughly evaluate the generalization of our model, we introduce a benchmark suite that covers domains including egocentric video, autonomous driving, robotics and human motion. Across the existing and additional benchmarks, FoundationFlow achieves leading performance, outperforming previous baselines while running 1.7x faster than MS-RAFT-3D. We will release the code, the model, and the dataset. Project page: https://nvidia-isaac.github.io/FoundationFlow/",
+   "firstShared": "2026-12-23",
+   "lastShared": "2026-12-23",
+   "shares": 1,
+   "topics": [
+    "손·조작",
+    "자율주행"
+   ]
+  },
   {
    "id": "2612.29333",
    "title": "WISP: Dexterous Manipulation Policies from Scratch via Weight Space Programming",
@@ -1225,6 +1249,27 @@
     "title": "Flow matching without a clock: Beckmann Transport Models explained"
    },
    "topics": []
+  },
+  {
+   "id": "2605.21257",
+   "title": "DiffCVaR: Reinforcement Learning for Risk Adaptation via Differentiable CVaR Barrier Functions",
+   "authors": [
+    "Xinyi Wang",
+    "Taekyung Kim",
+    "Bardh Hoxha",
+    "Georgios Fainekos",
+    "Dimitra Panagou"
+   ],
+   "category": "cs.RO",
+   "published": "2026-05-20",
+   "abstract": "Planning through crowded environments under uncertain obstacle motions remains difficult, as stochastic interactions often induce overly conservative behavior or reduced efficiency. To address this challenge, we propose an end-to-end risk adaptation framework for crowd navigation under obstacle-motion uncertainty modeled by a Gaussian mixture model. The framework combines reinforcement learning~(RL) with a differentiable quadratic-program safety layer based on Conditional Value-at-Risk~(CVaR) barrier functions, jointly learning nominal control input, risk level, and safety margin and enforcing explicit probabilistic safety constraints. This design enables context-aware adaptation, promoting efficient behavior while invoking caution only when necessary. We conduct extensive evaluations in dynamic, uncertain, and crowded environments across varying obstacle densities and robot models, and further assess generalization under three out-of-distribution cases. Comparisons across optimization-based, RL-based, and integrated RL and optimization methods are provided, and the proposed method is shown to deliver the strongest overall performance in safety, efficiency, and generalization under uncertainty.",
+   "firstShared": "2026-11-27",
+   "lastShared": "2026-11-27",
+   "shares": 1,
+   "topics": [
+    "이동·내비게이션",
+    "강화학습"
+   ]
   },
   {
    "id": "2611.29293",
@@ -5047,6 +5092,34 @@
    "topics": []
   },
   {
+   "id": "2606.07723",
+   "title": "VoLo: A Physical Orchestrator for Open-Vocabulary Long-Horizon Manipulation",
+   "authors": [
+    "Siyi Chen",
+    "Hugo Hadfield",
+    "Alex Zook",
+    "Mikaela Angelina Uy",
+    "Chan Hee Song",
+    "Erwin Coumans",
+    "Xuning Yang",
+    "Faisal Ladhak",
+    "Qing Qu",
+    "Stan Birchfield",
+    "Jonathan Tremblay",
+    "Valts Blukis"
+   ],
+   "category": "cs.RO",
+   "published": "2026-06-05",
+   "abstract": "Open-vocabulary long-horizon manipulation requires robots to reason over flexible instructions and complex multi-object scenes while adaptively planning, executing, monitoring, and recovering from failures. We address these demands with a closed agent loop in which a VLM orchestrates heterogeneous robot capabilities as interruptible tools. Unlike in virtual AI agents, the timing of decisions, actions and tool calls is important in a physical world that does not pause for reasoning. We refer to this setting as Physical Orchestration, and propose VoLoAgent, a VLM that plans, monitors, and recovers by treating a VLA/WAM as an interruptible tool it steers mid-rollout alongside vision models and action primitives. To evaluate these long-horizon capabilities, we introduce RoboVoLo, a high-fidelity benchmark for open-vocabulary long-horizon manipulation across common sense, memory/state tracking, complex references, and world knowledge, with both task-level success and failure-mode diagnostics. Experiments show VoLoAgent substantially outperforms single VLA/VLM or tool-based systems, with validation on real-robot experiments. Project page: https://chicychen.github.io/VoLo/",
+   "firstShared": "2026-06-10",
+   "lastShared": "2026-11-27",
+   "shares": 3,
+   "topics": [
+    "VLA",
+    "손·조작"
+   ]
+  },
+  {
    "id": "2605.10819",
    "title": "ALAM: Algebraically Consistent Latent Action Model for Vision-Language-Action Models",
    "authors": [
@@ -6187,16 +6260,6 @@
    ]
   },
   {
-   "url": "https://lawliet9666.github.io/rlcvarbf/",
-   "title": "DiffCVaR: Reinforcement Learning for Risk Adaptation via Differentiable CVaR Barrier Functions",
-   "firstShared": "2026-11-27",
-   "lastShared": "2026-11-27",
-   "shares": 1,
-   "topics": [
-    "강화학습"
-   ]
-  },
-  {
    "url": "https://wenxichen2746.github.io/portfolio/missing-pieces/demo.html",
    "title": "Coherence vs Reactivity",
    "firstShared": "2026-11-26",
@@ -6978,17 +7041,6 @@
    "shares": 2,
    "topics": [
     "3D·SLAM"
-   ]
-  },
-  {
-   "url": "https://chicychen.github.io/VoLo/",
-   "title": "VoLo: A Physical Orchestrator for Open-Vocabulary Long-Horizon Manipulation",
-   "firstShared": "2026-06-10",
-   "lastShared": "2026-11-27",
-   "shares": 3,
-   "topics": [
-    "VLA",
-    "손·조작"
    ]
   },
   {
