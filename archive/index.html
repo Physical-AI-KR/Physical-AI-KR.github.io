@@ -26,7 +26,8 @@
   body { margin: 0; background: #f7f6f2; color: #1d1d1f; font: 15px/1.55 -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", "Segoe UI", sans-serif; }
   a { color: #1a4fa0; }
   header { background: #16213a; color: #f4f4f4; padding: 28px 20px 22px; }
-  header .in, main, footer .in, .topnav .in { max-width: 860px; margin: 0 auto; }
+  header .in, footer .in, .topnav .in { max-width: 960px; margin: 0 auto; }
+  main { max-width: 1000px; margin: 0 auto; }  /* 960 content + 20px padding each side, lines up with the header */
   .topnav { background: #0f1729; padding: 9px 20px; font-size: 13px; }
   .topnav .in { display: flex; flex-wrap: wrap; gap: 4px 16px; align-items: center; }
   .topnav a.brand { color: #ffffff; font-weight: 700; margin-right: 6px; }
@@ -38,7 +39,7 @@
   header p { margin: 0; color: #c9cfdb; font-size: 14px; }
   header .stats { margin-top: 10px; color: #9fb0cc; font-size: 13px; }
   .bar { position: sticky; top: 0; z-index: 2; background: #f7f6f2; border-bottom: 1px solid #e2e0d8; padding: 12px 20px; }
-  .bar .in { max-width: 860px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+  .bar .in { max-width: 960px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
   .bar input { flex: 1 1 260px; padding: 9px 12px; border: 1px solid #cfccc2; border-radius: 8px; font-size: 14px; background: #ffffff; color: #1d1d1f; }
   .chip { padding: 6px 11px; border: 1px solid #cfccc2; border-radius: 999px; background: #ffffff; color: #333333; font-size: 13px; cursor: pointer; }
   .chip.on { background: #16213a; border-color: #16213a; color: #ffffff; }
@@ -84,7 +85,7 @@
 <header><div class="in">
   <h1>리서치 아카이브</h1>
   <p>한국 Physical AI 커뮤니티 오픈채팅에 공유된 논문과 프로젝트 페이지를 모아둔 곳</p>
-  <p class="stats">논문 221편 · 프로젝트 페이지 95개 · 2026-04-28부터 · 마지막 갱신 2026-12-23 13:17 (KST)</p>
+  <p class="stats">논문 221편 · 프로젝트 페이지 95개 · 2026-04-28부터 · 마지막 갱신 2026-12-23 13:21 (KST)</p>
 </div></header>
 <div class="bar"><div class="in">
   <input id="q" type="search" placeholder="제목, 저자, 초록, arXiv ID로 찾기" autocomplete="off">
