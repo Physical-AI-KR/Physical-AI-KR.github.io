@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T03:58:57.710Z",
+ "updated": "2026-12-23T04:01:31.129Z",
  "source": "arXiv API metadata (CC0); papers shared in a Korean Physical AI open chat",
  "count": 221,
  "papers": [
@@ -5776,6 +5776,48 @@
    "title": "Workhorse: Learning Robust Whole-Body Humanoid Loco-Manipulation from Human Data",
    "firstShared": "2026-10-13",
    "lastShared": "2026-10-13",
+   "shares": 1
+  },
+  {
+   "url": "https://touch-scale.github.io/",
+   "title": "TouchScale: 500 Hours of Human Vision and Touch for Visual–Tactile Learning",
+   "firstShared": "2026-10-13",
+   "lastShared": "2026-10-13",
+   "shares": 1
+  },
+  {
+   "url": "https://keyu-tian-sabotage.github.io/",
+   "title": "2024 年模型训练攻击事件：受害者陈述与证据整理",
+   "firstShared": "2026-10-13",
+   "lastShared": "2026-10-13",
+   "shares": 1
+  },
+  {
+   "url": "https://nicehiro.github.io/pam_dp/",
+   "title": "Proprioceptive Sketches as Long-Horizon Intent for Generative Action Policies",
+   "firstShared": "2026-10-12",
+   "lastShared": "2026-10-12",
+   "shares": 1
+  },
+  {
+   "url": "https://b1ue-jay.github.io/FLASH/",
+   "title": "FLASH: Efficient Visuomotor Policy via Sparse Sampling",
+   "firstShared": "2026-10-12",
+   "lastShared": "2026-10-12",
+   "shares": 1
+  },
+  {
+   "url": "https://fly-by-code.github.io/",
+   "title": "Fly-by-Code — From code to flight",
+   "firstShared": "2026-10-12",
+   "lastShared": "2026-10-12",
+   "shares": 1
+  },
+  {
+   "url": "https://b-spline-policy.github.io/",
+   "title": "B-spline Policy",
+   "firstShared": "2026-10-12",
+   "lastShared": "2026-10-12",
    "shares": 1
   },
   {
