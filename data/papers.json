@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-23T10:04:04.091Z",
+ "updated": "2026-12-23T12:06:14.296Z",
  "source": "arXiv API metadata (CC0); papers shared in a Korean Physical AI open chat",
- "count": 224,
+ "count": 240,
  "papers": [
   {
    "id": "2612.02196",
@@ -1995,6 +1995,27 @@
    ]
   },
   {
+   "id": "2611.05372",
+   "title": "PolicyIK: High-Precision Inverse Kinematics for Robot Arms with Reinforcement Learning",
+   "authors": [
+    "Yuhan Liu",
+    "Xinqi Liu",
+    "Zixuan Dong",
+    "Keith W. Ross",
+    "Shenji Wan"
+   ],
+   "category": "cs.RO",
+   "published": "2026-11-03",
+   "abstract": "Inverse kinematics (IK) converts end-effector pose commands into joint motion, and many vision-language-action (VLA) policies rely on it to act on a given arm and to transfer across embodiments. Precise IK remains laborious: redundancy and singularities complicate the inverse mapping, execution depends on hand-tuned controllers, and training data on physical robots are costly to collect. We present PolicyIK, a goal-conditioned reinforcement learning policy for high-precision IK. It updates joint-position references from pose feedback and observes its accumulated reference relative to the measured joints, so it can retain the offset that the position controller needs at rest. Two-scale pose errors with an error-dependent action gain resolve millimeter residuals while preserving large motions. Progress and dwell rewards teach it to both reach the tolerance and stay within it. In simulation, a single attempt by the trained PPO policy keeps the mean errors over the final second within 1 mm and 0.2° on 93.5% of held-out tasks, and a deployment protocol raises success to 98.9%. When trained directly on a physical arm with an off-policy RL learner, PolicyIK achieves higher reaching and holding success than all four classical IK controllers under the same time budgets. In simulated pick-and-place, PolicyIK executes the end-effector commands of the $π_{0.5}$ VLA policy with 95.7% success. These results show that reinforcement learning can provide high-precision inverse kinematics for robot arms. Code is available at https://github.com/Tinaliu0123/PolicyIK.",
+   "firstShared": "2026-11-11",
+   "lastShared": "2026-11-11",
+   "shares": 1,
+   "topics": [
+    "VLA",
+    "강화학습"
+   ]
+  },
+  {
    "id": "2611.11789",
    "title": "HolidayFactory 1.0: Simulating, Generating, and Evaluating Industrial Robot Tasks",
    "authors": [
@@ -2028,6 +2049,131 @@
    "topics": [
     "촉각",
     "시뮬레이션"
+   ]
+  },
+  {
+   "id": "2412.19153",
+   "title": "Sketch-MoMa: Teleoperation for Mobile Manipulator via Interpretation of Hand-Drawn Sketches",
+   "authors": [
+    "Kosei Tanada",
+    "Yuka Iwanaga",
+    "Masayoshi Tsuchinaga",
+    "Yuji Nakamura",
+    "Takemitsu Mori",
+    "Remi Sakai",
+    "Takashi Yamamoto"
+   ],
+   "category": "cs.RO",
+   "published": "2024-12-26",
+   "abstract": "To use assistive robots in everyday life, a remote control system with common devices, such as 2D devices, is helpful to control the robots anytime and anywhere as intended. Hand-drawn sketches are one of the intuitive ways to control robots with 2D devices. However, since similar sketches have different intentions from scene to scene, existing work needs additional modalities to set the sketches' semantics. This requires complex operations for users and leads to decreasing usability. In this paper, we propose Sketch-MoMa, a teleoperation system using the user-given hand-drawn sketches as instructions to control a robot. We use Vision-Language Models (VLMs) to understand the user-given sketches superimposed on an observation image and infer drawn shapes and low-level tasks of the robot. We utilize the sketches and the generated shapes for recognition and motion planning of the generated low-level tasks for precise and intuitive operations. We validate our approach using state-of-the-art VLMs with 7 tasks and 5 sketch shapes. We also demonstrate that our approach effectively specifies the detailed motions, such as how to grasp and how much to rotate. Moreover, we show the competitive usability of our approach compared with the existing 2D interface through a user experiment with 14 participants.",
+   "firstShared": "2026-11-09",
+   "lastShared": "2026-11-09",
+   "shares": 1,
+   "topics": [
+    "손·조작"
+   ]
+  },
+  {
+   "id": "2611.02691",
+   "title": "Closing the Dynamics Gap through Self-Directed Robotic Interaction",
+   "authors": [
+    "Xilun Zhang",
+    "Liam Achenbach",
+    "Luis Pabon",
+    "Matthew Foutter",
+    "Marco Pavone"
+   ],
+   "category": "cs.RO",
+   "published": "2026-11-02",
+   "abstract": "Agentic Real2Sim2Real systems can reconstruct a scene in simulation from camera observations, but contact-rich dynamics such as friction and restitution cannot be observed without interaction. We call this the dynamics gap and present CUE, an agentic system that closes it by interacting with the environment itself. Given only a high-level instruction and no resets, the agent builds its own perception, identifies physical parameters, and targets interactions where its simulation is least accurate. On billiards, CUE reduces held-out ball-position error by 72% relative to the strongest baseline across 25 hidden-physics conditions in simulation, and we further deploy it on a real pool table. More details can be found on the project website: https://cue-dynamics.github.io/",
+   "firstShared": "2026-11-09",
+   "lastShared": "2026-11-09",
+   "shares": 1,
+   "topics": [
+    "시뮬레이션"
+   ]
+  },
+  {
+   "id": "2610.36791",
+   "title": "RynnWorld-Latent: A Cross-Embodiment World Model Conditioned on Universal Latent Actions",
+   "authors": [
+    "Haoyu Zhao",
+    "Yinzhou Tang",
+    "Zixuan Wang",
+    "Minghao Zhu",
+    "Dongchi Huang",
+    "Xingyue Zhao",
+    "Qin Zhao",
+    "Kehan Li",
+    "Siteng Huang",
+    "Xin Li",
+    "Zhenyu Zeng",
+    "Mingxiu Chen",
+    "Deli Zhao",
+    "Zhongyu Li"
+   ],
+   "category": "cs.RO",
+   "published": "2026-10-27",
+   "abstract": "Learning controllable world dynamics from heterogeneous interaction videos is challenging because robot embodiments use incompatible action spaces, while human videos lack native control labels. We present RynnWorld-Latent, a cross-embodiment video world model that uses the 3D-grounded latent actions introduced by RynnLAM as a shared conditioning interface. This representation enables joint pretraining on human interaction videos, robot demonstrations, and simulation rollouts without requiring a common native action space. Built on a pretrained video transformer, RynnWorld-Latent combines global action tokens with an identity-initialized local pathway that aligns actions with future video latents. We pretrain on 23 datasets comprising approximately 553.5M frames and adapt the model to target robots through post-training. The framework supports two data-generation routes: digital teleoperation uses target robot commands to generate action-video demonstrations, while latent-action synthesis transfers source motion to an edited initial frame and pairs the resulting rollout with retargeted pseudo robot actions. Experiments show improved video prediction metrics on public benchmarks and two real-robot platforms, alongside qualitative action following when different action sequences share the same initial observation. Synthetic mid-training improves policy success rates on LIBERO and LIBERO-Plus, and both generation routes improve real-world policy success rates over real-demonstration-only training in the evaluated settings. These results support universal latent actions as a scalable interface for learning controllable visual dynamics across heterogeneous embodiments.",
+   "firstShared": "2026-11-08",
+   "lastShared": "2026-11-08",
+   "shares": 1,
+   "topics": [
+    "월드 모델",
+    "영상 생성"
+   ]
+  },
+  {
+   "id": "2611.10821",
+   "title": "AmodalBox: Automated 3D Bounding Box Annotation under Partial Visibility",
+   "authors": [
+    "In-Jae Lee",
+    "Namtae Kim",
+    "Robert Exley",
+    "Kwonyoung Ryu",
+    "Jaesik Park"
+   ],
+   "category": "cs.CV",
+   "published": "2026-11-07",
+   "abstract": "Recent progress in vision foundation models (VFMs) has made automated open-vocabulary 3D bounding box annotation increasingly feasible by jointly leveraging LiDAR point clouds and images. However, partial observations remain a major challenge in sparse driving scenes, where visible LiDAR points often cover only a small fraction of the object's surface and provide insufficient cues for estimating its full spatial extent. As a result, existing methods often produce mislocalized boxes or leave objects unlabeled. To address this limitation, we propose \\textbf{\\Ours{}}, an automated annotation framework that leverages image-generated 3D assets as amodal geometric priors for partially observed objects. By establishing correspondences between input images and rendered views of 3D assets, \\Ours{} robustly aligns canonical amodal geometry with partially observed world-space LiDAR point clouds. To improve temporal consistency and reduce computational cost, \\Ours{} generates a single asset per instance, estimates its metric scale once at a single frame and propagates it across frames for dynamic instances, and aggregates multi-frame observations for static instances. 3D object detectors trained on annotations from \\Ours{} improve performance over strong baselines by 14.1 mAP on the nuScenes dataset and by 12.45 AP at IoU 0.5 for the vehicle class on the Waymo Open Dataset (WOD). Our project page is available at: \\href{https://oliver0922.github.io/AmodalBox/}{https://oliver0922.github.io/AmodalBox/}",
+   "firstShared": "2026-11-08",
+   "lastShared": "2026-11-08",
+   "shares": 1,
+   "topics": [
+    "3D·SLAM"
+   ]
+  },
+  {
+   "id": "2610.37215",
+   "title": "Retrieve to Act: Motion Primitive Graph Retrieval for Robust VLA Execution",
+   "authors": [
+    "Pham Tri Quang",
+    "Bao-Ngoc Dao",
+    "Minh Duc Nguyen",
+    "Duc-Duy Nguyen",
+    "Hung T. Ho",
+    "Linh Dang Le",
+    "Trong-Bao Ho",
+    "Thien-Loc Ha",
+    "Tan Q. Nguyen",
+    "Tuan Dam",
+    "Vu N. Duong",
+    "Daniel Sonntag",
+    "Ngan Le",
+    "Khoa D. Doan",
+    "Jan Peters",
+    "An Thai Le",
+    "Duy M. H. Nguyen",
+    "Vien Anh Ngo"
+   ],
+   "category": "cs.RO",
+   "published": "2026-10-27",
+   "abstract": "Vision-Language-Action (VLA) policies demonstrate remarkable semantic generalization, yet remain highly vulnerable to out-of-distribution (OOD) visual shifts during execution. While existing test-time methods attempt to suppress spurious visual cues, they fundamentally overlook the rich, uncorrupted kinematic priors embedded in the policy's own training experience. We introduce Retrieve to Act (R2A), a test-time scaling framework that formulates OOD robustness purely as a geometric motion primitive retrieval problem. R2A bypasses fragile visual features by structuring successful training demonstrations into an offline spatiotemporal motion primitive graph. During inference, a query-dependent Graph Neural Network dynamically localizes the robot's ongoing execution within this graph, retrieving structurally compatible future motion primitives. These retrieved geometric priors are then seamlessly harmonized with the frozen VLA's predicted actions via a learned, dimension-wise gating mechanism, adaptively rectifying erroneous spatial trajectories while preserving the policy's local reactivity. Extensive experiments across three state-of-the-art VLA architectures, GR00T N1.7, $π_{0.5}$, and StableVLA, demonstrate that R2A consistently and significantly enhances robustness against diverse contextual perturbations. R2A achieves absolute success rate improvements of up to +12% in simulation benchmarks (LIBERO-Plus, RoboTwin2.0-Plus) and +40% in real-world deployments, without requiring any finetuning of the base policies. Project page: https://retrieve2act.github.io/r2a/",
+   "firstShared": "2026-11-08",
+   "lastShared": "2026-11-08",
+   "shares": 1,
+   "topics": [
+    "VLA"
    ]
   },
   {
@@ -2996,6 +3142,53 @@
    ]
   },
   {
+   "id": "2611.07176",
+   "title": "VINO: Revisiting 3D Representation Learning with Volume Transformers",
+   "authors": [
+    "Adrian Kruse",
+    "Kadir Yilmaz",
+    "Daan de Geus",
+    "Francis Engelmann",
+    "Bastian Leibe"
+   ],
+   "category": "cs.CV",
+   "published": "2026-11-04",
+   "abstract": "Self-supervised learning has given rise to vision foundation models that learn general-purpose image representations transferable across downstream tasks, yet representation learning for 3D scenes has not achieved comparable success. Motivated by this, we identify key limitations of current 3D representation learning approaches and revisit their core design choices. We first replace the commonly used hierarchical PTv3 backbone with the Volume Transformer, a ViT-like architecture for 3D scenes. We then redesign two core objectives of modern approaches built around student-teacher networks: matching representations across views and predicting masked content from visible context. For the first objective, we separate the roles of teacher and student: the teacher provides clean, consistent targets while the student learns invariance to stronger perturbations. For the second objective, we prevent the student from accessing the masked geometry and instead require it to infer missing representations from visible context only. Finally, we redesign 2D-to-3D knowledge distillation, replacing direct regression of view-dependent image features with view-consistent supervision. Together, these changes form VINO, a framework that learns semantic representations of 3D scenes without labels. VINO substantially improves dense linear probing across indoor and outdoor benchmarks and transfers strongly to out-of-domain settings.",
+   "firstShared": "2026-11-07",
+   "lastShared": "2026-11-07",
+   "shares": 1,
+   "video": {
+    "url": "https://www.youtube.com/watch?v=2YTwCHhpwIA",
+    "title": "No labels, better 3D features: VINO explained"
+   },
+   "topics": [
+    "3D·SLAM",
+    "비전·표현 학습"
+   ]
+  },
+  {
+   "id": "2606.23689",
+   "title": "AutoDex: An Automated Real-World System for Dexterous Grasping Data Collection",
+   "authors": [
+    "Mingi Choi",
+    "Gunhee Kim",
+    "Jisoo Kim",
+    "Taeksoo Kim",
+    "Taeyun Ha",
+    "Jongbin Lim",
+    "Hanbyul Joo"
+   ],
+   "category": "cs.RO",
+   "published": "2026-06-22",
+   "abstract": "Scaling real-world dexterous-grasp data collection is limited by the sustained human effort required to operate the robot, verify grasp outcomes, and reset objects between trials. Simulation can generate grasp candidates at scale, but their success on hardware remains uncertain. We present AutoDex, a system that collects real-world dexterous-grasp data without continuous human operation. Given generated grasp candidates, AutoDex plans and executes grasps, labels their outcomes, and resets the object to continue collection across stable poses. Multi-view object tracking supports labeling under hand-object occlusion, while residual-torque collision monitoring and pose-directed reset enable the loop to operate without continuous human supervision. Using AutoDex, we collect over 3,500 grasp trials across 100 objects with Allegro and Inspire hands, recording both successes and failures together with synchronized visual observations and robot states. AutoDex reduces human effort by more than an order of magnitude, requiring an estimated 0.2 human-hours to collect 500 trajectories compared with 9.3 for teleoperation. As AutoDex collects trials, it builds a library of physically validated grasps for subsequent execution. In new object placements and obstacle configurations, retrieval from this library achieves 76% success, compared with 34% for candidates screened only in simulation. Code and data are available at https://snuvclab.github.io/AutoDex/.",
+   "firstShared": "2026-11-07",
+   "lastShared": "2026-11-07",
+   "shares": 1,
+   "topics": [
+    "손·조작"
+   ]
+  },
+  {
    "id": "2611.06913",
    "title": "cuRoboV2-Fast: Fast Torque-Limited Collision-Free Motion Planning",
    "authors": [
@@ -3015,6 +3208,30 @@
    },
    "topics": [
     "계획·제어"
+   ]
+  },
+  {
+   "id": "2609.24778",
+   "title": "H2RBench: A Real-to-Sim Benchmark for Evaluating Human-to-Robot Transfer",
+   "authors": [
+    "Chuyang Xiao",
+    "Haotian Zhan",
+    "Sriram Krishna",
+    "Peilin Meng",
+    "Muhammad Zubair Irshad",
+    "Sergey Zakharov",
+    "David Held"
+   ],
+   "category": "cs.RO",
+   "published": "2026-09-21",
+   "abstract": "Learning robot manipulation policies from human video demonstrations constitutes a promising avenue for scalable robot learning. However, comparing different human-to-robot (H2R) transfer methods remains challenging, as existing approaches are evaluated under different settings, including differing task suites, scene layouts, object instances, and amounts of robot supervision. To address this challenge, we present H2RBench, a Real2Sim benchmark for evaluating H2R transfer methods. H2RBench provides a standardized protocol built on real human video demonstrations and simulated robot demonstrations, and includes four manipulation tasks spanning diverse interaction requirements. We evaluate multiple representative H2R transfer methods, each adopting a different strategy for bridging the embodiment gap. Using H2RBench, we systematically characterize how each method scales with the amount of human demonstrations, revealing that methods differ substantially in their ability to leverage additional human data. We further show that simulation performance is broadly predictive of real-world robot performance, with an overall Pearson correlation of r = 0.89, Spearman correlation of \\r{ho} = 0.85 and Mean Maximum Rank Violation (MMRV) of 0.06 across method-task configurations. These results establish H2RBench as a practical and scalable benchmark for comparative H2R evaluation prior to real-world deployment.",
+   "firstShared": "2026-11-05",
+   "lastShared": "2026-11-05",
+   "shares": 1,
+   "topics": [
+    "손·조작",
+    "시뮬레이션",
+    "벤치마크·데이터셋"
    ]
   },
   {
@@ -3057,6 +3274,128 @@
    "shares": 1,
    "topics": [
     "비전·표현 학습"
+   ]
+  },
+  {
+   "id": "2610.41216",
+   "title": "TinyAstral: Transferring Self-Evolving Harnesses to Tiny Generalist Manipulation Agents",
+   "authors": [
+    "Kehong Gong",
+    "Xiaoxu Zheng",
+    "Guanli Hou",
+    "Seunghun Lee",
+    "Mengqi Guo",
+    "Runjia Tan",
+    "Zhengyu Wen",
+    "Qi Wang",
+    "Xiaoyu He",
+    "Mingyuan Zhang",
+    "Michael Bi Mi"
+   ],
+   "category": "cs.RO",
+   "published": "2026-10-30",
+   "abstract": "Robot agents built on vision-language models depend on both the planner and its harness: the tools, feedback, memory, and recovery logic around it. Can improvements to a large teacher's harness be carried into a compact agent with lower inference compute cost? We present TinyAstral, a two-stage approach. We first freeze an open-weight teacher and improve its harness through recursive self-improvement (RSI): frontier LLM agents read the teacher's trajectories and propose harness edits, and each edit is accepted only if it passes a paired statistical test. We then freeze the final harness, collect teacher trajectories with reasoning and failure recovery, and distill a small student that replaces the teacher in the same harness. On RoboTwin, harness evolution raises the teacher's success from 33.4% to 63.6%; the final 4B student reaches 62.8%. Across four harness versions, distilled 4B students score close to their corresponding teachers, and later versions yield stronger students, showing that harness evolution gains carry into compact models. The harness gains also transfer to other frozen planners without retraining. On identical episodes, the final 4B student outperforms open 4B agents, the open 27B harness-RSI model SenseNova-RoboRSI, and our own teacher model placed in three competitors' harnesses. It stays close to its teacher on all three training benchmarks, and on three benchmarks never used for RSI or training it scores close to a 552B planner running the same harness. On the measured deployment episodes, it uses about one fifth of its teacher's accelerator time. Project page: https://garfield-kh.github.io/TinyAstral/",
+   "firstShared": "2026-11-03",
+   "lastShared": "2026-11-03",
+   "shares": 1,
+   "topics": [
+    "손·조작",
+    "LLM·에이전트"
+   ]
+  },
+  {
+   "id": "2611.04492",
+   "title": "Hybrid Particle-Voxel Dynamics for Multimodal 3D World Simulation",
+   "authors": [
+    "Jimmy Wang",
+    "Yifan Chou",
+    "Kaifeng Zhang",
+    "Yixuan Wang",
+    "Binghao Huang",
+    "Tao Yu",
+    "Saleh Nabi",
+    "Yunzhu Li"
+   ],
+   "category": "cs.RO",
+   "published": "2026-11-03",
+   "abstract": "Predicting how the world evolves in response to robot actions is central to policy learning, evaluation, and planning. However, many action-conditioned world models predict future observations in 2D image or video space without explicitly modeling the underlying 3D scene, making spatial consistency across viewpoints and over long-horizon interactions challenging. We introduce 3D World Simulator, an action-conditioned multimodal world modeling framework that jointly predicts appearance, geometry, and tactile observations from a unified 3D representation. Our approach combines a hybrid particle-voxel autoencoder that compresses point clouds into compact 3D voxel latents with an action-conditioned latent dynamics model that predicts their evolution. The shared 3D representation supports geometrically consistent rendering from arbitrary viewpoints and flexible integration of spatially aligned tactile signals. Our experiments demonstrate interactive, long-horizon, multimodal prediction at 50 Hz. We then show how our model enables scalable data generation for policy training and evaluation using tactile and multi-view visual observations, including wrist-mounted and novel camera views. Furthermore, we scale our method to large datasets containing diverse objects and demonstrate model-based planning with unseen objects and robot configurations. Together, these results highlight the potential of hybrid particle-voxel dynamics as a foundation for multimodal 3D world simulation.",
+   "firstShared": "2026-11-03",
+   "lastShared": "2026-11-03",
+   "shares": 1,
+   "topics": [
+    "모방학습·정책",
+    "월드 모델",
+    "촉각",
+    "3D·SLAM",
+    "시뮬레이션"
+   ]
+  },
+  {
+   "id": "2610.20320",
+   "title": "TacClaw-Infinity: A Large-Scale Vision-Tactile-Language-Action Dataset for Dexterous Manipulation",
+   "authors": [
+    "Fucai Zhu",
+    "Xidong Zhang",
+    "Yichi Zhang",
+    "Yipan Wang",
+    "Fubo Wang",
+    "Zibin Wu",
+    "Kaiqi Li",
+    "Jianhao Jiao",
+    "Shihan Lu",
+    "Di Hu",
+    "Mengdi Xu",
+    "Siyu Zhu",
+    "Xiaoxiao Long",
+    "Yao Yao",
+    "Xun Cao",
+    "Zhuo Xu",
+    "Koichi Hashimoto",
+    "Qifeng Chen",
+    "Zhe Li",
+    "Jianfei Yang",
+    "Haofei Lu",
+    "Danica Kragic",
+    "Shuicheng Yan",
+    "Jianghua Duan",
+    "Michael Yu Wang",
+    "Weihao Yuan"
+   ],
+   "category": "cs.RO",
+   "published": "2026-10-14",
+   "abstract": "Large-scale robot learning increasingly relies on diverse human demonstrations, yet tactile manipulation data remain difficult to scale, and existing multimodal datasets often lack consistent quality control and structured supervision. We present TacClaw-Infinity, a large-scale structured Vision-Tactile-Language-Action (VTLA) dataset for contact-rich manipulation, collected with TacClaw, a tactile-enabled UMI-style handheld interface that records synchronized visual observations, fingertip tactile signals, and end-effector trajectories without requiring a target robot during data collection. TacClaw-Infinity is built through a distributed worldwide collection across homes, laboratories, industrial workplaces, retail stores, and outdoor environments including tasks contributed by academic and industrial collaborators. Together, these efforts yield over 10,000 hours, 1 million episodes, and 1 billion frames spanning more than 1,000 task types. We develop a scalable pipeline for trajectory reconstruction, multimodal quality control, embodiment-aware filtering, and structured annotation, covering contact-centric segmentation, subtask description, and spatial grounding. We validate TacClaw-Infinity at both the data and model levels: At the data level, we assess the collection interface, the action-space compatibility of the curated demonstrations, and the structured annotations, while for the model level, we demonstrate cross-embodiment transfer across three heterogeneous robots without robot-specific demonstrations.",
+   "firstShared": "2026-11-02",
+   "lastShared": "2026-11-02",
+   "shares": 1,
+   "topics": [
+    "손·조작",
+    "촉각",
+    "벤치마크·데이터셋",
+    "비전·표현 학습"
+   ]
+  },
+  {
+   "id": "2610.25711",
+   "title": "SWAP: Test-Time Steerable Humanoid Whole-Body Collision Avoidance",
+   "authors": [
+    "Zeji Yi",
+    "Guanqi He",
+    "Xiaofeng Guo",
+    "Guannan Qu",
+    "Pieter Abbeel",
+    "Yan Duan",
+    "Karen Liu",
+    "Guanya Shi"
+   ],
+   "category": "cs.RO",
+   "published": "2026-10-19",
+   "abstract": "Humanoid robots operating in human-centric environments must coordinate the entire body to traverse tight, cluttered spaces while maintaining balance. Existing methods often struggle to jointly consider dynamic stability and collision avoidance from high-dimensional perceptual inputs. Moreover, for humanoids, safe behavior is inherently multimodal: the same obstacle may admit multiple valid traversals, which is difficult to represent with a single deterministic policy. To address these challenges, we propose SWAP (Steerable Whole-body Avoidance Policy), a hierarchical framework that separates collision-aware decision making from stabilization. A high-level, perception-conditioned diffusion policy generates multimodal, collision-aware motion proposals, while a low-level whole-body RL controller tracks these proposals and maintains dynamic balance. To efficiently train the high-level policy, we obtain scalable supervision via hindsight labeling: we roll out the low-level policy under randomized commands, place obstacles only in the space that each executed motion did not sweep, so the motion is collision-free by construction, and re-render the perception the robot would have seen. At deployment, Monte Carlo sampling with simple cost signals steers the diffusion model toward safe, task-aligned behaviors without heavy reward tuning. Experiments in simulation and on a real Unitree G1 humanoid show reliable avoidance with static and dynamic obstacles. Test-time steering further enables customization, improving targeted rewards (e.g., speed, orientation, or posture) by 34% on average while maintaining a high collision avoidance rate. Together, these results support a practical solution to humanoid whole-body collision avoidance with test-time steerability. Project website: https://iscoyizj.github.io/SWAP-steerable-humanoid-oa-website/",
+   "firstShared": "2026-11-02",
+   "lastShared": "2026-11-02",
+   "shares": 1,
+   "topics": [
+    "모방학습·정책",
+    "휴머노이드"
    ]
   },
   {
@@ -3306,6 +3645,38 @@
    ]
   },
   {
+   "id": "2610.10515",
+   "title": "RoboJEPA: Scaling Robotic Latent World Models",
+   "authors": [
+    "Artem Zholus",
+    "Nicolas Beltran-Velez",
+    "Jianhao Yuan",
+    "Sarath Chandar",
+    "Tushar Nagarajan",
+    "Daniel Severo",
+    "Koustuv Sinha",
+    "Michal Drozdzal",
+    "Adriana Romero Soriano",
+    "Jeannette Bohg",
+    "Nicolas Ballas",
+    "Mahmoud Assran"
+   ],
+   "category": "cs.AI",
+   "published": "2026-10-07",
+   "abstract": "Latent world models have shown a remarkable ability to predict future states and to plan in the real world. In practice, however, we lack a principled way to estimate how their capabilities scale with model size, data, and compute, an open problem that slows progress in the field. In this work we present RoboJEPA, a world model based on the Joint Embedding Predictive Architecture (JEPA) and trained on a large-scale dataset spanning 12 robotic embodiments. We show that RoboJEPA's imagination error, the error of its latent rollouts, follows a second-order power law in compute, allowing us to predict model quality well beyond the scale at which the law is fit. We further show that downstream robotic planning performance improves predictably with compute, and that imagination error is strongly correlated with it, making it a reliable proxy for real-robot evaluation. Finally, we demonstrate that latent world models can be deployed zero-shot as robotic agents, planning toward a single goal image to solve tasks requiring long-horizon planning on real hardware. We release all model checkpoints together with our training and robot deployment code. To our knowledge, this is the first work to establish scaling laws for multi-embodiment robotic world models trained on real robot data, and RoboJEPA, at 8B parameters, is the largest JEPA predictor model trained to date.",
+   "firstShared": "2026-10-11",
+   "lastShared": "2026-11-10",
+   "shares": 2,
+   "video": {
+    "url": "https://www.youtube.com/watch?v=TeAljQeW-Ds",
+    "title": "Can you forecast a robot's imagination? RoboJEPA scaling laws"
+   },
+   "topics": [
+    "월드 모델",
+    "비전·표현 학습"
+   ]
+  },
+  {
    "id": "2608.24115",
    "title": "PonderPounce: A Pretrained MLLM as an Episode Context Engine for Robot Control",
    "authors": [
@@ -3417,6 +3788,25 @@
     "자율주행",
     "강화학습",
     "계획·제어"
+   ]
+  },
+  {
+   "id": "2609.09145",
+   "title": "Point4D: Long-range 4D Motion Reconstruction",
+   "authors": [
+    "Minsik Jeon",
+    "Jay Karhade",
+    "Deva Ramanan",
+    "Shubham Tulsiani"
+   ],
+   "category": "cs.CV",
+   "published": "2026-09-08",
+   "abstract": "We introduce Point4D, a feed-forward model for 4D reconstruction of long-range video sequences. Point4D is able to reliably infer dense per-point 3D trajectories across multi-hundred-frame videos, unlike existing 4D methods that are limited to short input windows of at most a few dozen frames. A key innovation that enables this is our flexible 3D query-based motion decoder that decouples trajectory prediction from image-plane visibility. The predicted 3D endpoints are then directly re-queried in the next chunk without re-projection or matching. Furthermore, we show that extracting and reusing a visual descriptor from an arbitrary frame where the point is visible leads to better performance than relying solely on the source patch. Overall, Point4D achieves state-of-the-art performance across diverse long-video tracking benchmarks spanning over 200 frames and largely outperforms previous feed-forward 4D method. Project page: https://point-4d.github.io",
+   "firstShared": "2026-09-13",
+   "lastShared": "2026-11-02",
+   "shares": 2,
+   "topics": [
+    "3D·SLAM"
    ]
   },
   {
@@ -6136,6 +6526,33 @@
     "이동·내비게이션",
     "비전·표현 학습"
    ]
+  },
+  {
+   "id": "2601.18923",
+   "title": "DeFM: Learning Foundation Representations from Depth for Robotics",
+   "authors": [
+    "Manthan Patel",
+    "Jonas Frey",
+    "Mayank Mittal",
+    "Fan Yang",
+    "Alexander Hansson",
+    "Amir Bar",
+    "Cesar Cadena",
+    "Marco Hutter"
+   ],
+   "category": "cs.RO",
+   "published": "2026-01-26",
+   "abstract": "Depth sensors are widely deployed across robotic platforms, and advances in fast, high-fidelity depth simulation have enabled robotic policies trained on depth observations to achieve robust sim-to-real transfer for a wide range of tasks. Despite this, representation learning for depth modality remains underexplored compared to RGB, where large-scale foundation models now define the state of the art. To address this gap, we present DeFM, a self-supervised foundation model trained entirely on depth images for robotic applications. Using a DINO-style self-distillation objective on a curated dataset of 60M depth images, DeFM learns geometric and semantic representations that generalize to diverse environments, tasks, and sensors. To retain metric awareness across multiple scales, we introduce a novel input normalization strategy. We further distill DeFM into compact models suitable for resource-constrained robotic systems. When evaluated on depth-based classification, segmentation, navigation, locomotion, and manipulation benchmarks, DeFM achieves state-of-the-art performance and demonstrates strong generalization from simulation to real-world environments. We release all our pretrained models, which can be adopted off-the-shelf for depth-based robotic learning without task-specific fine-tuning. Webpage: https://de-fm.github.io/",
+   "firstShared": "2026-04-28",
+   "lastShared": "2026-11-02",
+   "shares": 2,
+   "topics": [
+    "손·조작",
+    "이동·내비게이션",
+    "3D·SLAM",
+    "시뮬레이션",
+    "비전·표현 학습"
+   ]
   }
  ],
  "projectPages": [
@@ -6371,22 +6788,13 @@
    "topics": []
   },
   {
-   "url": "https://tinaliu0123.github.io/PolicyIK/",
-   "title": "PolicyIK: High-Precision Inverse Kinematics for Robot Arms with Reinforcement Learning",
-   "firstShared": "2026-11-11",
-   "lastShared": "2026-11-11",
-   "shares": 1,
-   "topics": [
-    "강화학습"
-   ]
-  },
-  {
    "url": "https://berkeleyautomation.github.io/agentic-robotics/",
-   "title": "Agentic Robotics",
+   "title": "Agentic Robotics — A New Approach to Controlling Robots",
    "firstShared": "2026-11-11",
    "lastShared": "2026-11-11",
    "shares": 1,
    "topics": [
+    "시뮬레이션",
     "LLM·에이전트"
    ]
   },
@@ -6402,54 +6810,6 @@
    ]
   },
   {
-   "url": "https://toyotafrc.github.io/SketchMoMa-Proj/",
-   "title": "Sketch-MoMa: Teleoperation for Mobile Manipulator via Interpretation of Hand-Drawn Sketches",
-   "firstShared": "2026-11-09",
-   "lastShared": "2026-11-09",
-   "shares": 1,
-   "topics": [
-    "손·조작"
-   ]
-  },
-  {
-   "url": "https://cue-dynamics.github.io/",
-   "title": "Closing the Dynamics Gap through Self-Directed Robotic Interaction | CUE",
-   "firstShared": "2026-11-09",
-   "lastShared": "2026-11-09",
-   "shares": 1,
-   "topics": []
-  },
-  {
-   "url": "https://alibaba-damo-academy.github.io/RynnWorld-Latent.github.io/",
-   "title": "RynnWorld-Latent",
-   "firstShared": "2026-11-08",
-   "lastShared": "2026-11-08",
-   "shares": 1,
-   "topics": [
-    "월드 모델"
-   ]
-  },
-  {
-   "url": "https://oliver0922.github.io/AmodalBox/",
-   "title": "AmodalBox: Automated 3D Bounding Box Annotation under Partial Visibility",
-   "firstShared": "2026-11-08",
-   "lastShared": "2026-11-08",
-   "shares": 1,
-   "topics": [
-    "3D·SLAM"
-   ]
-  },
-  {
-   "url": "https://retrieve2act.github.io/r2a/",
-   "title": "Retrieve to Act: Motion Primitive Graph Retrieval for Robust VLA Execution",
-   "firstShared": "2026-11-08",
-   "lastShared": "2026-11-08",
-   "shares": 1,
-   "topics": [
-    "VLA"
-   ]
-  },
-  {
    "url": "https://flexitac.github.io/",
    "title": "FlexiTac: An Open-Source, Scalable Tactile Solution for Robotic Systems",
    "firstShared": "2026-11-07",
@@ -6457,27 +6817,6 @@
    "shares": 2,
    "topics": [
     "촉각"
-   ]
-  },
-  {
-   "url": "https://adriankruse.github.io/VINO/",
-   "title": "VINO: Revisiting 3D Representation Learning with Volume Transformers",
-   "firstShared": "2026-11-07",
-   "lastShared": "2026-11-07",
-   "shares": 1,
-   "topics": [
-    "3D·SLAM",
-    "비전·표현 학습"
-   ]
-  },
-  {
-   "url": "https://snuvclab.github.io/AutoDex/",
-   "title": "AutoDex: An Automated Real-World System for Dexterous Grasping Data Collection",
-   "firstShared": "2026-11-07",
-   "lastShared": "2026-11-07",
-   "shares": 1,
-   "topics": [
-    "손·조작"
    ]
   },
   {
@@ -6491,28 +6830,6 @@
    ]
   },
   {
-   "url": "https://davidz2851.github.io/h2rbench.github.io/",
-   "title": "H2RBench: A Real-to-Sim Benchmark for Evaluating Human-to-Robot Transfer",
-   "firstShared": "2026-11-05",
-   "lastShared": "2026-11-05",
-   "shares": 1,
-   "topics": [
-    "시뮬레이션",
-    "벤치마크·데이터셋"
-   ]
-  },
-  {
-   "url": "https://garfield-kh.github.io/TinyAstral/",
-   "title": "TinyAstral: Transferring Self-Evolving Harnesses to Tiny Generalist Manipulation Agents",
-   "firstShared": "2026-11-03",
-   "lastShared": "2026-11-03",
-   "shares": 1,
-   "topics": [
-    "손·조작",
-    "LLM·에이전트"
-   ]
-  },
-  {
    "url": "https://rikiyat.github.io/blog/weight-space-programming/",
    "title": "Sparks of Weight-Space Programming: LLMs can natively read & write neural network weights",
    "firstShared": "2026-11-03",
@@ -6520,42 +6837,6 @@
    "shares": 1,
    "topics": [
     "LLM·에이전트"
-   ]
-  },
-  {
-   "url": "https://jwang771.github.io/3dworldsimulator/",
-   "title": "3D World Simulator",
-   "firstShared": "2026-11-03",
-   "lastShared": "2026-11-03",
-   "shares": 1,
-   "topics": [
-    "월드 모델",
-    "손·조작",
-    "3D·SLAM",
-    "시뮬레이션"
-   ]
-  },
-  {
-   "url": "https://tacclaw-infinity.github.io/",
-   "title": "TacClaw-Infinity — Vision-Tactile-Language-Action Dataset",
-   "firstShared": "2026-11-02",
-   "lastShared": "2026-11-02",
-   "shares": 1,
-   "topics": [
-    "손·조작",
-    "촉각",
-    "벤치마크·데이터셋",
-    "비전·표현 학습"
-   ]
-  },
-  {
-   "url": "https://iscoyizj.github.io/SWAP-steerable-humanoid-oa-website/",
-   "title": "SWAP: Test-Time Steerable Humanoid Whole-Body Collision Avoidance",
-   "firstShared": "2026-11-02",
-   "lastShared": "2026-11-02",
-   "shares": 1,
-   "topics": [
-    "휴머노이드"
    ]
   },
   {
@@ -7020,40 +7301,6 @@
    "shares": 1,
    "topics": [
     "손·조작"
-   ]
-  },
-  {
-   "url": "https://robojepa.github.io/",
-   "title": "RoboJEPA: Scaling Robotic Latent World Models",
-   "firstShared": "2026-10-11",
-   "lastShared": "2026-11-10",
-   "shares": 2,
-   "topics": [
-    "월드 모델",
-    "비전·표현 학습"
-   ]
-  },
-  {
-   "url": "https://point-4d.github.io/",
-   "title": "Point4D: Long-range 4D Motion Reconstruction",
-   "firstShared": "2026-09-13",
-   "lastShared": "2026-11-02",
-   "shares": 2,
-   "topics": [
-    "3D·SLAM"
-   ]
-  },
-  {
-   "url": "https://de-fm.github.io/",
-   "title": "DeFM: Learning Foundation Representations from Depth for Robotics",
-   "firstShared": "2026-04-28",
-   "lastShared": "2026-11-02",
-   "shares": 2,
-   "topics": [
-    "손·조작",
-    "이동·내비게이션",
-    "3D·SLAM",
-    "비전·표현 학습"
    ]
   }
  ]
