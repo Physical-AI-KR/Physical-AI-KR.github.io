@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-25T18:47:37.789Z",
+ "updated": "2026-12-25T20:49:49.427Z",
  "source": "arXiv API metadata (CC0); papers shared in a Korean Physical AI open chat",
- "count": 268,
+ "count": 288,
  "papers": [
   {
    "id": "2612.39739",
@@ -1981,51 +1981,6 @@
    "shares": 1,
    "topics": [
     "모방학습·정책",
-    "비전·표현 학습"
-   ]
-  },
-  {
-   "id": "2609.39601",
-   "title": "GroundingPI: A Grounding Foundation Model towards Physical Intelligence with Visual Primitives",
-   "authors": [
-    "Qize Yu",
-    "Lianrui Fan",
-    "Boyu Chen",
-    "Jiaqi Liang",
-    "Xini Ding",
-    "Yue Chen",
-    "Zetian Song",
-    "Yuran Wang",
-    "Yi Zou",
-    "Kaixuan Wang",
-    "Tianxing Chen",
-    "Wenxuan Song",
-    "Bohan Zhou",
-    "Mingleyang Li",
-    "Siqiao Huang",
-    "Yuqi Ye",
-    "Caigao Jiang",
-    "Wei Wei",
-    "Ruihai Wu",
-    "Hang Zhang",
-    "Yixiao Ge",
-    "Shuchang Zhou",
-    "Shilong Liu",
-    "Xianming Liu",
-    "Ping Luo",
-    "Shiyu Huang"
-   ],
-   "category": "cs.CV",
-   "published": "2026-09-30",
-   "abstract": "Precise grounding matters. It specifies which object is the target and where that object is, even in clutter and for tiny objects, and it has to be fast enough for closed-loop control. Yet vision-language-action (VLA) and world-action models (WAMs) take perception from general-purpose vision-language and video-generation backbones, which still fail in these settings. We introduce GroundingPI, a 4B grounding foundation model that generates points and boxes as quantized coordinates in a shared vocabulary. Training combines multimodal and spatial pretraining, supervised fine-tuning, and reinforcement learning with GRPO, using supervision from public datasets and dedicated data engines. Against 44 baselines across 34 grounding benchmarks spanning 11 perceptual capabilities, GroundingPI establishes a new state of the art, averaging 73.68%, above the larger GPT-6 Astra (71.54%). As a downstream visual backbone, GroundingPI improves performance on robotic manipulation and autonomous driving. Across RoboTwin 2.0 and RoboCasa-GR1, it outperforms all evaluated backbones in all four out-of-distribution settings, with relative gains of up to 24.8% over the strongest baseline. On RoboCasa-GR1, GroundingPI trained with 50% of the demonstrations outperforms those baselines trained with 75%. Its mean open-loop L2 error on nuScenes is 0.296 m. We systematically analyze GroundingPI's pretraining in scale and data composition. Grounding quality and downstream manipulation improve with pretraining scale, with generalization tracking perceptual gains most closely. Analyzing the data recipe across these 11 perceptual capabilities shows dense grounding's substantial benefits for both, and OCR's potential as a catalyst for perceptual learning. These results support grounding as a perceptual foundation, and dedicated perceptual pretraining as a promising direction for foundation models of physical intelligence.",
-   "firstShared": "2026-11-13",
-   "lastShared": "2026-11-13",
-   "shares": 1,
-   "topics": [
-    "VLA",
-    "손·조작",
-    "자율주행",
-    "강화학습",
     "비전·표현 학습"
    ]
   },
@@ -4353,6 +4308,24 @@
    ]
   },
   {
+   "id": "2610.22371",
+   "title": "Gen4P: Video Generators are 4D Perceivers",
+   "authors": [
+    "Yitong Xia",
+    "Zeren Jiang",
+    "Chuanxia Zheng"
+   ],
+   "category": "cs.CV",
+   "published": "2026-10-15",
+   "abstract": "We introduce Gen4P, a unified framework for recovering 4D geometry and motion from monocular video. We show that a pretrained video generator can be repurposed into a feed-forward 4D perceiver without iterative denoising. Building on on-demand querying, Gen4P processes clean video latents in a single encoder pass and predicts the requested 4D attributes through a lightweight cross-attention decoder. The on-demand query formulation enables flexible spatial sampling, and our proposed continuous-time queries further provide temporal flexibility. To strengthen geometric knowledge, we propose a straightforward plug-in solution by incorporating a pretrained video-depth LoRA as a frozen geometry prior, improving overall performance without adding extra trainable parameters. Gen4P achieves state-of-the-art or competitive performance on tasks of 3D point tracking, video depth and camera pose estimation. Qualitative results on in-the-wild videos illustrate its capability of tracking complex motion while maintaining the delicate structure. Together, these results demonstrate the potential of video generative pretraining for unified 4D perception. See https://gen4p.github.io for more visual results.",
+   "firstShared": "2026-10-17",
+   "lastShared": "2026-10-17",
+   "shares": 1,
+   "topics": [
+    "3D·SLAM"
+   ]
+  },
+  {
    "id": "2609.38443",
    "title": "BIND: Binding 3D Robot Actions to 2D Image Features",
    "authors": [
@@ -4374,6 +4347,107 @@
     "손·조작",
     "3D·SLAM",
     "비전·표현 학습"
+   ]
+  },
+  {
+   "id": "2608.12932",
+   "title": "FlashDrive: Flash Vision-Language-Action Inference for Autonomous Driving",
+   "authors": [
+    "Zekai Li",
+    "Yihao Liang",
+    "Hongfei Zhang",
+    "Jian Chen",
+    "Yesheng Liang",
+    "Zhijian Liu"
+   ],
+   "category": "cs.AI",
+   "published": "2026-08-13",
+   "abstract": "Vision-Language-Action (VLA) models promise to bring end-to-end reasoning to autonomous driving, but their computational cost remains far too high for real-time control. The core challenge is structural: VLA inference is not a single bottleneck but a cascade of four. Visual encoding wastes compute on overlapping video frames; language-model prefill recomputes context that could be carried over from the previous timestep; reasoning tokens are generated serially despite low entropy; and flow-matching denoising applies uniform compute to a non-uniform velocity field. Addressing any one stage in isolation leaves the others untouched. We propose FlashDrive, an algorithm-system co-design framework that targets all four stages simultaneously. Our key insight is that each bottleneck admits a distinct, lightweight algorithmic shortcut: temporal overlap enables streaming KV-cache reuse across frames; the low per-token entropy and strong intra-block correlations of driving-domain reasoning make a non-autoregressive diffusion drafter highly effective for speculative decoding; and the velocity field's structure---sharp at the endpoints, flat in the middle---permits adaptive step caching that concentrates compute where it matters. Layered on system-level CUDA Graph compilation and kernel fusion, these techniques compound. Applied to Alpamayo 1.5-10B with W4A8 quantization, FlashDrive reduces end-to-end latency from 717ms to 151ms (4.7x) while leaving accuracy essentially unchanged: minADE6@6.4s shifts by only 0.08m, minADE1 improves, and closed-loop collision and off-road rates improve in simulation. By raising a 10B-parameter reasoning VLA from 1.4~Hz to 6.6~Hz on a single GPU, FlashDrive moves end-to-end autonomous driving substantially closer to real-time deployment.",
+   "firstShared": "2026-10-15",
+   "lastShared": "2026-10-15",
+   "shares": 1,
+   "topics": [
+    "VLA",
+    "자율주행",
+    "비전·표현 학습"
+   ]
+  },
+  {
+   "id": "2610.20584",
+   "title": "Player-1: Learning to Play from Synthetic Experience",
+   "authors": [
+    "Mingyu Ouyang",
+    "Yiran Wang",
+    "Siyuan Hu",
+    "Xingyilang Yin",
+    "Huiqiang Sun",
+    "Guangzhi Wang",
+    "Junfu Pu",
+    "Cheng Cheng",
+    "Honghao Chen",
+    "Mike Zheng Shou",
+    "Ying Shan",
+    "Hwee Tou Ng"
+   ],
+   "category": "cs.CV",
+   "published": "2026-10-14",
+   "abstract": "Computer-use agents have demonstrated strong capabilities in interpreting screens and executing keyboard and mouse actions. However, games, with their visually rich worlds and diverse mechanics, remain challenging and offer a demanding next step toward general digital control. Current game-agent learning pipelines often rely on large-scale demonstrations with limited coverage of dynamic game states, while scalable environments for interactive training remain difficult to obtain. We introduce Player-1, a post-training framework for learning to play from synthetic experience. We extend the computer-use action space with relative pointer motion, sustained inputs, and composite actions. For supervised initialization, we construct Player-1-Data, 6,044 curated gameplay trajectories with annotated task instructions and per-step reasoning. To support interactive reinforcement learning, we develop Player-1-Gym, sixteen synthetic 2D and 3D environments designed around recurring control demands shared across games. Programmatically verifiable rewards and randomized observations and control dynamics support multi-environment reinforcement learning with PPO. The resulting Player-1-9B and Player-1-35B-A3B improve MineDojo-300 success over their SFT policies by 27.8 and 17.7 percentage points, respectively. Player-1-9B reaches 38.33% success compared with 23.29% for the strongest evaluated baseline, with further gains over SFT on ViZDoom-10 and GameWorld. Further analyses show increasing use of composite actions during RL and confirm that cross-game transfer scales with synthetic environment diversity. We demonstrate that learning from synthetic experience substantially improves gameplay performance beyond supervised initialization and enables transfer beyond the RL training suite, while broadly preserving base-model general capabilities.",
+   "firstShared": "2026-10-15",
+   "lastShared": "2026-10-15",
+   "shares": 1,
+   "topics": [
+    "강화학습"
+   ]
+  },
+  {
+   "id": "2610.07681",
+   "title": "EigenDEXplore: Structured Exploration for Dexterous Manipulation with Human Priors",
+   "authors": [
+    "Harsh Gupta",
+    "Tyler Ga Wei Lum",
+    "Changhao Wang",
+    "Chuer Pan",
+    "C. Karen Liu",
+    "Jeannette Bohg",
+    "Shuran Song"
+   ],
+   "category": "cs.RO",
+   "published": "2026-10-06",
+   "abstract": "Dexterous manipulation poses a challenging high-dimensional optimization problem, as useful behaviors require coordinated motion across many hand joints. In reinforcement learning (RL) and sampling-based trajectory optimization, exploration commonly relies on independent robot joint perturbations, making coordinated behaviors difficult to discover. Prior work reduces this search space for grasp learning using low-dimensional spaces of coordinated joint motions learned from human hand data, but this restricts the expressivity required for general manipulation. Some combine learned and joint-space actions to restore expressivity, but this increases dimensionality and introduces redundancy. We study these effects across diverse manipulation settings, varying action dimensionality, exploration strategy, and the source of human data. Our experiments suggest that human-motion priors are most effective when used to structure exploration rather than change the action representation. Motivated by this finding, we propose EigenDEXplore, which induces correlated exploration by adding perturbations along human-derived eigenvectors to independent joint-space noise, leaving the action space unchanged. Across multiple dexterous hands, EigenDEXplore consistently outperforms joint-space and learned action-space baselines in grasping, in-hand reorientation, and contact-rich manipulation. These gains span unstructured and reference-guided RL, trajectory optimization, and sim-to-real deployment, and are largest in settings with less reward shaping and curriculum design.",
+   "firstShared": "2026-10-15",
+   "lastShared": "2026-10-15",
+   "shares": 1,
+   "topics": [
+    "손·조작",
+    "시뮬레이션",
+    "강화학습"
+   ]
+  },
+  {
+   "id": "2610.15794",
+   "title": "$Δ$ Flow Matching for Robot Foundation Models",
+   "authors": [
+    "Kuangji Zuo",
+    "Tuo An",
+    "Xinying Guo",
+    "Gen Li",
+    "Mengfei Zhao",
+    "Jiaqi Bai",
+    "Bofan Lyu",
+    "Zhuoyuan Yu",
+    "Jinghan Yang",
+    "Jiayi Li",
+    "Jindou Jia",
+    "Jianfei Yang"
+   ],
+   "category": "cs.RO",
+   "published": "2026-10-11",
+   "abstract": "Flow matching is a common generative recipe for robot foundation models. Vision-language-action models (VLAs) generate action chunks, while world-action models (WAMs) additionally generate future visual states. Both start generation from a fixed Gaussian prior, despite temporal continuity between past and future states and actions. This requires costly training and iterative sampling, especially for WAMs with an additional visual branch. We introduce $Δ$-flow, which constructs the source from recent history with mild noise rather than from a fixed Gaussian prior. This moves the source closer to the target, reducing transport to a small residual $Δ$ that can be learned efficiently and enables single-step inference. We integrate $Δ$-flow into the VLA policy $π_{0.5}$ and the WAM policies ImageWAM and Fast-WAM. On LIBERO, ImageWAM reaches 90% success in one epoch rather than six, and Fast-WAM reaches 95% in two epochs rather than eight. With LoRA fine-tuning, $π_{0.5}$ exceeds its baseline's five-epoch performance after one epoch. Single-step inference gives $1.54\\times$, $2.49\\times$, and $4.45\\times$ speedups on $π_{0.5}$, ImageWAM, and Fast-WAM, respectively. It preserves action smoothness, achieving a $4.5\\times$ reduction in action jerk compared with one-step Gaussian sampling. $Δ$-flow reaches state-of-the-art generalization performance on LIBERO-Plus. Action-history sources can be applied to pretrained WAM policies without retraining. Replacing the Gaussian action source at inference largely preserves task success with a single sampling step and can slightly improve it. We further study how action representation and visual information in action learning affect history-to-future prediction in $Δ$-flow. These results show that $Δ$-flow is simple yet effective, improving the efficiency and generalization of robot foundation models.",
+   "firstShared": "2026-10-15",
+   "lastShared": "2026-10-15",
+   "shares": 1,
+   "topics": [
+    "VLA"
    ]
   },
   {
@@ -4406,6 +4480,187 @@
    "lastShared": "2026-10-15",
    "shares": 1,
    "topics": []
+  },
+  {
+   "id": "2605.09196",
+   "title": "RigidFormer: Learning Rigid Dynamics using Transformers",
+   "authors": [
+    "Zhiyang Dou",
+    "Minghao Guo",
+    "Haixu Wu",
+    "Doug Roble",
+    "Tuur Stuyck",
+    "Wojciech Matusik"
+   ],
+   "category": "cs.CV",
+   "published": "2026-05-09",
+   "abstract": "Learning-based simulation of multi-object rigid-body dynamics remains difficult because contact is discontinuous and errors compound over long horizons. Most existing methods remain tied to mesh connectivity and vertex-level message passing, which limits their applicability to mesh-free inputs such as point clouds and leads to high computational cost. Efficiently modeling high-fidelity rigid-body dynamics from mesh-free representations therefore remains challenging. We introduce RigidFormer, an object-centric Transformer-based model that learns mesh-free rigid-body dynamics with controllable integration step sizes. RigidFormer reasons at the object level and advances each object through compact anchors; Anchor-Vertex Pooling enriches these anchors with local vertex features, retaining contact-relevant geometry without dense vertex-level interaction. We propose Anchor-based RoPE to make attention aware of the objects' spatial layout while respecting the unordered nature of objects and anchors: object-token processing is permutation-equivariant, and the mean-pooled anchor descriptor is invariant to anchor reindexing. RigidFormer further enforces rigidity by projecting updates onto the rigid-body manifold using differentiable Kabsch alignment. On standard benchmarks, RigidFormer outperforms or matches mesh-based baselines using point inputs, runs faster, generalizes to unseen point resolutions and across datasets, and scales to 200+ objects; we also show a preliminary extension to command-conditioned articulated bodies by treating body parts as interacting object-level components. Project page: https://frank-zy-dou.github.io/projects/RigidFormer/",
+   "firstShared": "2026-10-14",
+   "lastShared": "2026-10-14",
+   "shares": 1,
+   "topics": [
+    "3D·SLAM"
+   ]
+  },
+  {
+   "id": "2609.39601",
+   "title": "GroundingPI: A Grounding Foundation Model towards Physical Intelligence with Visual Primitives",
+   "authors": [
+    "Qize Yu",
+    "Lianrui Fan",
+    "Boyu Chen",
+    "Jiaqi Liang",
+    "Xini Ding",
+    "Yue Chen",
+    "Zetian Song",
+    "Yuran Wang",
+    "Yi Zou",
+    "Kaixuan Wang",
+    "Tianxing Chen",
+    "Wenxuan Song",
+    "Bohan Zhou",
+    "Mingleyang Li",
+    "Siqiao Huang",
+    "Yuqi Ye",
+    "Caigao Jiang",
+    "Wei Wei",
+    "Ruihai Wu",
+    "Hang Zhang",
+    "Yixiao Ge",
+    "Shuchang Zhou",
+    "Shilong Liu",
+    "Xianming Liu",
+    "Ping Luo",
+    "Shiyu Huang"
+   ],
+   "category": "cs.CV",
+   "published": "2026-09-30",
+   "abstract": "Precise grounding matters. It specifies which object is the target and where that object is, even in clutter and for tiny objects, and it has to be fast enough for closed-loop control. Yet vision-language-action (VLA) and world-action models (WAMs) take perception from general-purpose vision-language and video-generation backbones, which still fail in these settings. We introduce GroundingPI, a 4B grounding foundation model that generates points and boxes as quantized coordinates in a shared vocabulary. Training combines multimodal and spatial pretraining, supervised fine-tuning, and reinforcement learning with GRPO, using supervision from public datasets and dedicated data engines. Against 44 baselines across 34 grounding benchmarks spanning 11 perceptual capabilities, GroundingPI establishes a new state of the art, averaging 73.68%, above the larger GPT-6 Astra (71.54%). As a downstream visual backbone, GroundingPI improves performance on robotic manipulation and autonomous driving. Across RoboTwin 2.0 and RoboCasa-GR1, it outperforms all evaluated backbones in all four out-of-distribution settings, with relative gains of up to 24.8% over the strongest baseline. On RoboCasa-GR1, GroundingPI trained with 50% of the demonstrations outperforms those baselines trained with 75%. Its mean open-loop L2 error on nuScenes is 0.296 m. We systematically analyze GroundingPI's pretraining in scale and data composition. Grounding quality and downstream manipulation improve with pretraining scale, with generalization tracking perceptual gains most closely. Analyzing the data recipe across these 11 perceptual capabilities shows dense grounding's substantial benefits for both, and OCR's potential as a catalyst for perceptual learning. These results support grounding as a perceptual foundation, and dedicated perceptual pretraining as a promising direction for foundation models of physical intelligence.",
+   "firstShared": "2026-10-13",
+   "lastShared": "2026-11-13",
+   "shares": 2,
+   "topics": [
+    "VLA",
+    "손·조작",
+    "자율주행",
+    "강화학습",
+    "비전·표현 학습"
+   ]
+  },
+  {
+   "id": "2610.09117",
+   "title": "Workhorse: Learning Robust Whole-Body Humanoid Loco-Manipulation from Human Data",
+   "authors": [
+    "Songbo Hu",
+    "Qiayuan Liao",
+    "Yufeng Chi",
+    "Kevin Zakka",
+    "Yakun Sophia Shao",
+    "Pieter Abbeel",
+    "Koushil Sreenath"
+   ],
+   "category": "cs.RO",
+   "published": "2026-10-06",
+   "abstract": "Humanoid robots still struggle to plan contact-rich whole-body manipulation from egocentric RGB and proprioception. Workhorse learns such manipulation from robot-free human demonstrations. A visual planner predicts five-link targets: the poses of the torso, both wrists, and both feet. A reinforcement-learning whole-body tracker follows them on the robot. Both policies train separately on the same recorded human poses, without retargeting. We augment the training data of each policy to imitate the errors that the other makes at deployment. On a real Unitree G1, Workhorse transport boxes with its hands and a kick, catches a thrown box, and topples and climbs a suitcase. During box transport, we show recoveries after a person pushes the robot or takes the box away. In a simulated copy of the demonstration room, the system completes box transport in 77% of episodes, and in 64% under 40 N.s pushes. With both policies retrained from the same demonstrations, a simulated second humanoid completes box transport in 83% of episodes without pushes.",
+   "firstShared": "2026-10-13",
+   "lastShared": "2026-10-13",
+   "shares": 1,
+   "topics": [
+    "휴머노이드",
+    "손·조작"
+   ]
+  },
+  {
+   "id": "2610.10288",
+   "title": "TouchScale: 500 Hours of Human Vision and Touch for Visual-Tactile Learning",
+   "authors": [
+    "Dayou Li",
+    "Hao Wang",
+    "Qianqian Yang",
+    "Zihao Zhu",
+    "Haoquan Fang",
+    "Ziyao Zeng",
+    "Yan Han",
+    "Zihan Wang",
+    "Yan Wang",
+    "Baoru Huang",
+    "Dilin Wang",
+    "Kenji Shimada",
+    "Yiyue Luo",
+    "Manling Li",
+    "Teresa Lv",
+    "Mustafa Mukadam",
+    "Rakesh Ranjan",
+    "Ruohan Zhang",
+    "Qi He",
+    "Changliu Liu",
+    "Xu Chen",
+    "Marco Pavone",
+    "Bangya Liu",
+    "Jiachen Li",
+    "Masayoshi Tomizuka",
+    "Zhiwen Fan"
+   ],
+   "category": "cs.CV",
+   "published": "2026-10-07",
+   "abstract": "Large-scale egocentric human interaction data is becoming an important source of physical supervision for embodied learning, yet video alone leaves the contact and pressure that characterize physical interaction unrecorded. Recent visual-tactile datasets provide this missing supervision, but their synchronized tactile data remain far smaller in volume than human video. Moreover, the largest resources often merge recordings from different sensors or annotation procedures, which makes the effect of data scale difficult to isolate. We therefore introduce TouchScale, a 500-hour dataset of contact-rich human interaction recorded with a single unified wearable setup. Its approximately 2K predefined task descriptions span everyday activities and structured manipulation, and each recording temporally aligns egocentric RGB-D video with wrist RGB video and dense full-hand bimanual tactile measurements. Compared with prior tactile data, training on the full TouchScale raises zero-shot contact IoU on data from an unseen tactile sensor from 0.134 to 0.383. Pretraining a visual encoder on TouchScale also yields the highest action recognition accuracy on three benchmarks among the compared visual-tactile datasets. Used for visual-tactile mid-training of a robot policy, TouchScale improves the average real-world success rate across four contact-rich manipulation tasks from 22.5% to 57.5%. With the sensor and collection protocol held fixed, both zero-shot tactile prediction and robot success show an overall upward trend as more TouchScale data is used. These results suggest that human visual-tactile data collected at scale with consistent sensing benefits both perception and robot manipulation. We will publicly release TouchScale, including all synchronized visual-tactile recordings and reconstructed object models, to support future research on scalable visual-tactile learning.",
+   "firstShared": "2026-10-13",
+   "lastShared": "2026-10-13",
+   "shares": 1,
+   "topics": [
+    "모방학습·정책",
+    "손·조작",
+    "촉각",
+    "비전·표현 학습"
+   ]
+  },
+  {
+   "id": "2610.02759",
+   "title": "Proprioceptive Sketches as Long-Horizon Intent for Generative Action Policies",
+   "authors": [
+    "Fangyuan Wang",
+    "Songhao Huang",
+    "Haoxiang Sun",
+    "Shipeng Lyu",
+    "Chengyang He",
+    "Anqing Duan",
+    "Peng Zhou",
+    "David Navarro-Alarcon"
+   ],
+   "category": "cs.RO",
+   "published": "2026-10-02",
+   "abstract": "Generative robot policies predict short action chunks but lack explicit long-horizon intent. Recent methods expose longer-horizon structure through language plans, subgoal images, or video forecasts, which are costly to generate and still need to be translated into robot motion. Predicting future robot motions avoids this translation, but a dense, time-indexed trajectory requires numerous parameters to cover the full remaining task, and over a short horizon it largely repeats the action chunk and adds little guidance for action generation. We propose Proprioceptive Action Models (PAM), which jointly generate a compact, timing-free sketch of the robot's remaining joint-space path and a dense executable action chunk within a single transformer denoiser. The sketch parameterizes the path by arc length rather than time, capturing geometric intent invariant to execution timing. Block-causal attention and a staggered denoising schedule maintain directed sketch-to-action dependence, ensuring the action tokens condition on a progressively cleaner sketch throughout sampling. In simulation, PAM improves over its action-only counterparts on Push-T and LIBERO-Long; on four real-world bimanual tasks, it raises success from 47.5% to 75.0%. Project page: https://nicehiro.github.io/pam_dp/",
+   "firstShared": "2026-10-12",
+   "lastShared": "2026-10-12",
+   "shares": 1,
+   "topics": [
+    "모방학습·정책",
+    "손·조작"
+   ]
+  },
+  {
+   "id": "2605.15492",
+   "title": "FLASH: Efficient Visuomotor Policy via Sparse Sampling",
+   "authors": [
+    "Jiaqi Bai",
+    "Jindou Jia",
+    "Yuxuan Hu",
+    "Gen Li",
+    "Xiangyu Chen",
+    "Tuo An",
+    "Kuangji Zuo",
+    "Jianfei Yang"
+   ],
+   "category": "cs.RO",
+   "published": "2026-05-15",
+   "abstract": "Generative models such as diffusion and flow matching have become dominant paradigms for visuomotor policy learning, yet their reliance on iterative denoising incurs high inference latency incompatible with real-time robotic control. We present Fast Legendre-polynomial Action policy via Sparse History-anchored flow (FLASH Policy), which replaces discrete action-chunk generation with continuous Legendre polynomial trajectory representation. Specifically, by fitting expert demonstrations under sparse temporal sampling, FLASH enables a single inference to cover a significantly extended action horizon. To further accelerate generation, FLASH initiates the flow matching process from history polynomial coefficients rather than uninformative Gaussian noise, shortening the transport distance and enabling accurate single-step inference. Moreover, analytic polynomial differentiation directly provides desired velocity feed-forward signals to the torque controller without numerical approximation. Extensive experiments on five simulated and two real-world manipulation tasks demonstrate that FLASH achieves state-of-the-art success rates ($\\ge 92\\%$ across all tasks), a per-episode inference time of $31.40\\,ms$ (up to $175\\times$ faster than diffusion policies and $18\\times$ faster than prior flow matching policies), up to $4\\times$ faster training convergence than ACT, and $5\\times$ to $7\\times$ reduction in controller tracking error compared to discrete-action baselines.",
+   "firstShared": "2026-10-12",
+   "lastShared": "2026-10-12",
+   "shares": 1,
+   "topics": [
+    "모방학습·정책",
+    "손·조작"
+   ]
   },
   {
    "id": "2610.12424",
@@ -4466,6 +4721,216 @@
    ]
   },
   {
+   "id": "2610.12464",
+   "title": "What 30,000 Hours of Ego-centric Video Does Not Teach",
+   "authors": [
+    "Jiahua Dong",
+    "Anurag Bagchi",
+    "Yash Jangir",
+    "Muhammad Zubair Irshad",
+    "Sergey Zakharov",
+    "Martial Hebert",
+    "Homanga Bharadhwaj",
+    "Yu-Xiong Wang",
+    "Vitor Campagnolo Guizilini",
+    "Pavel Tokmakov"
+   ],
+   "category": "cs.CV",
+   "published": "2026-10-08",
+   "abstract": "World models offer a promising alternative to physics-based simulators, yet remain far from practical deployment. We ask how far scaling ego-centric human video takes them, using a dataset of 30,000 hours spanning over 1,000 scene types and 14,000 contributors. Rather than relying on opaque downstream metrics, we directly evaluate agent and object-interaction fidelity on a challenging out-of-distribution benchmark. Increasing training data by 100x improves both, but unevenly: the agent is modeled well, while object fidelity remains far lower and improves slowly. We show that the agent gains need not come from data, and a careful visual conditioning design saturates fidelity with a fraction of it, which lets us measure object fidelity on its own and discover its saturation point. We then introduce a supervision scheme that shifts capacity from scene appearance toward object dynamics, improving object fidelity though a substantial gap remains. Finally, our conclusions transfer to downstream humanoid modeling. Overall, our results suggest that scaling ego-centric data brings agent modeling close to its limit while leaving its effects on the world far behind, and that closing this gap will depend on how models are trained, not only on how much data they see.",
+   "firstShared": "2026-10-11",
+   "lastShared": "2026-10-11",
+   "shares": 1,
+   "topics": [
+    "월드 모델",
+    "휴머노이드"
+   ]
+  },
+  {
+   "id": "2610.12465",
+   "title": "A Balanced Data Diet: Addressing the Exploration Bottleneck in Mega-Scale RL for Robot Control",
+   "authors": [
+    "Octi Zhang",
+    "Mateo Guaman Castro",
+    "Patrick Yin",
+    "Ignacio Dagnino",
+    "Abhishek Gupta",
+    "Rosario Scalise",
+    "Byron Boots"
+   ],
+   "category": "cs.RO",
+   "published": "2026-10-08",
+   "abstract": "General-purpose robots must perform a wide range of tasks from agile locomotion to dexterous manipulation. While sim-to-real reinforcement learning (RL) has proven to be a useful tool for this goal, current RL pipelines depend on engineering-heavy, per-task structural priors such as shaped rewards and demonstrations. Recent work has shown that diverse simulator resets, combined with massively parallel simulation, can alleviate much of this engineering burden on several manipulation problems. However, we find that naively scaling this paradigm to more precise or dynamic problems remains non-trivial. While simulator resets can help with exploration, uniformly sampling over this distribution wastes a growing fraction of learning experience on task configurations the policy has already mastered or cannot yet attempt. This makes it challenging to see the expected benefits of scaling parallel environments for RL, since much of the learning signal in a batch is wasted during learning. To mitigate this, we introduce Success Guided Sampling (SGS), a simple adaptive sampler that concentrates RL training on task configurations around the frontier of the policy's capabilities. Doing so allows large-scale simulated RL to make the most out of the experience in a batch, enabling much more effective scaling to large-scale parallel simulation. Across experiments using up to $2^{20}$ (over one million) parallel environments, SGS enables RL to solve challenging multi-terrain quadruped locomotion and contact-rich assembly tasks that prior methods fail to solve. Finally, we distill the learned manipulation policies into RGB-based policies and demonstrate zero-shot transfer to several challenging assembly tasks on real hardware. Project website: https://sgs-rl.github.io/.",
+   "firstShared": "2026-10-11",
+   "lastShared": "2026-10-11",
+   "shares": 1,
+   "topics": [
+    "손·조작",
+    "이동·내비게이션",
+    "시뮬레이션",
+    "강화학습",
+    "계획·제어"
+   ]
+  },
+  {
+   "id": "2609.23968",
+   "title": "Opt2VLA: Force-Aware Vision-Language-Action for Contact-Rich Humanoid Whole-Body Manipulation",
+   "authors": [
+    "Fukang Liu",
+    "Yipu Chen",
+    "Jaehwi Jang",
+    "Danfei Xu",
+    "Zsolt Kira",
+    "Ye Zhao"
+   ],
+   "category": "cs.RO",
+   "published": "2026-09-21",
+   "abstract": "Humanoid robots are expected to perform diverse human-level tasks in daily environments, many of which require precise regulation of interaction forces. While recent vision-language-action (VLA) models have shown promise for semantic planning and visuomotor control, existing humanoid systems primarily represent actions through geometric motion goals and rely on whole-body controllers focused on motion tracking, with limited explicit reasoning or control of interaction forces. This limitation is particularly relevant in contact-rich tasks, where geometrically similar motions may require different force regimes depending on the task context and where visual observations may become unreliable after contact. In this work, we present Opt2VLA, a force-aware VLA framework that introduces explicit force commands at the VLA-to-control interface for humanoid whole-body manipulation. A single multi-task VLA policy jointly predicts both geometric motion goals and continuous contact-force references, which are tracked by task-specific reinforcement learning (RL)-based whole-body controllers. To provide scalable and physically grounded supervision, we generate dynamically feasible and contact-consistent training data via whole-body trajectory optimization (TO) with explicit force references. We evaluate Opt2VLA on three contact-rich humanoid tasks and show that explicit force conditioning enables more accurate and consistent force regulation than motion-only control, while physically grounded torque supervision from TO further improves force tracking accuracy and stability. Closed-loop evaluations further demonstrate language-conditioned force modulation with Opt2VLA in simulation and on humanoid hardware.",
+   "firstShared": "2026-10-09",
+   "lastShared": "2026-10-09",
+   "shares": 1,
+   "topics": [
+    "VLA",
+    "모방학습·정책",
+    "휴머노이드",
+    "손·조작",
+    "강화학습",
+    "비전·표현 학습"
+   ]
+  },
+  {
+   "id": "2610.07961",
+   "title": "IronMan: Information-Constrained Video-Action Learning for Robot Manipulation",
+   "authors": [
+    "Yuanshuo Zhang",
+    "Wenzhe Zhao",
+    "Zixing Lei",
+    "Bin Chen",
+    "Siheng Chen"
+   ],
+   "category": "cs.RO",
+   "published": "2026-10-06",
+   "abstract": "Video Action Models (VAMs) couple visual dynamics modeling with action generation for robot manipulation. However, video representations are not naturally suited to action generation, as exposing the action policy to excessive visual detail can impair its generalization ability. Therefore, we introduce IronMan (Information-constRained videO-actioN learning for robot MANipulation), a robust video-action learning framework built on the information bottleneck principle. The core principle of this framework is to impose information constraints that suppress irrelevant visual information while preserving action-relevant dynamics cues. IronMan employs a dynamics-aware bottleneck that distills noisy, entangled one-step video features into compact world representations. Extensive simulation and real-world experiments demonstrate strong in-distribution (ID) performance and out-of-distribution (OOD) robustness while maintaining efficient inference. IronMan achieves success rates of 99.0% on LIBERO and 79.4% on RoboTwin clean2clean, outperforming all the evaluated baselines. Under OOD shifts, IronMan achieves a success rate of 79.1% on LIBERO-Plus, exceeding the strongest baseline by 10.4 percentage points. Project page: https://youngsoul0731.github.io/ironman-project-page/",
+   "firstShared": "2026-10-08",
+   "lastShared": "2026-10-08",
+   "shares": 1,
+   "topics": [
+    "손·조작"
+   ]
+  },
+  {
+   "id": "2610.10528",
+   "title": "Long-WAM: Scaling the Context of World-Action Models",
+   "authors": [
+    "Wei Huang",
+    "Bohan Zhang",
+    "Chenzhi Liu",
+    "Isabella Liu",
+    "Shuai Yang",
+    "Weian Mao",
+    "Luozhou Wang",
+    "Yicheng Xiao",
+    "Weifeng Lin",
+    "Qixin Hu",
+    "Bryan Chu",
+    "Sifei Liu",
+    "Linxi Fan",
+    "Xiaojuan Qi",
+    "Song Han",
+    "Yukang Chen"
+   ],
+   "category": "cs.RO",
+   "published": "2026-10-07",
+   "abstract": "Real-time robot control demands enough visual history to infer motion and task progress, but processing that history can delay action. We present Long-WAM, a model-system framework for scaling the context of causal world-action models under real-time control constraints. Our central finding is that access to history is not the same as using it: longer histories pay off far more when the video foundation is pretrained autoregressively (AR). We first learn causal prediction from robot and egocentric videos without action labels, then preserve this history-to-future structure during world-action adaptation. On RoboCasa GR-1, increasing context from 0.0 to 19.2 seconds raises success from 63.3% to 78.7%, whereas a bidirectionally pretrained initialization shows no net gain; robot-domain AR pretraining further raises peak success on GR-1 and LIBERO-Long. Long-WAM also achieves the best results among compared methods on LIBERO-Long, RoboTwin 2.0, and DOMINO. Streaming observation encoding, asynchronous execution, and hardware-specific acceleration enable deployment on RTX 5090, DGX Spark, and Jetson AGX Thor without dropping future prediction; on RTX 5090, each action chunk, including future-video latent prediction, takes 107.4 ms. Real-time deployment on Unitree G1 and YAM supports dynamic and long-horizon manipulation, including 95% success on dynamic cup stacking, where Pi0.5 and Fast-WAM succeed in none of 20 trials. As a memory-informed executor, Long-WAM also complements higher-level planning in composite tasks.",
+   "firstShared": "2026-10-08",
+   "lastShared": "2026-10-08",
+   "shares": 1,
+   "topics": [
+    "손·조작"
+   ]
+  },
+  {
+   "id": "2511.19433",
+   "title": "Mixture of Horizons in Action Chunking",
+   "authors": [
+    "Dong Jing",
+    "Gang Wang",
+    "Jiaqi Liu",
+    "Weiliang Tang",
+    "Zelong Sun",
+    "Yunchao Yao",
+    "Zhenyu Wei",
+    "Yunhui Liu",
+    "Zhiwu Lu",
+    "Mingyu Ding"
+   ],
+   "category": "cs.RO",
+   "published": "2025-11-24",
+   "abstract": "Vision-language-action (VLA) models have shown remarkable capabilities in robotic manipulation, but their performance is sensitive to the $\\textbf{action chunk length}$ used during training, termed $\\textbf{horizon}$. Our empirical study reveals an inherent trade-off: longer horizons provide stronger global foresight but degrade fine-grained accuracy, while shorter ones sharpen local control yet struggle on long-term tasks, implying fixed choice of single horizons being suboptimal. To mitigate the trade-off, we propose a $\\textbf{mixture of horizons (MoH)}$ strategy. MoH rearranges the action chunk into several segments with different horizons, processes them in parallel with a shared action transformer, and fuses outputs with a light linear gate. It has three appealing benefits. 1) MoH exploits long-term foresight and short-term precision jointly within a single model, improving both performance and generalizability to complex tasks. 2) MoH is plug-and-play for full-attention action modules with minimal training or inference overhead. 3) MoH enables dynamic inference with adaptive horizons, which selects stable actions through cross-horizon consensus, achieving 2.5$\\times$ higher throughput than baselines while preserving superior performance. Extensive experiments over flow-based policies $π_0$, $π_{0.5}$, and one-step regression policy $π_{\\text{reg}}$ demonstrate that MoH yields consistent and significant gains on both simulations and real-world tasks. Notably, under mixed-task setting, $π_{0.5}$ with MoH reaches a new state-of-the-art with 99$\\%$ average success rate on LIBERO after only $30k$ training iterations. Project page: https://timsty1.github.io/moh/",
+   "firstShared": "2026-10-08",
+   "lastShared": "2026-10-08",
+   "shares": 1,
+   "topics": [
+    "VLA",
+    "손·조작"
+   ]
+  },
+  {
+   "id": "2610.04198",
+   "title": "ALoDLM: Adaptively Looped Diffusion Language Models",
+   "authors": [
+    "Liancheng Fang",
+    "Zhuowei Li",
+    "Youngeun Kim",
+    "Tianchen Zhao",
+    "Rajat Koner",
+    "Jiaye Wu",
+    "Linghan Xu",
+    "Xuanbai Chen",
+    "Xiang Xu",
+    "Zheng Zhang",
+    "Jakub Zablocki",
+    "Nishant Sankaran",
+    "Yifan Xing"
+   ],
+   "category": "cs.AI",
+   "published": "2026-10-03",
+   "abstract": "Diffusion language models (DLMs) enable fast generation by predicting multiple tokens in parallel, but their practical adoption remains limited by a persistent quality gap relative to comparably sized autoregressive (AR) models. We attribute this gap to a computation-difficulty mismatch: within a partially observed sequence, some unknown tokens are easy to predict, while others require substantially more computation. Existing DLMs nevertheless apply uniform computational depth to all unknown positions at each denoising step. We introduce ALoDLM, which replaces uniform computation with token-adaptive latent recurrence. At each denoising step, ALoDLM iteratively refines latent representations and allocates computation according to token difficulty. Tokens ready to commit are fed back as discrete context, while unresolved tokens retain and further refine their latent states through additional recurrent passes. To learn token prediction and computation allocation jointly, we formulate token-wise computation schedules as latent variables and derive a conditional negative evidence lower bound (NELBO). We train ALoDLM at 1.7B and 8B parameter scales. Across eleven benchmarks, ALoDLM outperforms all evaluated DLMs and the corresponding AR baselines in average benchmark score at both scales. ALoDLM also retains fast parallel decoding, yielding a strong quality-efficiency trade-off among evaluated autoregressive and diffusion models under optimized inference engines.",
+   "firstShared": "2026-10-07",
+   "lastShared": "2026-10-07",
+   "shares": 1,
+   "topics": [
+    "LLM·에이전트"
+   ]
+  },
+  {
+   "id": "2610.02204",
+   "title": "Reconstruct, Practice, Go Real: Guided Self-Improvement for Embodied Agents",
+   "authors": [
+    "Yen-Jen Wang",
+    "Haozhe Jiang",
+    "Shuying Deng",
+    "Haoru Xue",
+    "Weirui Ye",
+    "Rocky Duan",
+    "Nika Haghtalab",
+    "S. Shankar Sastry",
+    "Pieter Abbeel",
+    "Haozhi Qi"
+   ],
+   "category": "cs.RO",
+   "published": "2026-10-01",
+   "abstract": "Building reliable robot capabilities across diverse tasks requires substantial human effort to develop and maintain skills, design rewards, and integrate perception with control. We present Reconstruct, Practice, Go Real (RPG), a framework for autonomous improvement of robot execution systems without updating model weights. RPG identifies manipulation capabilities in an offline dataset and constructs related practice tasks in simulation. During practice, RPG uses execution feedback, privileged simulator state, and available dataset videos to diagnose failures. It develops new reusable symbolic skills, refines existing skills, and revises the system prompt based on these diagnoses. Cross-task evaluation tests individual candidate changes and merged revisions before they are retained for reuse. At test time, a multimodal LLM uses the resulting system prompt and skill library to coordinate perception and robot control. On held-out initializations of 22 manipulation tasks, RPG improves task success from 28.6% after the first practice round to 95.0% after 15 rounds, outperforming all evaluated baselines, including ASPIRE (75.5%) and CaP-Agent0 powered by GPT-6 Astra Pro (60.0%). After a common calibration and hardware-adaptation procedure, the frozen system succeeds in all 30 physical trials, with ten trials on each of three tasks. Project Website: https://rpg-robot.github.io/",
+   "firstShared": "2026-10-06",
+   "lastShared": "2026-10-06",
+   "shares": 1,
+   "topics": [
+    "손·조작",
+    "3D·SLAM",
+    "LLM·에이전트"
+   ]
+  },
+  {
    "id": "2608.24115",
    "title": "PonderPounce: A Pretrained MLLM as an Episode Context Engine for Robot Control",
    "authors": [
@@ -4484,6 +4949,59 @@
    "topics": [
     "VLA",
     "계획·제어"
+   ]
+  },
+  {
+   "id": "2610.03710",
+   "title": "EyeRobot 2.0: Active Gaze for Precise Manipulation without Wrist Cameras",
+   "authors": [
+    "Kush Hari",
+    "Justin Kerr",
+    "Nidhya Shivakumar",
+    "Samarth Mahapatra",
+    "Carmelo Sferrazza",
+    "Jiahui Lei",
+    "Jitendra Malik",
+    "C. Karen Liu",
+    "Ken Goldberg",
+    "Angjoo Kanazawa"
+   ],
+   "category": "cs.RO",
+   "published": "2026-10-02",
+   "abstract": "Inspired by human vision, we introduce a framework using active gaze to enable fine-grained bimanual manipulation with only a single stereo camera. EyeRobot 2.0 physically attends to a 3D fixation point in the scene by swiveling two eye viewpoints to center their gaze on it. The resulting images are processed foveally by allocating more visual tokens to the image centers, focusing computation on task-relevant features. Such Active Visual Fixation (AVF) requires carefully coordinated gaze during task execution, which we accomplish hierarchically by first training a low-level gaze servoing policy conditioned on a goal object, then training a target selector which emits fixation goals based on task progress. Both modules are trained with RL on real-world data: the first is trained with a dense geometric reward and the second co-trains with the BC gripper policy which allows it to discover fixation sequences that can resemble a human's fixation sequence while performing the task. EyeRobot 2.0 further takes advantage of fixation by canonicalizing gripper information into a fixation-relative SE(3) frame, which compacts the size of the action distribution to learn. We collect teleoperation data for 7 real-world and 6 simulated tasks, and conduct over 1000 physical and 1800 simulated robot trials comparing EyeRobot 2.0 against passive stereo and ego + wrist camera policies trained on the same data. Removing wrist cameras is costly for standard policies: with only passive stereo, real-world success drops from 52% to 27%. EyeRobot 2.0 closes this gap with only stereo, outperforming passive stereo by 40% in real and 20% in sim. It matches ego + wrist policies when their wrist views are clear (69% vs. 64%), and more than doubles their success when grasped objects occlude the wrist cameras (48% vs. 22%)",
+   "firstShared": "2026-10-05",
+   "lastShared": "2026-10-05",
+   "shares": 1,
+   "topics": [
+    "손·조작"
+   ]
+  },
+  {
+   "id": "2606.19531",
+   "title": "ImageWAM: Do World Action Models Really Need Video Generation, or Just Image Editing?",
+   "authors": [
+    "Yuyang Zhang",
+    "Wenyao Zhang",
+    "Zekun Qi",
+    "He Zhang",
+    "Haitao Lin",
+    "Jingbo Zhang",
+    "Yao Mu",
+    "Xiaokang Yang",
+    "Wenjun Zeng",
+    "Xin Jin"
+   ],
+   "category": "cs.CV",
+   "published": "2026-06-17",
+   "abstract": "World Action Models (WAMs) commonly rely on video generation to bridge visual world modeling and robot control. However, video-based WAMs face three coupled limitations: dense multi-frame future tokens make inference costly, full video prediction spends capacity on action-irrelevant temporal and appearance details, and long-horizon future imagination may introduce errors that mislead action prediction. These issues raise a simple question: Does world action model really need video generation? We propose ImageWAM, a simple WAM framework that repurposes pretrained image editing models for robot action prediction. In contrast to video generation, image editing provides a better-matched prior: it only needs to model a target-frame transformation, focuses on action-relevant current-to-target visual differences, and grounds task instructions to localized visual changes through edit pretraining. In practice, ImageWAM does not decode the target frame at inference time; instead, it conditions a flow-matching action expert on the KV caches produced by image-editing denoising, using them as a compact world-action context. ImageWAM outperforms standard VLA baselines and matching competitive WAMs without additional policy pretraining across different simulator and real-world experiments. It also reduces FLOPs to 1/6 and latency to 1/4 of video-based WAMs. Attention analysis further shows that editing caches focus on task-relevant change regions, supporting image editing as an effective alternative to video-based world-action modeling.",
+   "firstShared": "2026-10-05",
+   "lastShared": "2026-10-05",
+   "shares": 1,
+   "topics": [
+    "VLA",
+    "월드 모델",
+    "영상 생성",
+    "비전·표현 학습"
    ]
   },
   {
@@ -7719,58 +8237,10 @@
    ]
   },
   {
-   "url": "https://gen4p.github.io/",
-   "title": "Gen4P: Video Generators are 4D Perceivers",
-   "firstShared": "2026-10-17",
-   "lastShared": "2026-10-17",
-   "shares": 1,
-   "topics": [
-    "3D·SLAM"
-   ]
-  },
-  {
    "url": "https://jirl-upenn.github.io/blog/astra-as-a-drone-pilot.html",
    "title": "Astra as a Drone Pilot | UPenn JIRL",
    "firstShared": "2026-10-16",
    "lastShared": "2026-10-16",
-   "shares": 1,
-   "topics": []
-  },
-  {
-   "url": "https://z-lab.ai/projects/flashdrive/",
-   "title": "FlashDrive: Flash Vision-Language-Action Inference For Autonomous Driving - Z Lab",
-   "firstShared": "2026-10-15",
-   "lastShared": "2026-10-15",
-   "shares": 1,
-   "topics": [
-    "VLA",
-    "자율주행",
-    "비전·표현 학습"
-   ]
-  },
-  {
-   "url": "https://player-1-project.github.io/",
-   "title": "Player-1 · Learning to Play from Synthetic Experience",
-   "firstShared": "2026-10-15",
-   "lastShared": "2026-10-15",
-   "shares": 1,
-   "topics": []
-  },
-  {
-   "url": "https://eigendexplore.github.io/",
-   "title": "EigenDEXplore: Structured Exploration for Dexterous Manipulation with Human Priors",
-   "firstShared": "2026-10-15",
-   "lastShared": "2026-10-15",
-   "shares": 1,
-   "topics": [
-    "손·조작"
-   ]
-  },
-  {
-   "url": "https://zuo-kuangji.github.io/delta-flow/",
-   "title": "Δ Flow Matching for Robot Foundation Models",
-   "firstShared": "2026-10-15",
-   "lastShared": "2026-10-15",
    "shares": 1,
    "topics": []
   },
@@ -7781,65 +8251,6 @@
    "lastShared": "2026-10-14",
    "shares": 1,
    "topics": [
-    "손·조작"
-   ]
-  },
-  {
-   "url": "https://people.csail.mit.edu/frankzydou/projects/RigidFormer/index.html",
-   "title": "RigidFormer: Learning Rigid Dynamics using Transformers",
-   "firstShared": "2026-10-14",
-   "lastShared": "2026-10-14",
-   "shares": 1,
-   "topics": []
-  },
-  {
-   "url": "https://groundingpi.github.io/",
-   "title": "GroundingPI: A Grounding Foundation Model towards Physical Intelligence with Visual Primitives",
-   "firstShared": "2026-10-13",
-   "lastShared": "2026-10-13",
-   "shares": 1,
-   "topics": [
-    "비전·표현 학습"
-   ]
-  },
-  {
-   "url": "https://hybridrobotics.github.io/workhorse/",
-   "title": "Workhorse: Learning Robust Whole-Body Humanoid Loco-Manipulation from Human Data",
-   "firstShared": "2026-10-13",
-   "lastShared": "2026-10-13",
-   "shares": 1,
-   "topics": [
-    "휴머노이드",
-    "손·조작"
-   ]
-  },
-  {
-   "url": "https://touch-scale.github.io/",
-   "title": "TouchScale: 500 Hours of Human Vision and Touch for Visual–Tactile Learning",
-   "firstShared": "2026-10-13",
-   "lastShared": "2026-10-13",
-   "shares": 1,
-   "topics": [
-    "촉각",
-    "비전·표현 학습"
-   ]
-  },
-  {
-   "url": "https://nicehiro.github.io/pam_dp/",
-   "title": "Proprioceptive Sketches as Long-Horizon Intent for Generative Action Policies",
-   "firstShared": "2026-10-12",
-   "lastShared": "2026-10-12",
-   "shares": 1,
-   "topics": []
-  },
-  {
-   "url": "https://b1ue-jay.github.io/FLASH/",
-   "title": "FLASH: Efficient Visuomotor Policy via Sparse Sampling",
-   "firstShared": "2026-10-12",
-   "lastShared": "2026-10-12",
-   "shares": 1,
-   "topics": [
-    "모방학습·정책",
     "손·조작"
    ]
   },
@@ -7862,6 +8273,32 @@
    "topics": [
     "손·조작"
    ]
+  },
+  {
+   "url": "https://seohong.me/projects/ocbench/",
+   "title": "OCBench",
+   "firstShared": "2026-10-06",
+   "lastShared": "2026-10-06",
+   "shares": 1,
+   "topics": [
+    "벤치마크·데이터셋"
+   ]
+  },
+  {
+   "url": "https://jiahuilei.com/projects/wmm/",
+   "title": "World Motion Models",
+   "firstShared": "2026-10-05",
+   "lastShared": "2026-10-05",
+   "shares": 1,
+   "topics": []
+  },
+  {
+   "url": "https://efficientwam.github.io/",
+   "title": "Efficient-WAM",
+   "firstShared": "2026-06-20",
+   "lastShared": "2026-10-05",
+   "shares": 2,
+   "topics": []
   }
  ]
 }
