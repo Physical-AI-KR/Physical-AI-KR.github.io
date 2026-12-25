@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-25T20:49:49.427Z",
+ "updated": "2026-12-25T23:42:07.832Z",
  "source": "arXiv API metadata (CC0); papers shared in a Korean Physical AI open chat",
- "count": 288,
+ "count": 315,
  "papers": [
   {
    "id": "2612.39739",
@@ -5005,6 +5005,235 @@
    ]
   },
   {
+   "id": "2610.32093",
+   "title": "DiscoDemo: Discovering Efficient and Diverse Robot Demonstrations for Imitation Learning",
+   "authors": [
+    "Minho Park",
+    "Kinam Kim",
+    "Donghu Kim",
+    "Byungkun Lee",
+    "Dongyoon Hwang",
+    "Yongjae Shin",
+    "Junha Hyung",
+    "Hojoon Lee",
+    "Jaegul Choo"
+   ],
+   "category": "cs.RO",
+   "published": "2026-10-23",
+   "abstract": "Behavior cloning for robotic manipulation is highly sensitive to the coverage of its training data, yet collecting diverse successful demonstrations remains costly. We study reinforcement learning (RL) not as a deployable controller, but as a data generator for downstream visuomotor imitation learning. Our key premise is that multiple successful solution modes cover a broader range of successful trajectories than repeatedly collecting a single narrow solution. We introduce DiscoDemo, which trains a privileged latent-conditioned RL generator with a parallel reverse curriculum and a success-gated diversity objective to discover diverse solutions while preserving task success. The trained generator produces multiple successful closed-loop behaviors, which are safety-filtered and exported as a static dataset for downstream imitation learning. Across four manipulation tasks, DiscoDemo produces broader successful-state coverage and improves downstream visuomotor policies in both simulation and the real world. Averaged across tasks, downstream success increases to 62% from 40% for the strongest baseline in simulation, and to 78% from 39% on the real robot, respectively. These results suggest that successful solution diversity improves imitation learning for a pretrained flow-matching VLA and remains complementary to corrective data collection. Project page: https://davian-robotics.github.io/DiscoDemo",
+   "firstShared": "2026-10-04",
+   "lastShared": "2026-10-04",
+   "shares": 1,
+   "topics": [
+    "VLA",
+    "모방학습·정책",
+    "손·조작",
+    "강화학습"
+   ]
+  },
+  {
+   "id": "2606.22116",
+   "title": "DeformX: A Versatile Co-Simulation Framework for Deformable Linear Objects",
+   "authors": [
+    "Yi Yang",
+    "Xiang Fei",
+    "Lehong Wang",
+    "Chenhao Li",
+    "Zilin Dai",
+    "Henry Kou",
+    "Lu Li",
+    "Howie Choset"
+   ],
+   "category": "cs.RO",
+   "published": "2026-06-20",
+   "abstract": "Deformable linear objects (DLOs) such as wires, cables, and ropes are common in robotic manipulation tasks, yet simulating them with both visual realism and physical accuracy remains challenging. Existing visual simulation methods typically rely on procedural geometric primitives that lack physically grounded deformation behavior, while physics-based approaches with robot learning support often approximate DLOs as rigid-link chains or generic soft bodies, failing to accurately capture the bending, twisting, and shear mechanics of slender elastic structures. In this work, we introduce DeformX, a co-simulation framework that integrates a dedicated Cosserat rod physics engine with NVIDIA Isaac Sim, enabling DLO simulations that are both physically faithful and visually realistic. Our Cosserat rod engine simulates the dynamics and self-collisions of DLOs, and contact interactions with arbitrary free-form meshes. To achieve high-fidelity visualization, we employ mesh skinning to map discrete rod deformations onto imported CAD models. To the best of our knowledge, DeformX is the one of the first frameworks for DLO simulation that unifies realistic visualization, principled physics, and compatibility with robot learning pipelines. We demonstrate its versatility across synthetic data generation and policy learning for DLO manipulation, and validate visual and physical fidelity through comparisons against real-world experiments. Notably, fine-tuning Segment Anything Model 3 (SAM3) on DeformX-generated data yields a 10.2% mAP@75 improvement in real-image wire segmentation, and a rope-swinging policy trained entirely in DeformX achieves a mean target-hitting error of 6.6 cm on a UR5e manipulator in real-world trials, highlighting its strong sim-to-real transfer capability.",
+   "firstShared": "2026-10-03",
+   "lastShared": "2026-10-03",
+   "shares": 1,
+   "topics": [
+    "모방학습·정책",
+    "손·조작",
+    "시뮬레이션"
+   ]
+  },
+  {
+   "id": "2609.26618",
+   "title": "NavSafe-$\\infty$: Benchmarking Closed-Loop Driving Safety in Photorealistic Environments",
+   "authors": [
+    "Yuxin Bao",
+    "Hongwei Ruan",
+    "Luobin Wang",
+    "Seth Z. Zhao",
+    "Ziyang Leng",
+    "Zihan Zhang",
+    "Yu Zeng",
+    "Rowan McAllister",
+    "Henrik Christensen",
+    "Bolei Zhou"
+   ],
+   "category": "cs.RO",
+   "published": "2026-09-22",
+   "abstract": "End-to-end (E2E) driving policies have advanced rapidly on open-loop (OL) benchmarks, yet OL evaluation cannot reveal whether a policy can withstand compounding errors, recover from failures, or interact safely with surrounding actors. We introduce NavSafe-$\\infty$, a photorealistic closed-loop (CL) benchmark comprising 280 scenarios spanning 28 event types, each with success and failure criteria defined within a structured traffic-safety taxonomy, yielding category-level capability scores for Traffic Crashes, Vulnerable Road User Crashes, Traffic Violations, and Traffic Incidents. After evaluating 20 E2E policies, we find that OL gains do not reliably transfer to CL safety. Analysis of two common remedies reveals that (1) passive demonstration perturbation helps mainly when CL rollouts stay near their perturbed training states, and (2) OL reinforcement-learning fine-tuning exhibits reward hacking by trading safety margin for ego progress, which CL feedback amplifies into compounding safety-critical errors. Together, these results demonstrate the blind spot of OL benchmarks indicating CL safety success. The benchmark and an extensible toolbox for customizable event curation and policy diagnosis will be open-sourced to facilitate future research.",
+   "firstShared": "2026-10-02",
+   "lastShared": "2026-10-02",
+   "shares": 1,
+   "topics": [
+    "자율주행",
+    "벤치마크·데이터셋"
+   ]
+  },
+  {
+   "id": "2610.02202",
+   "title": "ScholarCatalyst: A Benchmark for Retrieving Papers That Inspire New Research",
+   "authors": [
+    "Sohyeon Kim",
+    "Yoonho Lee",
+    "Bo Liu",
+    "Dayoon Ko",
+    "Rulin Shao",
+    "Seungone Kim",
+    "Graham Neubig",
+    "Pang Wei Koh",
+    "Aakanksha Chowdhery",
+    "Akari Asai",
+    "Omar Khattab",
+    "Yejin Choi",
+    "Gunhee Kim",
+    "Chelsea Finn"
+   ],
+   "category": "cs.AI",
+   "published": "2026-10-01",
+   "abstract": "What makes great scientists great? Even as AI systems start to make progress on open problems, scientists remain far ahead of them at sensing which prior idea, buried in an ever-growing archive of research, a new problem needs. To study this skill, we draw on researchers who know firsthand which earlier work advanced their completed projects, with papers serving as pointers to the ideas within. Using our automated pipeline that makes author annotation scalable, we build ScholarCatalyst by having 184 lead authors of 207 recent computer science papers label which candidates did or could have advanced their project, each with a detailed rationale. We introduce a retrieval task with author-provided judgments: given an initial research question, retrieve these papers from only the literature available when the project began. Agentic search does no better than embedding retrieval (0.42 vs. 0.48 Recall@20) despite calling that same retriever as a tool. Even an agent built on Claude Fable 5.1, which may have seen the completed papers during training, reaches only 0.51 R@20. These results highlight the need for new training recipes that equip models with expert intuition for searching broad corpora. We envision ScholarCatalyst as a step toward scientific agents that can take a half-formed idea and point to the prior research it needs.",
+   "firstShared": "2026-10-02",
+   "lastShared": "2026-10-02",
+   "shares": 1,
+   "topics": [
+    "벤치마크·데이터셋"
+   ]
+  },
+  {
+   "id": "2610.12299",
+   "title": "Multi-Agent Egocentric World Model with Fine-Grained Embodied Interaction",
+   "authors": [
+    "Dahyun Chung",
+    "Siyoon Jin",
+    "Hyunwook Choi",
+    "Honggyu An",
+    "Junyoung Seo",
+    "Hyunsung Kim",
+    "Seung Wook Kim",
+    "Seungryong Kim"
+   ],
+   "category": "cs.CV",
+   "published": "2026-10-08",
+   "abstract": "Egocentric world models generate future observations conditioned on an agent's actions, but most focus on a single agent. In multi-agent settings, however, agents interact with one another and with shared objects, and their observations must consistently reflect fine-grained interactions and the resulting changes in the shared world. Existing multi-agent world models rely on coarse action controls, leaving detailed cross-view interactions underexplored. To bridge this gap, we introduce the Multi-Agent Egocentric World Model (ME-World), a framework for generating synchronized egocentric streams that consistently depict fine-grained embodied interactions. Given initial observations, future actions, and observation histories, ME-World generates egocentric streams that depict agents' interactions in a common, evolving environment. Our framework combines action conditioning on full-body and fine-grained hand motions with joint generation that exchanges information across streams. It leverages geometric reprojection and visual references from past observations to keep the environment consistent. To assess whether egocentric streams depict a consistent shared world, we propose metrics for newly observed environment regions, interaction-induced state changes, and character identity preservation, together with a synthetic multi-ego interaction benchmark. Experiments on real and synthetic benchmarks demonstrate that ME-World generates fine-grained interactions, such as handshakes and object manipulation, while maintaining cross-view consistency. These results mark a step toward generative multi-agent embodied simulation with fine-grained interactions that remain consistent across egocentric viewpoints.",
+   "firstShared": "2026-10-02",
+   "lastShared": "2026-10-02",
+   "shares": 1,
+   "topics": [
+    "월드 모델",
+    "손·조작",
+    "LLM·에이전트"
+   ]
+  },
+  {
+   "id": "2610.02162",
+   "title": "World Observer: Joint Actor-Observer Generation for Persistent World Modeling",
+   "authors": [
+    "Hyunwook Choi",
+    "Dahyun Chung",
+    "Hyunsung Kim",
+    "Siyoon Jin",
+    "Jinhyeok Choi",
+    "Junyoung Seo",
+    "Seungryong Kim"
+   ],
+   "category": "cs.CV",
+   "published": "2026-10-01",
+   "abstract": "How can a world model continuously observe regions beyond the actor's current view? Video world models simulate how an environment evolves from an agent's actions, yet remain actor-centric. Once an object leaves the actor's view, they lose direct evidence of its evolution, often failing to preserve its state and dynamics upon re-entry. To address this, we introduce World Observer, which decouples observing from acting by jointly generating a perspective actor for the agent-centric view with one or more panoramic observers that watch selected world regions. This allows objects that leave the actor's view to remain visually evolving in an observer, so their updated states are reflected when they re-enter. We ground the actor and observers by warping from a shared panoramic source for explicit geometric correspondence, and introduce an Observer Sink of high-resolution perspective references to restore fine appearance upon re-entry. Since the observers are decoupled from the actor, they can be placed freely across the scene, extended to multiple locations for broader coverage, and driven by control signals to steer out-of-view evolution. To evaluate out-of-view evolution, we further introduce world-space metrics and a benchmark spanning real and synthetic scenes. World Observer substantially improves out-of-view dynamics while remaining competitive in visual fidelity, camera control, and 3D adherence.",
+   "firstShared": "2026-10-02",
+   "lastShared": "2026-10-02",
+   "shares": 1,
+   "topics": [
+    "월드 모델",
+    "영상 생성"
+   ]
+  },
+  {
+   "id": "2610.00317",
+   "title": "DriftOPD: Sequence-Level Reverse-KL Distillation for One-Step VLA Policies",
+   "authors": [
+    "Youngjun Jun",
+    "Kyumin Choi",
+    "Youngmin Kim",
+    "Seonghyun Jin",
+    "Sunwoo Park",
+    "Jangho Park",
+    "Jong Chul Ye"
+   ],
+   "category": "cs.RO",
+   "published": "2026-09-29",
+   "abstract": "Vision-Language-Action (VLA) models increasingly rely on action experts that generate short action chunks under receding-horizon control. While chunk-level training is convenient across robot embodiments, it optimizes local action likelihood without explicitly accounting for long-horizon task success. Sequence-level reinforcement learning can address this limitation, but typically requires policy rollouts and closed-loop interaction, which are costly for real-robot manipulation. We introduce DriftOPD, a teacher-free, rollout-free framework for sequence-level on-policy distillation of continuous VLA action experts. We set a reward-tilted demonstration distribution as the target and minimize the sequence-level reverse Kullback-Leibler (KL) divergence. This divergence decomposes into a chunk-level reverse-KL term and a future term that captures task success. DriftOPD optimizes these two terms using a one-step drifting objective and a Q-function critic learned from offline demonstrations, respectively, enabling sequence-level optimization with only demonstration data and one-step action generation. Across multiple VLA architectures in simulation and real-world manipulation, DriftOPD generally outperforms existing one-step distillation baselines while achieving task success performance comparable to multi-step teacher policies. These results demonstrate that long-horizon behavior can be effectively distilled into one-step VLA action experts without online interaction or a separate teacher.",
+   "firstShared": "2026-10-02",
+   "lastShared": "2026-10-02",
+   "shares": 1,
+   "topics": [
+    "VLA",
+    "손·조작",
+    "강화학습"
+   ]
+  },
+  {
+   "id": "2403.08716",
+   "title": "DIFFTACTILE: A Physics-based Differentiable Tactile Simulator for Contact-rich Robotic Manipulation",
+   "authors": [
+    "Zilin Si",
+    "Gu Zhang",
+    "Qingwei Ben",
+    "Branden Romero",
+    "Zhou Xian",
+    "Chao Liu",
+    "Chuang Gan"
+   ],
+   "category": "cs.RO",
+   "published": "2024-03-13",
+   "abstract": "We introduce DIFFTACTILE, a physics-based differentiable tactile simulation system designed to enhance robotic manipulation with dense and physically accurate tactile feedback. In contrast to prior tactile simulators which primarily focus on manipulating rigid bodies and often rely on simplified approximations to model stress and deformations of materials in contact, DIFFTACTILE emphasizes physics-based contact modeling with high fidelity, supporting simulations of diverse contact modes and interactions with objects possessing a wide range of material properties. Our system incorporates several key components, including a Finite Element Method (FEM)-based soft body model for simulating the sensing elastomer, a multi-material simulator for modeling diverse object types (such as elastic, elastoplastic, cables) under manipulation, a penalty-based contact model for handling contact dynamics. The differentiable nature of our system facilitates gradient-based optimization for both 1) refining physical properties in simulation using real-world data, hence narrowing the sim-to-real gap and 2) efficient learning of tactile-assisted grasping and contact-rich manipulation skills. Additionally, we introduce a method to infer the optical response of our tactile sensor to contact using an efficient pixel-based neural module. We anticipate that DIFFTACTILE will serve as a useful platform for studying contact-rich manipulations, leveraging the benefits of dense tactile feedback and differentiable physics. Code and supplementary materials are available at the project website https://difftactile.github.io/.",
+   "firstShared": "2026-10-02",
+   "lastShared": "2026-10-02",
+   "shares": 1,
+   "topics": [
+    "손·조작",
+    "촉각",
+    "시뮬레이션"
+   ]
+  },
+  {
+   "id": "2609.39982",
+   "title": "Mid-Harness: Scaling Actions Between Model and Harness for Terminal Agents",
+   "authors": [
+    "Minki Kang",
+    "Ryo Hachiuma",
+    "Shaokun Zhang",
+    "Subhashree Radhakrishnan",
+    "Yonggan Fu",
+    "Jindong Jiang",
+    "Mingjie Liu",
+    "Ehsan Hosseini-Asl",
+    "Yi Dong",
+    "Yu-Chiang Frank Wang",
+    "Byung-Kwan Lee"
+   ],
+   "category": "cs.CL",
+   "published": "2026-09-30",
+   "abstract": "Terminal agents act through stochastic model generations, yet the ability to generate a useful action does not ensure its reliable execution. A poor command (e.g., wrong package install) can change the environment in ways that hinder subsequent progress, even when the model could generate a better alternative. We investigate whether allocating test-time compute at the model-harness boundary can improve action reliability and trajectory success, and what makes this allocation effective. To study these questions, we introduce Mid-Harness, which samples and verifies candidate actions before forwarding one for execution, while keeping the generator and harness unchanged. With a TMAX-9B generator, more action sampling yields little benefit under weak verification, whereas a capable verifier can exploit useful alternatives from the same generator. On TerminalBench-Lite, a GPT-5.6 Sol verifier raises Pass@1 from 50.00% for the base agent to 68.03% with 8 sampled actions. When the same TMAX-9B model serves as the verifier, pairwise verification performs best among the evaluated verification mechanisms. Distilling responses from the stronger verifier into TMAX-9B further improves Pass@1, while leaving the action generator unchanged. With TMAX-9B on TerminalBench-Lite, combining action and trajectory scaling reaches higher success at lower estimated token cost than generating more trajectories alone. Mid-Harness also improves performance across additional models, benchmarks, and harnesses. These findings identify action scaling as a promising target for test-time compute scaling in terminal agents.",
+   "firstShared": "2026-10-01",
+   "lastShared": "2026-10-01",
+   "shares": 1,
+   "topics": [
+    "LLM·에이전트"
+   ]
+  },
+  {
    "id": "2609.32175",
    "title": "OneFixer: High-Quality and Consistent One-Step Autoregressive 3DGS Refinement for Driving Scenes",
    "authors": [
@@ -5023,6 +5252,34 @@
     "자율주행",
     "3D·SLAM",
     "영상 생성"
+   ]
+  },
+  {
+   "id": "2609.30247",
+   "title": "Rolling-WAM: World Action Models with Rolling Imagination",
+   "authors": [
+    "Yinghua Zhou",
+    "Junjie Ye",
+    "Yiqi Zhao",
+    "Hao Dong",
+    "Celina Shiyu Wang",
+    "Ruohai Ge",
+    "Tingyi Yang",
+    "Basile Van Hoorick",
+    "Gaurav Sukhatme",
+    "Vitor Guizilini",
+    "Yue Wang"
+   ],
+   "category": "cs.RO",
+   "published": "2026-09-24",
+   "abstract": "World Action Models (WAMs) couple action generation with future visual prediction for robotic manipulation. However, completing the joint video-action denoising process at each replanning cycle incurs substantial latency, delaying action updates and limiting closed-loop responsiveness. We present Rolling-WAM, a formulation that distributes joint denoising across successive replanning cycles. Our method maintains a sliding window of video-action chunks at staggered noise levels. At each step, a rolling noise schedule fully denoises the imminent action chunk for execution, while partially refining farther-future chunks. As the window advances with new camera observations, the retained future chunks continue their denoising process. This distributes the computational cost over time while carrying an evolving visual-action context across chunk boundaries. Evaluations on LIBERO, RoboTwin, and a real-world Unitree G1 humanoid show that Rolling-WAM achieves competitive manipulation performance. By removing the need to denoise the entire prediction horizon from scratch, it delivers a 4.5x steady-state replanning speedup over standard joint WAMs.",
+   "firstShared": "2026-09-29",
+   "lastShared": "2026-09-29",
+   "shares": 1,
+   "topics": [
+    "월드 모델",
+    "휴머노이드",
+    "손·조작"
    ]
   },
   {
@@ -5051,6 +5308,266 @@
    ]
   },
   {
+   "id": "2604.15612",
+   "title": "GaussianFlow SLAM: Monocular Gaussian Splatting SLAM Guided by GaussianFlow",
+   "authors": [
+    "Dong-Uk Seo",
+    "Jinwoo Jeon",
+    "Eungchang Mason Lee",
+    "Hyun Myung"
+   ],
+   "category": "cs.RO",
+   "published": "2026-04-17",
+   "abstract": "Gaussian splatting has recently gained traction as a compelling map representation for SLAM systems, enabling dense and photo-realistic scene modeling. However, its application to monocular SLAM remains challenging due to the lack of reliable geometric cues from monocular input. Without geometric supervision, mapping or tracking could fall in local-minima, resulting in structural degeneracies and inaccuracies. To address this challenge, we propose GaussianFlow SLAM, a monocular 3DGS-SLAM that leverages optical flow as a geometry-aware cue to guide the optimization of both the scene structure and camera poses. By encouraging the projected motion of Gaussians, termed GaussianFlow, to align with the optical flow, our method introduces consistent structural cues to regularize both map reconstruction and pose estimation. Furthermore, we introduce normalized error-based densification and pruning modules to refine inactive and unstable Gaussians, thereby contributing to improved map quality and pose accuracy. Experiments conducted on public datasets demonstrate that our method achieves superior rendering quality and tracking accuracy compared with state-of-the-art algorithms. The source code is available at: https://github.com/url-kaist/gaussianflow-slam.",
+   "firstShared": "2026-09-28",
+   "lastShared": "2026-09-28",
+   "shares": 1,
+   "topics": [
+    "3D·SLAM"
+   ]
+  },
+  {
+   "id": "2609.30233",
+   "title": "Coding Agents for Generalized Task and Motion Planning Problems",
+   "authors": [
+    "Matteo Merler",
+    "Bowen Li",
+    "Josh Roy",
+    "Yichao Liang",
+    "Qianwei Wang",
+    "Yixuan Huang",
+    "Tom Silver"
+   ],
+   "category": "cs.RO",
+   "published": "2026-09-24",
+   "abstract": "Task and motion planning (TAMP) problems remain difficult even with full observability and object-centric states because discrete decisions are tightly coupled to geometric, kinematic, and dynamic constraints. Generalized TAMP addresses this difficulty by exploiting regularities across problem instances to reduce planning effort on new instances. However, existing methods require substantial TAMP-specific engineering. We investigate whether coding agents can automate this process by synthesizing programs that generalize across instances. Given a task description and simulator access, each agent chooses how to interact with the environment while developing a program within a fixed synthesis budget. The program is then frozen and evaluated on unseen instances. We evaluate Claude Code (Opus 5) and Codex (GPT-5.6 Sol and GPT-6 Astra) on 28 simulated environments from KinDER and PDDLStream, with object counts beyond those evaluated in the original benchmark. Across all program synthesis methods, we evaluate 980 generated programs on 100 held-out instances each, 98,000 evaluation episodes in total. Overall, we find that coding agents are surprisingly effective at generalized TAMP: all three agent configurations outperform hand-engineered planners, one-shot generation, and an LLM-based generalized planning baseline in mean success (56% to 95% versus 47% for the planners, on the 16 environments where a planner is available). As object counts grow, the agents' programs maintain higher success than the planner, using an order of magnitude less computation per instance on average. Logs show agents using interaction to calibrate physical models, test edge cases, and refine strategies. We release all code, including the full prompts given to the agents. These findings suggest that coding agents are a strong baseline for generalized TAMP.",
+   "firstShared": "2026-09-28",
+   "lastShared": "2026-09-28",
+   "shares": 1,
+   "topics": [
+    "계획·제어",
+    "LLM·에이전트"
+   ]
+  },
+  {
+   "id": "2609.30222",
+   "title": "TrackEverything: Long Horizon Dense Tracking via De-Duplicating 3D Scene Representations",
+   "authors": [
+    "Ayush Jain",
+    "Sreeharsha Paruchuri",
+    "Ishita Gupta",
+    "Fan Zhang",
+    "Tanner Schmidt",
+    "Jakob Engel",
+    "Katerina Fragkiadaki",
+    "Adam W. Harley"
+   ],
+   "category": "cs.CV",
+   "published": "2026-09-24",
+   "abstract": "Existing point tracking models face a fundamental tradeoff: they can either track a sparse set of query points over long horizons, or track all points across only short clips. We introduce TrackEverything, a 3D point tracker that breaks this trade-off by representing videos as persistent 3D scene tracks in world coordinates. Grounded in the insight that videos are 2D projections of an underlying 3D world, TrackEverything decouples model complexity from video duration, allowing it to scale with unique physical scene geometry instead. Our approach introduces three key innovations. First, we employ a voxelization-based de-duplication mechanism at sliding-window boundaries to merge co-located tracks, preventing repeated observations of the same surface from redundantly accumulating. Second, we decompose tracking into an endpoint refiner that predicts each point's destination and static-versus-dynamic classification, followed by a lightweight trajectory refiner that decodes dense trajectories exclusively for dynamic points. Third, we propose 3D WAFT, replacing memory-prohibitive 4D correlation volumes with efficient feature sampling in the scene cloud. To the best of our knowledge, TrackEverything is the first 3D tracker capable of tracking all visible points across videos exceeding 1000 frames within 40 GB of GPU memory. On TAPVid-3D, TrackEverything outperforms all open-source all-frame dense 3D trackers by more than 20% APD on short clips, while remaining competitive with state-of-the-art sparse trackers on long sequences, despite tracking far more points.",
+   "firstShared": "2026-09-28",
+   "lastShared": "2026-09-28",
+   "shares": 1,
+   "topics": [
+    "3D·SLAM",
+    "비전·표현 학습"
+   ]
+  },
+  {
+   "id": "2609.24487",
+   "title": "AgentSTAR: Agentic Shape Tracking and Reconstruction from Monocular Videos",
+   "authors": [
+    "Kirill Mazur",
+    "Nikita Karaev",
+    "Matthew Chang",
+    "Jitendra Malik",
+    "Nur Muhammad \"Mahi'' Shafiullah"
+   ],
+   "category": "cs.CV",
+   "published": "2026-09-21",
+   "abstract": "In this work, we present a method for shape reconstruction and tracking from video via agentic analysis-by-synthesis. Unlike prior methods which first estimate dense pixel correspondences and then recover object motion from them, our method infers a structured 3D object model, including its geometry and kinematic structure, and uses this model to optimise object track estimates over time. In our optimisation loop, a Vision-Language Model (VLM) agent iteratively refines shape or generalised pose through a render-and-compare loop, combining coarse visual reasoning with numerical pose optimisation for precise state estimation. This structured formulation enables our method to track through large motion, articulation, and severe occlusion without relying on pixel-matching objectives. Quantitatively, on ARCTIC, our method substantially outperforms state-of-the-art 3D point-tracking baselines for articulated objects, and on HOT3D it outperforms all evaluated rigid-object tracking baselines.",
+   "firstShared": "2026-09-28",
+   "lastShared": "2026-09-28",
+   "shares": 1,
+   "topics": [
+    "3D·SLAM",
+    "비전·표현 학습",
+    "LLM·에이전트"
+   ]
+  },
+  {
+   "id": "2609.17524",
+   "title": "Modality-Autoregressive World-Action Models",
+   "authors": [
+    "Adam Hung",
+    "Bardienus P. Duisterhof",
+    "Deva Ramanan",
+    "Jeffrey Ichnowski"
+   ],
+   "category": "cs.RO",
+   "published": "2026-09-15",
+   "abstract": "World-action models (WAMs) jointly model future observations and actions, typically predicting the future as RGB images. Other visual modalities such as depth, pretrained visual features, and point tracks can more efficiently capture geometric, semantic, and motion features. However, how best to combine these modalities within WAMs remains an open question. We introduce ModAR, the first WAM to autoregressively denoise multiple future modalities before predicting actions. This allows each prediction to condition on previously generated modalities. We train from scratch to systematically study how training-data mixtures, predicted modalities, and WAM formulations affect performance. In our evaluations, WAMs benefit from predicting point tracks, DINO features, and depth maps, while additionally predicting future RGB does not provide a consistent benefit. We also find that ModAR's sequential generation outperforms existing WAM formulations, with the highest average success rate at all evaluated data scales. We also fine-tune the video-model-initialized WAM Flex-$π$ on the same data; ModAR achieves a slightly higher observed average success rate (75% vs. 72%) while using approximately $20\\times$ fewer training FLOPs and no pretraining. On three real-world bimanual tasks, ModAR outperforms baselines and improves with human videos.",
+   "firstShared": "2026-09-28",
+   "lastShared": "2026-09-28",
+   "shares": 1,
+   "topics": [
+    "손·조작"
+   ]
+  },
+  {
+   "id": "2605.30350",
+   "title": "DynaFLIP: Rethinking Robotics Perception via Tri-Modal-Dynamics Guided Representation",
+   "authors": [
+    "Jusuk Lee",
+    "Seungjae Lee",
+    "Jonghun Shin",
+    "Hoseong Jung",
+    "Sungha Kim",
+    "Daesol Cho",
+    "H. Jin Kim",
+    "Jia-Bin Huang",
+    "Furong Huang"
+   ],
+   "category": "cs.RO",
+   "published": "2026-05-28",
+   "abstract": "Robot manipulation critically depends on perception that preserves the action-relevant aspects of a scene. Yet most robot learning pipelines are built upon visual encoders pre-trained for static recognition or vision-language alignment, leaving motion understanding to downstream policies. We introduce DynaFLIP, a dynamics-aware multimodal pre-training framework that pushes motion understanding upstream into perception. We construct image-language-3D flow triplets from heterogeneous human and robot videos, and use these triplets as training-time supervision to shape an image-only encoder. Our key idea is to encourage the three modalities to span a small simplex volume in the shared hyperspherical space -- a smaller simplex volume indicating stronger alignment. To avoid the geometric ambiguity and trivial collapse of naive volume minimization, we combine simplex-volume minimization with a cosine regularizer and a contrastive objective. Our analyses show that DynaFLIP focuses on control-relevant regions critical for manipulation. The resulting dynamics-aware representations serve as reusable visual backbones and consistently outperform baselines across diverse downstream policies, including VLAs. We validate this across diverse simulation and real-world setups, with gains reaching +22.5% under out-of-distribution scenarios. Our results suggest that robot generalization improves when visual representations are trained to encode not just what is present, but how the world changes under action.",
+   "firstShared": "2026-09-27",
+   "lastShared": "2026-09-27",
+   "shares": 1,
+   "topics": [
+    "VLA",
+    "손·조작",
+    "비전·표현 학습"
+   ]
+  },
+  {
+   "id": "2607.19190",
+   "title": "Agentic Real2Sim: Physics-based World Modeling with Vision-Language Agents",
+   "authors": [
+    "Guanxiong Chen",
+    "Qianjun Xia",
+    "Jiawei Peng",
+    "Heng Zhang",
+    "Pengyu Jing",
+    "Bole Ma",
+    "Justin Qian",
+    "Yixian Cheng",
+    "Ziyi Jiao",
+    "Bingyang Zhou",
+    "Yiduo Qu",
+    "Luoxin Ye",
+    "Kaifeng Zhang",
+    "Kunyi Wang",
+    "Weijia Zeng",
+    "Yunuo Chen",
+    "Pengzhi Yang",
+    "Ziqiu Zeng",
+    "Siyuan Luo",
+    "Huamin Wang",
+    "Chao Liu",
+    "Alan Yuille",
+    "Fan Shi",
+    "Changxi Zheng",
+    "Yunzhu Li",
+    "Chenfanfu Jiang",
+    "Peter Yichen Chen"
+   ],
+   "category": "cs.RO",
+   "published": "2026-07-21",
+   "abstract": "Real-to-sim conversion for robotic interaction with objects remains labor-intensive because it requires more than visual reconstruction: a streamlined real2sim process must recover scene geometries and object states, infer physical parameters, and assemble actors, objects, cameras, poses, and trajectories into a runnable physical simulation. Today this process still depends on brittle workflow glue across visual perception tools and simulators: manual tuning of visual foundation models, mesh cleanup, coordinate frame alignments, etc. We introduce \\textit{Agentic Real2Sim}, a framework for generalized physical world modeling with vision-language agents that converts a real-world recording of object-robot interaction into a simulatable episodic twin, and connects the resulting twin to downstream policy fine-tuning and evaluation. We evaluate Agentic Real2Sim on rigid-object manipulation, deformable-object interaction, and humanoid motion scenes, spanning domains that are usually handled by separate Real2Sim pipelines. The framework's agentic decisions can be driven by an open-weight VLM backend at a small fraction of the cost of frontier models, while attaining a comparable conversion success rate. The framework further supports custom scene conversion, fine-tuning of a pretrained policy with data generated from converted episodes, and works effectively as a surrogate for real-world policy evaluation. The project site, including code is available at https://agentic-real2sim.github.io.",
+   "firstShared": "2026-09-27",
+   "lastShared": "2026-09-27",
+   "shares": 1,
+   "topics": [
+    "월드 모델",
+    "휴머노이드",
+    "손·조작",
+    "시뮬레이션",
+    "비전·표현 학습",
+    "LLM·에이전트"
+   ]
+  },
+  {
+   "id": "2609.27308",
+   "title": "EmbodiedSWE: Coding Agents for Long Horizon Dexterous Robotics",
+   "authors": [
+    "Zeyu Shen",
+    "Haoxiang You",
+    "Yilang Liu",
+    "Zhicheng Zheng",
+    "Lihan Zha",
+    "Kashu Yamazaki",
+    "Mingtong Zhang",
+    "Suning Huang",
+    "Jiankai Sun",
+    "Qianzhong Chen",
+    "Lucy He",
+    "Kaiyuan Liu",
+    "Haoran Chang",
+    "Katerina Fragkiadaki",
+    "Dhruv Shah",
+    "Mac Schwager",
+    "Peter Henderson",
+    "Ian Abraham",
+    "Canwen Xu"
+   ],
+   "category": "cs.RO",
+   "published": "2026-09-23",
+   "abstract": "We study coding agents for long-horizon, dexterous robotics and ask whether their solutions can provide scalable supervision for learning general robot policies. To test this, we develop EMBODIEDSWE-BENCH, a simulation benchmark for coding agents spanning contact-rich manipulation, deformable objects, and long-horizon tasks requiring up to half an hour of continuous interaction. We find that frontier coding agents can solve complex long-horizon tasks and transfer prior solutions across both tasks and embodiments. We also design supporting tools that help agents more effectively solve these tasks. However, the resulting solutions require substantial iterative interaction and are typically specialized to individual task instances. We therefore introduce EMBODIEDSWE-GEN, which expands a single solution from coding agent into large diverse trajectories for training a VLA. VLA performance improves with more generated demonstrations, and agent-aided diversification improves generalization to held-out task variations. We also show that a VLA finetuned solely on coding-agent-generated simulation demonstrations completes a long-horizon task on real robot. Together, our framework uses coding agents to solve complex robotics tasks and turn verified solutions into scalable supervision for robot policies.",
+   "firstShared": "2026-09-27",
+   "lastShared": "2026-09-27",
+   "shares": 1,
+   "topics": [
+    "VLA",
+    "모방학습·정책",
+    "손·조작",
+    "LLM·에이전트"
+   ]
+  },
+  {
+   "id": "2601.10814",
+   "title": "SurfSLAM: Sim-to-Real Underwater Stereo Reconstruction For Real-Time SLAM",
+   "authors": [
+    "Onur Bagoren",
+    "Seth Isaacson",
+    "Sacchin Sundar",
+    "Yung-Ching Sun",
+    "Anja Sheppard",
+    "Haoyu Ma",
+    "Abrar Shariff",
+    "Ram Vasudevan",
+    "Katherine A. Skinner"
+   ],
+   "category": "cs.RO",
+   "published": "2026-01-15",
+   "abstract": "Localization and mapping are core perceptual capabilities for underwater robots. Stereo cameras provide a low-cost means of directly estimating metric depth to support these tasks. However, despite recent advances in stereo depth estimation on land, computing depth from image pairs in underwater scenes remains challenging. In underwater environments, images are degraded by light attenuation, visual artifacts, and dynamic lighting conditions. Furthermore, real-world underwater scenes frequently lack rich texture useful for stereo depth estimation and 3D reconstruction. As a result, stereo estimation networks trained on in-air data cannot transfer directly to the underwater domain. In addition, there is a lack of real-world underwater stereo datasets for supervised training of neural networks. Poor underwater depth estimation is compounded in stereo-based Simultaneous Localization and Mapping (SLAM) algorithms, making it a fundamental challenge for underwater robot perception. To address these challenges, we propose a novel framework that enables sim-to-real training of underwater stereo disparity estimation networks using simulated data and self-supervised finetuning. We leverage our learned depth predictions to develop SurfSLAM, a novel framework for real-time underwater SLAM that fuses stereo cameras with IMU, barometric, and Doppler Velocity Log (DVL) measurements. Lastly, we collect a challenging real-world dataset of shipwreck surveys using an underwater robot. Our dataset features over 24,000 stereo pairs, along with high-quality, dense photogrammetry models and reference trajectories for evaluation. Through extensive experiments, we demonstrate the advantages of the proposed training approach on real-world data for improving stereo estimation in the underwater domain and for enabling accurate trajectory estimation and 3D reconstruction of complex shipwreck sites.",
+   "firstShared": "2026-09-26",
+   "lastShared": "2026-09-26",
+   "shares": 1,
+   "topics": [
+    "3D·SLAM",
+    "시뮬레이션"
+   ]
+  },
+  {
+   "id": "2609.22276",
+   "title": "D3DWA: Adaptive Weight and Prediction-Horizon for Dynamic Window Approach via Dueling Double Deep Q-Network",
+   "authors": [
+    "Zahra Jooyandeh",
+    "Masato Kobayashi",
+    "Yuki Uranishi"
+   ],
+   "category": "cs.RO",
+   "published": "2026-09-11",
+   "abstract": "The Dynamic Window Approach (DWA) is widely used for local navigation, but its performance depends strongly on parameters that are typically fixed before navigation. In particular, the appropriate prediction horizon can vary with local free space: longer horizons support efficient motion in open areas, whereas shorter horizons help preserve feasible motions in narrow or cluttered regions. This paper proposes D3DWA, an adaptive DWA framework based on a Dueling Double Deep Q-Network (D3QN), which jointly selects the DWA evaluation weights and prediction horizon from a continuous navigation state at every control step while retaining DWA's trajectory generation and collision checking. In eight simulated environments, including unseen layouts, D3DWA reached every goal. Real-robot experiments further showed that D3DWA completed all three tested configurations, including a constrained case in which the weights-only variant timed out. These results demonstrate the benefit of jointly adapting the evaluation weights and prediction horizon. Additional material is available at https://mertcookimg.github.io/d3dwa/",
+   "firstShared": "2026-09-22",
+   "lastShared": "2026-09-22",
+   "shares": 1,
+   "topics": [
+    "이동·내비게이션"
+   ]
+  },
+  {
    "id": "2609.19863",
    "title": "Feeling Terrain Before Crossing: World Models for Off-Road Navigation",
    "authors": [
@@ -5071,6 +5588,47 @@
    "topics": [
     "월드 모델",
     "이동·내비게이션"
+   ]
+  },
+  {
+   "id": "2609.18207",
+   "title": "Reinforcement Learning for Real-Time Vision-Language-Action Policies",
+   "authors": [
+    "Perry Dong",
+    "Kuo-Han Hung",
+    "Dorsa Sadigh",
+    "Chelsea Finn"
+   ],
+   "category": "cs.RO",
+   "published": "2026-09-16",
+   "abstract": "Reinforcement learning fine-tuning on top of large, pretrained Vision-Language-Action (VLA) models offers promise for highly reliable robot deployment. However, because of their scale, modern VLA models suffer from high inference latency, so the observation used to select an action is often stale by execution time, creating a distribution shift that can substantially degrade reliability and performance. Prior work has explored asynchronous policy execution to reduce the effect of latency, but these methods are mostly built on imitation learning and offer no mechanism for moving beyond the training distribution toward higher reliability. We close this gap by enabling RL fine-tuning that meets the real-time control requirements of dynamic real-world manipulation. Our approach builds on EXPO-FT, a framework for sample-efficient, reliable VLA fine-tuning with reinforcement learning, and decouples slow, expressive action generation from fast, reactive action edits: a large pretrained VLA proposes action chunks using its strong behavior prior, while a lightweight edit policy performs fast, reactive decision-making by editing actions in response to changes in state, conditioned on the latest observation. We instantiate this as Real-Time EXPO-FT, an RL framework for finetuning real-time VLA policies. On the Kinetix benchmark, Real-Time EXPO-FT enables a delayed policy to achieve the best performance among delayed and non-delayed methods in 10 out of 10 environments. On four dynamic real-world tasks, robot object passing, ball balancing, table soccer kicking, and dynamic object picking, with online robot data capped at 10 minutes, Real-Time EXPO-FT improves average policy performance from 42% to 97%, all without human intervention, demonstrating rapid, sample-efficient adaptation to challenging real-world dynamics. Website: https://pd-perry.github.io/real-time-expo-ft",
+   "firstShared": "2026-09-21",
+   "lastShared": "2026-09-21",
+   "shares": 1,
+   "topics": [
+    "VLA",
+    "모방학습·정책",
+    "손·조작",
+    "강화학습",
+    "비전·표현 학습"
+   ]
+  },
+  {
+   "id": "2608.19059",
+   "title": "LT-Mem: Volatility-Aware Spatio-Temporal Memory for Lifelong Scene Understanding",
+   "authors": [
+    "Yumin Lee",
+    "Hyoseok Ju",
+    "Giseop Kim"
+   ],
+   "category": "cs.RO",
+   "published": "2026-08-19",
+   "abstract": "Long-term robot operation in evolving environments requires object-level understanding that persists across repeated revisits. Existing systems either overwrite history to maintain an up-to-date map or store semantic snapshots without consistent cross-session object identity, resulting in temporal amnesia: the systematic loss of object history that prevents answering queries such as \"Where has the green chair been across all sessions?\" We propose LT-Mem, a volatility-aware memory evolution framework that unifies spatially aligned instance-level 3D perception with volatility-conditioned temporal reasoning. First, a multi-session SLAM backbone provides spatially aligned per-object observations across sessions. Second, a reasoning layer governs how object memory evolves: deterministic evidence scoring preserves cross-session identity, and a volatility-aware policy selects among overwrite, hold, and multi-hypothesis actions based on each object's dynamics. Third, the resulting Tri-Memory structure (Live, Delta, Meta) preserves both current states and event histories, enabling longitudinal object-centric reasoning. We further introduce LT-VQA, a dataset and evaluation suite comprising multi-session recordings, persistent identity annotations, and temporal QA pairs. Experiments show that LT-Mem consistently outperforms baselines across all metrics while consuming an order of magnitude fewer tokens, and ablations confirm that gains are driven by the structured memory architecture rather than LLM capacity.",
+   "firstShared": "2026-09-18",
+   "lastShared": "2026-09-18",
+   "shares": 1,
+   "topics": [
+    "3D·SLAM"
    ]
   },
   {
@@ -5098,6 +5656,55 @@
    ]
   },
   {
+   "id": "2609.15570",
+   "title": "DIDO: Distilling Interaction-Centric Dynamics into One-Step Denoising for World Action Models",
+   "authors": [
+    "Jing Lyu",
+    "Shuanghao Bai",
+    "Runze Xiao",
+    "Zhenyu Liao",
+    "Wenxing Tan",
+    "Zihan Tang",
+    "Ruochuan Shi",
+    "Cheng Peng",
+    "Yuheng Ji",
+    "Yihao Wang",
+    "Badong Chen",
+    "Pengwei Wang",
+    "Zhongyuan Wang",
+    "Xiaoguang Zhao"
+   ],
+   "category": "cs.RO",
+   "published": "2026-09-14",
+   "abstract": "World Action Models (WAMs) use video generation models to predict future visual dynamics for robotic manipulation, but iterative denoising introduces additional latency for closed-loop control. We empirically find that visual content converges at different rates during denoising. Static background structure forms early, whereas the gripper and manipulated object remain blurry after the first step, with their interaction dynamics emerging only through subsequent denoising. Consequently, naively truncating a multi-step video model to one step preserves scene structure but loses the interaction-centric dynamics most critical for manipulation. To address this issue, we propose DIDO, which distills the converged dynamics of a multi-step video model into a single denoising step. DIDO combines distribution matching distillation with interaction-centric representation guidance. Beyond compressing multi-step generation into one forward pass, DIDO explicitly models the gripper, manipulated object, and their interaction using supervised bounding-box visual reasoning tokens. Additionally, DIDO aligns the target object's representations across multiple model layers with features from a pretrained DINOv3 encoder. This interaction-centric guidance helps the distilled model preserve both the relevant entities and their future dynamics in a single step, while substantially reducing inference latency. DIDO achieves an average success rate of 99.0\\% on LIBERO, 76.6\\% on LIBERO-Plus, and 92.0\\% on RoboTwin, while also demonstrating effective transfer to long-horizon and generalization tasks in real-world robotic manipulation.",
+   "firstShared": "2026-09-16",
+   "lastShared": "2026-09-16",
+   "shares": 2,
+   "topics": [
+    "월드 모델",
+    "손·조작",
+    "영상 생성"
+   ]
+  },
+  {
+   "id": "2610.07591",
+   "title": "Recurrent Looped Transformer",
+   "authors": [
+    "Yifan Zhang",
+    "Jichen Feng",
+    "Shihan Qin",
+    "Sun-Yuan Kung",
+    "Mengdi Wang"
+   ],
+   "category": "cs.CL",
+   "published": "2026-10-06",
+   "abstract": "State tracking requires an update at every input, but the depth a Transformer applies to each token is fixed regardless of sequence length. We introduce the Recurrent Looped Transformer (RLT), which splits its layers between a parallel causal encoder and a recurrent decoder. At each token, the decoder merges the encoder output with the previous token's final decoder state, so the computation path grows with sequence length at a fixed per-token cost. On six algorithmic tasks, we compare five splits of eight layers with an eight-layer Transformer over three seeds. Trained on at most 40 bits, two RLT splits generalize parity to 256 bits with 100% accuracy in every seed, while the Transformer stays at chance. On swap-based $S_5$ permutation tracking at eight times the training length, RLT reaches 97% final-state accuracy versus under 1% for the Transformer, and accuracy increases with decoder depth. On modular arithmetic beyond the training lengths, RLT reaches up to 93% versus 33\\% for the Transformer. Ablations show that these gains depend on the feedback: removing it drops parity and swap-based $S_5$ to chance at every split. Updating the feedback once per four-token chunk lets known tokens in a chunk run in parallel and keeps 64-bit parity at 99%, while permutation tracking depends on per-token feedback: chunking lowers length-64 swap-based $S_5$ from 100% to 20%.",
+   "firstShared": "2026-09-14",
+   "lastShared": "2026-09-14",
+   "shares": 1,
+   "topics": []
+  },
+  {
    "id": "2609.09145",
    "title": "Point4D: Long-range 4D Motion Reconstruction",
    "authors": [
@@ -5114,6 +5721,81 @@
    "shares": 2,
    "topics": [
     "3D·SLAM"
+   ]
+  },
+  {
+   "id": "2609.12641",
+   "title": "Breaking the Vision-Action Shortcut: Latent Interface Training for Generalizable Robotics Foundation Models",
+   "authors": [
+    "Jianman Lin",
+    "Shailesh Shailesh",
+    "Zhongyi Luo",
+    "Jiafei Duan"
+   ],
+   "category": "cs.RO",
+   "published": "2026-09-11",
+   "abstract": "Robot foundation models achieve strong in-distribution performance but often degrade under visual distribution shifts. When learning to generate actions from pretrained visual representations, models may exploit task-irrelevant visual cues that correlate with demonstrated actions within the training distribution. Such vision-action shortcuts can undermine generalization when these correlations change under distribution shifts. Mitigating these shortcuts requires constraining how visual information is used for action generation while preserving task-relevant spatial information. We propose Latent Interface Training (LIT), a framework-agnostic two-stage strategy that first establishes a spatial-goal-conditioned action prior without images, then constrains visual conditioning through a pose-supervised latent interface. Stage 1 trains the action expert to generate action chunks conditioned on language, robot state, and each demonstrated chunk's terminal SE(3) end-effector pose, learning goal-directed action generation independently of visual cues. Stage 2 introduces a latent interface that aggregates visual and semantic representations and serves as the pretrained action expert's only visual conditioning pathway. The interface is supervised to reconstruct the terminal pose previously used to condition Stage 1, encouraging it to retain the goal-relevant spatial information needed for action generation. Across four vision-language-action and world-action architectures (Pi0.5, MolmoAct2, FAST-WAM, and ImageWAM), LIT improves overall LIBERO-Plus success by 3.87-10.70 percentage points while preserving or improving average LIBERO success. Real-world evaluations show 13.30-16.70 percentage-point gains in success aggregated across three tasks under unseen camera configurations, lighting variations, and distractors.",
+   "firstShared": "2026-09-11",
+   "lastShared": "2026-09-11",
+   "shares": 2,
+   "topics": [
+    "VLA",
+    "비전·표현 학습"
+   ]
+  },
+  {
+   "id": "2608.29242",
+   "title": "AnyWorld: Factorized Egocentric World Models for Cross-Embodiment Generalization",
+   "authors": [
+    "Cheng Chen",
+    "Jerry Bai",
+    "Jiacheng Wei",
+    "Boyu Chen",
+    "Xiaoji Zheng",
+    "Fan Wu",
+    "Minghao Yang",
+    "Tianrun Chen",
+    "Ruibo Li",
+    "Xiaoyu Yue",
+    "Xiaoyang Guo",
+    "Yixiao Ge",
+    "Guosheng Lin",
+    "Fayao Liu"
+   ],
+   "category": "cs.RO",
+   "published": "2026-08-29",
+   "abstract": "Collecting contact-rich robot experiences at scale remains a major bottleneck for generalizable manipulation. Beyond data quantity, robot learning also requires diverse experiences across embodiments, viewpoints, and scenes. Human egocentric videos provide abundant physical interactions, but each video captures only a narrow slice of experience under a single body, camera trajectory, and environment. We propose AnyWorld, a cross-embodiment world modeling framework that expands a single human interaction into diverse robot-native rollouts without paired human-robot demonstrations. Our model factorizes an interaction into action, camera, and embodiment: action controls capture the motion structure, camera controls specify viewpoint evolution, and the target embodiment context defines the acting body and its interaction geometry. This formulation enables independent recomposition of embodiment, viewpoint, and scene factors, allowing a single model to generate many robot-domain experiences while preserving the underlying dynamics and object interactions. We train the model with large-scale human interaction pretraining followed by mixed-embodiment fine-tuning. Experiments show that our model supports controllable recomposition across embodiments, viewpoints, and scenes, and we further demonstrate that the generated data can improve manipulation performance on the RoboCasa GR1 tabletop benchmark and a real IRON humanoid robot. Beyond aggregate gains, we test whether unpaired human experience can be recomposed into robot-native video-action pairs that target a policy gap. Controlled IRON interventions correct a spurious completion prior and establish language-grounded spatial target selection; an action-only counterfactual intervention fails to learn the latter reliably, showing that both action calibration and visual recomposition are necessary.",
+   "firstShared": "2026-09-11",
+   "lastShared": "2026-09-11",
+   "shares": 1,
+   "topics": [
+    "월드 모델",
+    "휴머노이드",
+    "손·조작"
+   ]
+  },
+  {
+   "id": "2606.13497",
+   "title": "SPARC: Reliable Spatial Annotations from Robot Demonstrations at Scale",
+   "authors": [
+    "Nils Blank",
+    "Paul Mattes",
+    "Maximilian Xiling Li",
+    "Jakub Suliga",
+    "Thomas Roth",
+    "Moritz Reuss",
+    "Pankhuri Vanjani",
+    "Rudolf Lioutikov"
+   ],
+   "category": "cs.RO",
+   "published": "2026-06-11",
+   "abstract": "This work introduces Spatial Annotations from Robot Demonstrations with Reliability Calibration (SPARC), a risk-aware framework that automatically labels robot demonstrations with structured spatial annotations and assigns each annotation a reliability score. Structured spatial annotations, such as bounding boxes, object trajectories, and manipulation phase labels, benefit a broad range of robotics applications from training grounded robot policies and embodied foundation models to motion planning and hierarchical task composition. Existing automated pipelines generate such annotations at scale but provide no reliable quality signal: detector confidence is poorly calibrated for annotation correctness, forcing a choice between accepting noisy labels or discarding useful samples. In contrast to existing automated pipelines, SPARC leverages the spatio-temporal structure inherent to robot tasks to generate a reliability signal, reducing noisy labels and retaining more useful samples. We further introduce Interaction-Aware Bench (IA-Bench), a benchmark that measures model accuracy in grounding the locations of interacted objects in robot demonstrations. On 1.7k human-annotated demonstrations spanning diverse embodiments and scenarios, SPARC significantly outperforms detection-only baselines in localization accuracy while retaining three times more samples at high-precision operating points. Our experiments demonstrate that models finetuned on our annotations achieve state-of-the-art results on object-grounding and pointing benchmarks among similarly sized models, while remaining competitive on broader spatial-reasoning suites without manually verified or annotated training data. Furthermore, policies trained on SPARC-generated annotations outperform baselines in cluttered, visually ambiguous real-world scenes. Code, data, and models are available at intuitive-robots.github.io/sparc-labeling.",
+   "firstShared": "2026-09-11",
+   "lastShared": "2026-09-11",
+   "shares": 1,
+   "topics": [
+    "모방학습·정책",
+    "손·조작"
    ]
   },
   {
@@ -6462,34 +7144,6 @@
    ]
   },
   {
-   "id": "2606.13769",
-   "title": "$μ_0$: A Scalable 3D Interaction-Trace World Model",
-   "authors": [
-    "Seungjae Lee",
-    "Yoonkyo Jung",
-    "Jusuk Lee",
-    "Jonghun Shin",
-    "Amir Hossein Shahidzadeh",
-    "Yao-Chih Lee",
-    "H. Jin Kim",
-    "Jia-Bin Huang",
-    "Furong Huang"
-   ],
-   "category": "cs.RO",
-   "published": "2026-06-11",
-   "abstract": "World models that capture how actions induce physical change enable scalable robot learning without reliance on embodiment-specific action labels. Pixel-space video models provide broad visual priors but expend model capacity on dense appearance reconstruction, while direct action models require embodiment-specific labels that hinder scalability. We present $μ_0$, a scalable world model based on 3D traces. Rather than predicting dense pixels or directly modeling actions, $μ_0$ forecasts smooth 3D trajectories for salient interaction points such as objects, tools, hands, and contact regions, yielding a compact, embodiment-agnostic motion interface. To enable training from diverse video sources, our TraceExtract system automatically extracts 3D supervision by selecting keypoints, constructing globally aligned traces, and associating motion segments with hierarchical language captions. This TraceExtract supervision pretrains $μ_0$ by combining a pretrained vision-language backbone with a modular trace expert, which represents each query via B-spline control points and predicts future traces. Experiments show that $μ_0$ outperforms baselines in both 2D and 3D trace prediction, including trace prediction models and tokenized VLM methods. Because $μ_0$ is frozen and reusable, it can be paired with action experts for downstream robot embodiments. Despite action-free pretraining, the resulting trace-conditioned policies achieve performance competitive with VLA models pretrained with action supervision, such as $π_0$. These results establish 3D traces as a scalable and transferable representation for cross-embodiment manipulation.",
-   "firstShared": "2026-06-19",
-   "lastShared": "2026-06-19",
-   "shares": 1,
-   "topics": [
-    "VLA",
-    "월드 모델",
-    "손·조작",
-    "3D·SLAM",
-    "영상 생성"
-   ]
-  },
-  {
    "id": "2602.21565",
    "title": "Routing by Reaching: Composition of Pre-trained GFlowNets for Multi-Objective Generation",
    "authors": [
@@ -6694,6 +7348,34 @@
    "shares": 1,
    "topics": [
     "월드 모델",
+    "영상 생성"
+   ]
+  },
+  {
+   "id": "2606.13769",
+   "title": "$μ_0$: A Scalable 3D Interaction-Trace World Model",
+   "authors": [
+    "Seungjae Lee",
+    "Yoonkyo Jung",
+    "Jusuk Lee",
+    "Jonghun Shin",
+    "Amir Hossein Shahidzadeh",
+    "Yao-Chih Lee",
+    "H. Jin Kim",
+    "Jia-Bin Huang",
+    "Furong Huang"
+   ],
+   "category": "cs.RO",
+   "published": "2026-06-11",
+   "abstract": "World models that capture how actions induce physical change enable scalable robot learning without reliance on embodiment-specific action labels. Pixel-space video models provide broad visual priors but expend model capacity on dense appearance reconstruction, while direct action models require embodiment-specific labels that hinder scalability. We present $μ_0$, a scalable world model based on 3D traces. Rather than predicting dense pixels or directly modeling actions, $μ_0$ forecasts smooth 3D trajectories for salient interaction points such as objects, tools, hands, and contact regions, yielding a compact, embodiment-agnostic motion interface. To enable training from diverse video sources, our TraceExtract system automatically extracts 3D supervision by selecting keypoints, constructing globally aligned traces, and associating motion segments with hierarchical language captions. This TraceExtract supervision pretrains $μ_0$ by combining a pretrained vision-language backbone with a modular trace expert, which represents each query via B-spline control points and predicts future traces. Experiments show that $μ_0$ outperforms baselines in both 2D and 3D trace prediction, including trace prediction models and tokenized VLM methods. Because $μ_0$ is frozen and reusable, it can be paired with action experts for downstream robot embodiments. Despite action-free pretraining, the resulting trace-conditioned policies achieve performance competitive with VLA models pretrained with action supervision, such as $π_0$. These results establish 3D traces as a scalable and transferable representation for cross-embodiment manipulation.",
+   "firstShared": "2026-06-15",
+   "lastShared": "2026-09-28",
+   "shares": 3,
+   "topics": [
+    "VLA",
+    "월드 모델",
+    "손·조작",
+    "3D·SLAM",
     "영상 생성"
    ]
   },
@@ -8293,12 +8975,68 @@
    "topics": []
   },
   {
+   "url": "https://curt-park.github.io/fly-cartpole/",
+   "title": "fly-cartpole",
+   "firstShared": "2026-10-03",
+   "lastShared": "2026-10-03",
+   "shares": 1,
+   "topics": []
+  },
+  {
+   "url": "https://intuitive-robots.github.io/ReCAT/",
+   "title": "ReCAT: Remember, Count, And Time",
+   "firstShared": "2026-10-02",
+   "lastShared": "2026-10-02",
+   "shares": 1,
+   "topics": [
+    "모방학습·정책"
+   ]
+  },
+  {
+   "url": "https://ge-sim-v2.github.io/",
+   "title": "GE-Sim2 | Genie Envisioner World Simulator 2.0",
+   "firstShared": "2026-09-22",
+   "lastShared": "2026-09-22",
+   "shares": 1,
+   "topics": [
+    "시뮬레이션"
+   ]
+  },
+  {
+   "url": "https://qinengwang-aiden.github.io/demos/constraint_demos/",
+   "title": "Robot puzzle demos",
+   "firstShared": "2026-09-19",
+   "lastShared": "2026-09-19",
+   "shares": 1,
+   "topics": []
+  },
+  {
+   "url": "https://litereality.github.io/agent/",
+   "title": "LiteReality-Agent",
+   "firstShared": "2026-09-16",
+   "lastShared": "2026-09-16",
+   "shares": 2,
+   "topics": [
+    "LLM·에이전트"
+   ]
+  },
+  {
    "url": "https://efficientwam.github.io/",
    "title": "Efficient-WAM",
    "firstShared": "2026-06-20",
    "lastShared": "2026-10-05",
    "shares": 2,
    "topics": []
+  },
+  {
+   "url": "https://viugic.github.io/",
+   "title": "Pose Estimation of Transparent Objects via Depth Completion and Confidence-Guided Registration",
+   "firstShared": "2026-06-17",
+   "lastShared": "2026-09-29",
+   "shares": 2,
+   "topics": [
+    "3D·SLAM"
+   ]
   }
  ]
 }
