@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-26T01:44:16.822Z",
+ "updated": "2026-12-26T06:32:25.120Z",
  "source": "arXiv API metadata (CC0); papers shared in a Korean Physical AI open chat",
- "count": 337,
+ "count": 354,
  "papers": [
   {
    "id": "2612.39739",
@@ -6522,6 +6522,77 @@
    ]
   },
   {
+   "id": "2608.22278",
+   "title": "DreamMimic: Learning Visuomotor Whole-Body Loco-Manipulation via World Model",
+   "authors": [
+    "Jie Yin",
+    "Xingyu Lai"
+   ],
+   "category": "cs.RO",
+   "published": "2026-08-23",
+   "abstract": "Vision-based whole-body loco-manipulation on humanoid robots is challenging due to partial observability, contact-rich dynamics, and the difficulty of learning long-horizon behaviors from high-dimensional visual inputs. We present \\href{https://github.com/DreamMimic/DreamMimic}{DreamMimic}, a framework that distills privileged teacher policies into vision-based humanoid controllers via world-model-assisted distillation. Instead of using a Dreamer-style RSSM for planning, we repurpose it to learn predictive latent dynamics that serve as both a representation space and an action-conditioned multi-step supervision signal, while exposing compact predictive features to the student policy to reduce long-term drift. Beyond standard reconstruction objectives for proprioceptive and visual observations, we add auxiliary prediction heads for privileged state, contact, object state, and reward estimation. These heads provide additional supervision related to agent--object interaction and task progress, encouraging the latent representation to retain signals that are useful for contact-rich loco-manipulation. We further introduce Performance-Conditioned Guidance (PCG), a reward-driven adaptive distillation schedule that computes performance scores for both teacher and student to dynamically balance guidance and exploration. PCG prevents both premature teacher annealing and excessive teacher interference in challenging visual settings. Experiments on OMOMO and BEHAVE show improved tracking-based loco-manipulation performance over strong vision-based baselines, without exposing online privileged interaction states to the student at deployment. Qualitative simulations further examine morphology and simulator changes. These results suggest that world models can provide a useful mechanism for stabilizing visual policy distillation in contact-rich humanoid behaviors.",
+   "firstShared": "2026-08-26",
+   "lastShared": "2026-08-26",
+   "shares": 1,
+   "topics": [
+    "모방학습·정책",
+    "월드 모델",
+    "휴머노이드",
+    "손·조작"
+   ]
+  },
+  {
+   "id": "2606.07895",
+   "title": "TBD-VLA: Temporal Block Diffusion Vision Language Action Model",
+   "authors": [
+    "Sung-Wook Lee",
+    "Xuhui Kang",
+    "Yen-Ling Kuo"
+   ],
+   "category": "cs.CV",
+   "published": "2026-06-05",
+   "abstract": "Discrete Vision-Language-Action (VLA) models typically formulate action generation as next-token prediction over discretized action spaces, conditioning each token autoregressively on prior context. While effective, this paradigm incurs high inference latency and largely ignores the temporal structure inherent in action trajectories. Recent efforts introduce parallel decoding to improve efficiency, enabling faster inference, but lack explicit mechanisms for modeling token dependencies. We introduce TBD-VLA, a discrete token-based VLA framework that incorporates block diffusion to enable temporal action generation. We partition action sequences into temporal blocks and perform masked discrete diffusion within each block, while maintaining autoregressive generation across blocks. This design unifies temporal autoregression and parallel action decoding, achieving both strong temporal coherence and improved inference speed. In addition, the explicit temporal modeling enables asynchronous execution of action chunks (e.g., Real-Time Chunking) via temporal in-painting. TBD-VLA significantly outperforms prior VLA approaches in both simulation and real-world manipulation tasks, offering a scalable path toward fast, temporally aware, discrete VLA models. Project webpage: https://tbd-vla.github.io/",
+   "firstShared": "2026-08-26",
+   "lastShared": "2026-08-26",
+   "shares": 1,
+   "topics": [
+    "VLA",
+    "손·조작",
+    "비전·표현 학습"
+   ]
+  },
+  {
+   "id": "2608.19197",
+   "title": "SPADE: Self-Play in Adaptive Synthetic Executable Environments",
+   "authors": [
+    "Bo Liu",
+    "Simon Yu",
+    "Yiding Jiang",
+    "Ao Qu",
+    "Andrew Zhao",
+    "Zichen Liu",
+    "Junsu Kim",
+    "Zijian Zhou",
+    "Seungone Kim",
+    "Tongzheng Ren",
+    "Mickel Liu",
+    "Hanfei Yu",
+    "Zhaorun Chen",
+    "Weiyan Shi",
+    "Paul Pu Liang",
+    "Luke Zettlemoyer",
+    "Yejin Choi",
+    "Natasha Jaques"
+   ],
+   "category": "cs.CL",
+   "published": "2026-08-19",
+   "abstract": "Continuous self-improvement requires an ever-expanding pool of self-generated, diverse, adaptive goals. For language agents, existing training environment pools (hand-curated, statically synthesized, or frozen-verifier) keep the goal distribution fixed as the learner scales. We introduce SPADE (Self-Play in Adaptive Synthetic Executable Environments), a self-play RL framework in which a single LLM plays two roles: an Environment Designer that writes complete, long-horizon training environments as executable code with an OpenAI Gym-style reset()/step() interface, and a Reasoning Agent that learns to act in them. Each is a stateful, multi-turn environment (state transitions, reward functions, and verification code), so one interface spans reasoning problems and multi-step agentic tool use. The Reasoning Agent's regret is estimated using the gap between its reward with and without privileged hints; in optimizing this regret signal the Environment Designer learns to target environments at the edge of the agent's capabilities while keeping them feasible. Through extensive experimentation, we find several components critical to success: grounding the Environment Designer on documents sampled from a large pretraining corpus, and giving it an accumulated environment memory. Scaling to 30B-parameter models, SPADE improves over the strongest fixed-environment baseline by +5.3 on average across eight held-out math, science, code, and reasoning benchmarks, and lifts the tool-use setting by +5.7 on BFCL-v4 multi-turn and +13.9 on ACEBench-Agent; on the games setting, the margin over the strongest baseline grows with model scale. By making environment design itself a learnable component, SPADE takes a concrete step toward open-ended self-improvement.",
+   "firstShared": "2026-08-25",
+   "lastShared": "2026-08-25",
+   "shares": 1,
+   "topics": []
+  },
+  {
    "id": "2602.12215",
    "title": "LDA-1B: Scaling Latent Dynamics Action Model via Universal Embodied Data Ingestion",
    "authors": [
@@ -6633,6 +6704,62 @@
    ]
   },
   {
+   "id": "2608.16885",
+   "title": "$τ_0$-VLA: a Hierarchical Robot Foundation Model with World-Model-Guided Test-Time Computation",
+   "authors": [
+    "Xiaowei Cai",
+    "Yunuo Cai",
+    "Bingao Chen",
+    "Jingxiao Chen",
+    "Zhi Chen",
+    "Siyuan Feng",
+    "Tengyu Hou",
+    "Jingshun Huang",
+    "Han Jiang",
+    "Runkun Ju",
+    "Dong Li",
+    "Mingxiang Li",
+    "Shaowei Li",
+    "Xinchen Li",
+    "Yifan Li",
+    "Yi Liu",
+    "Zhongyuan Liu",
+    "Jianlan Luo",
+    "Junwen Miao",
+    "Ruiqi Ni",
+    "Buqing Nie",
+    "Mingjie Pan",
+    "Xinlin Ren",
+    "Jianheng Song",
+    "Jiaxu Wang",
+    "Peiqi Wang",
+    "Sen Wang",
+    "Xiaoyan Wang",
+    "Dafeng Wei",
+    "Dongming Wu",
+    "Pengwei Xie",
+    "Pu Yang",
+    "Hangjian Ye",
+    "Xiangyu Yue",
+    "Jinyu Zhang",
+    "Qinglin Zhang",
+    "Xueyong Zhao",
+    "Pengfei Zhou",
+    "Yue Zhou"
+   ],
+   "category": "cs.RO",
+   "published": "2026-08-17",
+   "abstract": "Long-horizon robot manipulation requires a robot to both execute individual skills reliably and sequence them coherently over extended tasks. Most hierarchical vision-language-action (VLA) models make each such decision with a single forward pass, leaving no mechanism to allocate additional computation to difficult or consequential choices. We introduce $τ_0$-VLA, a hierarchical robot foundation model that formulates high-level subtask generation as a compute-scalable inference problem through world-model-guided test-time computation. At each inference step, the high-level policy uses execution memory to generate a subtask and, when needed, searches over alternatives before committing to its output. A low-level policy then executes the generated subtask across multiple robot embodiments. The policy is trained on 40,115 hours of heterogeneous real-world data with multimodal co-training. Across in-domain and distribution-shifted settings, allocating additional test-time computation substantially improves next-subtask prediction accuracy, and these gains translate into higher closed-loop success on long-horizon robot manipulation tasks.",
+   "firstShared": "2026-08-24",
+   "lastShared": "2026-08-24",
+   "shares": 1,
+   "topics": [
+    "VLA",
+    "월드 모델",
+    "손·조작"
+   ]
+  },
+  {
    "id": "2602.07845",
    "title": "Recurrent-Depth VLA: Implicit Test-Time Compute Scaling of Vision-Language-Action Models via Latent Iterative Reasoning",
    "authors": [
@@ -6655,6 +6782,54 @@
     "손·조작",
     "3D·SLAM",
     "비전·표현 학습"
+   ]
+  },
+  {
+   "id": "2608.20335",
+   "title": "4DAnyone: Create Anyone in 4D from a Casual Monocular Video",
+   "authors": [
+    "Yudong Jin",
+    "Tao Xie",
+    "Qihang Zhang",
+    "Zehong Shen",
+    "Zhen Xu",
+    "Yujun Shen",
+    "Hujun Bao",
+    "Xiaowei Zhou",
+    "Yinghao Xu"
+   ],
+   "category": "cs.CV",
+   "published": "2026-08-20",
+   "abstract": "We present 4DAnyone, a framework for reconstructing 4D humans from an uncalibrated monocular video by generating reconstruction-grade multiview-consistent videos and lifting them into 4D Gaussian Splatting (4DGS). Existing camera-controlled video diffusion models synthesize plausible novel-view videos but fail to maintain consistency when scaled to the tens of target views required for 4DGS reconstruction. We identify this failure as a bounded-attention-context problem: when target views exceed the capacity of a single DiT forward pass, they must be split into groups, exposing two coupled bottlenecks. On the reference-context side, conditioning on all previously generated views grows as $O(N)$, weakening cross-view appearance guidance. On the target-context side, disjoint groups cannot directly exchange information, causing global structural drift. 4DAnyone addresses both bottlenecks with two complementary designs: Reference Context Packing (RCP) compresses growing reference views into a fixed-length mixed-resolution context with $O(1)$ reference-context complexity, while Target Context Routing (TCR) rotates target-view groupings during denoising to share context across groups at high-noise steps and stabilize details at low-noise steps. We further build the MVGameHuman dataset using our in-house game engine and combine it with light-stage and in-the-wild video datasets for training. Experiments on DNA-Rendering and DyMVHumans show that 4DAnyone outperforms prior methods in both novel-view video quality and downstream 4DGS reconstruction, with robust in-the-wild generalization. See our project page for video results and source code: https://4danyone.github.io.",
+   "firstShared": "2026-08-23",
+   "lastShared": "2026-08-23",
+   "shares": 1,
+   "topics": [
+    "3D·SLAM",
+    "영상 생성"
+   ]
+  },
+  {
+   "id": "2602.03205",
+   "title": "HUSKY: Humanoid Skateboarding System via Physics-Aware Whole-Body Control",
+   "authors": [
+    "Jinrui Han",
+    "Dewei Wang",
+    "Chenyun Zhang",
+    "Xinzhe Liu",
+    "Ping Luo",
+    "Chenjia Bai",
+    "Xuelong Li"
+   ],
+   "category": "cs.RO",
+   "published": "2026-02-03",
+   "abstract": "While current humanoid whole-body control frameworks predominantly rely on the static environment assumptions, addressing tasks characterized by high dynamism and complex interactions presents a formidable challenge. In this paper, we address humanoid skateboarding, a highly challenging task requiring stable dynamic maneuvering on an underactuated wheeled platform. This integrated system is governed by non-holonomic constraints and tightly coupled human-object interactions. Successfully executing this task requires simultaneous mastery of hybrid contact dynamics and robust balance control on a mechanically coupled, dynamically unstable skateboard. To overcome the aforementioned challenges, we propose HUSKY, a learning-based framework that integrates humanoid-skateboard system modeling and physics-aware whole-body control. We first model the coupling relationship between board tilt and truck steering angles, enabling a principled analysis of system dynamics. Building upon this, HUSKY leverages Adversarial Motion Priors (AMP) to learn human-like pushing motions and employs a physics-guided, heading-oriented strategy for lean-to-steer behaviors. Moreover, a trajectory-guided mechanism ensures smooth and stable transitions between pushing and steering. Experimental results on the Unitree G1 humanoid platform demonstrate that our framework enables stable and agile maneuvering on skateboards in real-world scenarios. The project page is available on https://husky-humanoid.github.io/.",
+   "firstShared": "2026-08-22",
+   "lastShared": "2026-08-22",
+   "shares": 1,
+   "topics": [
+    "휴머노이드",
+    "계획·제어"
    ]
   },
   {
@@ -6756,6 +6931,118 @@
    ]
   },
   {
+   "id": "2608.09771",
+   "title": "SLIM-0.5B: Learning Action-Grounded Predictive Latents for Robot Manipulation",
+   "authors": [
+    "Jingkai Wang",
+    "Zihan Tang",
+    "Gu Zhang",
+    "Mingyu Cao",
+    "Jiapeng Chen",
+    "Jingjiao Zhao",
+    "Xiansheng Chen",
+    "Pengwei Wang",
+    "Lemao Liu",
+    "Dejing Dou"
+   ],
+   "category": "cs.RO",
+   "published": "2026-08-10",
+   "abstract": "Vision-language-action policies rely on large multimodal backbones to jointly perform perception, language conditioning, and action generation at every control step. Much of this capacity supports open-domain semantics, whereas continuous robot manipulation primarily requires compact representations of observations, actions, and the transitions induced by actions. Pixel-level world models provide another route, but predicting visual details irrelevant to control can be unnecessarily expensive. We propose SLIM (Self-supervised Latent Interaction Model), a compact 0.5B-parameter latent interaction policy. SLIM learns action-grounded predictive latents that capture both action-conditioned future transitions and the actions that explain observed changes. SLIM learns these representations through self-supervised masked trajectory prediction, combining action reconstruction with future-latent prediction. A compact Mixture-of-Transformers (MoT) backbone models interactions between observation latents and action tokens. The resulting policy is trained with flow matching for language-conditioned action generation. Across simulation benchmarks and real-world evaluation, SLIM matches or exceeds representative large-scale VLA and world-action-model baselines with fewer parameters, no additional embodied pretraining, lower inference latency, and substantially lower GPU memory usage.",
+   "firstShared": "2026-08-19",
+   "lastShared": "2026-08-25",
+   "shares": 2,
+   "topics": [
+    "VLA",
+    "월드 모델",
+    "손·조작"
+   ]
+  },
+  {
+   "id": "2608.09892",
+   "title": "XPolicyLab: A Unified Standard and Open Ecosystem for Robot Policy Evaluation and Deployment",
+   "authors": [
+    "XPolicyLab Community",
+    "Tianxing Chen",
+    "Yue Chen",
+    "Tian Nian",
+    "Zijian Cai",
+    "Guangyu Chen",
+    "Wenwei Lin",
+    "Qiwei Liang",
+    "Zanxin Chen",
+    "Peicheng Xiang",
+    "Kailun Su",
+    "Zixuan Li",
+    "Junyuan Tang",
+    "Yan Qin",
+    "Qiangyu Chen",
+    "Shaolong Zhu",
+    "Tengyue Jiang",
+    "Yiqing Wang",
+    "Xiang Li",
+    "Jiahao Zhang",
+    "Weijie Wan",
+    "Baijun Chen",
+    "Honghao Su",
+    "Kehe Ye",
+    "Shujia Liu",
+    "Kaixuan Wang",
+    "Haotian Liang",
+    "Yunze Liu",
+    "Mingleyang Li",
+    "Yuran Wang",
+    "Boyu Chen",
+    "Hongzhe Bi",
+    "Shuhe Huang",
+    "Hengkai Tan",
+    "Jisong Cai",
+    "Yao Mu",
+    "Jun Guo",
+    "Xiaofeng Wang",
+    "Zheng Zhu",
+    "Weijie Ke",
+    "Hengtao Li",
+    "Yuhang Tang",
+    "Xiaofan Li",
+    "Ganlin Yang",
+    "Zhangzheng Tu",
+    "Shuai Yang",
+    "Wenxuan Song",
+    "Pengxiang Ding",
+    "Kaidong Zhang",
+    "Yu Sun",
+    "Junliang Guo",
+    "Tong Zhang",
+    "Yixing Chen",
+    "Rongxu Cui",
+    "Zongzheng Zhang",
+    "Haoxiang Ma",
+    "Junhao Cai",
+    "Haoyu Zhang",
+    "Senqiao Yang",
+    "Jinhui Ye",
+    "Pengguang Chen",
+    "Shu Liu",
+    "Xiu Su",
+    "Wenhan Fang",
+    "Wenhao Li",
+    "Yichao Cao",
+    "Chengyao Wang",
+    "Qiang Chen",
+    "Ping Luo",
+    "Wenbo Ding"
+   ],
+   "category": "cs.RO",
+   "published": "2026-08-10",
+   "abstract": "Robot policy evaluation and deployment remain fragmented by model-specific software dependencies, data representations, and runtime interfaces, so that connecting N policies to M evaluation environments requires O(NM) separate integrations. We present XPolicyLab, a unified standard and open ecosystem that reduces this cost to O(N+M). XPolicyLab specifies common observation, action, and trajectory schemas together with a minimal adapter interface for observation updates, action prediction, batched execution, and episode reset, while a dependency-isolated client/server architecture separates policy inference from environment execution, so that each side retains its native software stack and may run locally or remotely. The ecosystem integrates 42 robot policies and standardizes their installation, debugging, serving, and evaluation workflows. Across these adapters, model-specific code varies by an order of magnitude while the environment-facing loop stays within a few lines of a fixed reference, confirming that the contract confines heterogeneity to the policy side. In a controlled study, conforming to the standard reduces the integration effort of a representative policy from over five hours to two hours, and packaged agent skills reduce it further to thirty minutes. The same adapters serve RoboTwin, RoboDojo simulation, and standardized real-robot evaluation through one interface. XPolicyLab is released as shared infrastructure for reproducible policy comparison and standardized deployment across simulation and physical platforms. Project website: https://xpolicylab.github.io/.",
+   "firstShared": "2026-08-19",
+   "lastShared": "2026-08-19",
+   "shares": 1,
+   "topics": [
+    "모방학습·정책"
+   ]
+  },
+  {
    "id": "2605.17448",
    "title": "Self-Improving CAD Generation Agents with Finite Element Analysis as Feedback",
    "authors": [
@@ -6773,6 +7060,44 @@
    "shares": 1,
    "topics": [
     "LLM·에이전트"
+   ]
+  },
+  {
+   "id": "2607.00033",
+   "title": "Learning Dexterous Manipulation Using Contact Wrench Guidance From Human Demonstration",
+   "authors": [
+    "Xinghao Zhu",
+    "Zixi Liu",
+    "Shalin Jain",
+    "Chenran Li",
+    "Milad Noori",
+    "Michael Andres Lin",
+    "Huihua Zhao",
+    "John Welsh",
+    "Mrinal Verghese",
+    "Wei Liu",
+    "Tingwu Wang",
+    "Xingye Da",
+    "Zhengyi Luo",
+    "Vishal Kulkarni",
+    "Naema Bhatti",
+    "Yuke Zhu",
+    "Linxi Fan",
+    "Bowen Wen",
+    "Danfei Xu",
+    "Soha Pouya",
+    "Yan Chang"
+   ],
+   "category": "cs.RO",
+   "published": "2026-06-22",
+   "abstract": "Dexterous robot manipulation can benefit from the abundance of human demonstrations, but transferring such demonstrations to robot policies remains challenging. We present Contact Wrench Guidance from Human Demonstration in Robotic Dexterous Manipulation (CHORD), a framework for long-horizon manipulation of rigid and articulated objects with reinforcement learning. The key idea is object-centric contact wrench space guidance: we represent human and robot motions by the forces and torques they can induce on the object, enabling similarity to be measured by the induced instantaneous motions. This guidance makes reinforcement learning more scalable for contact-rich dexterous manipulation. We further introduce a large-scale simulation benchmark with 4,739 bimanual dexterous manipulation tasks, constructed from motion-capture datasets and reconstructed in-house videos. Evaluated on 1,831 benchmark tasks, CHORD achieves an average success rate of 82.12%, demonstrating strong scalability. CHORD also generalizes to whole-body manipulation from hand-only and third-person demonstrations, achieving a 90.77% success rate, and the learned policies transfer to the real world in both open-loop and closed-loop settings.",
+   "firstShared": "2026-08-18",
+   "lastShared": "2026-08-18",
+   "shares": 1,
+   "topics": [
+    "모방학습·정책",
+    "손·조작",
+    "강화학습"
    ]
   },
   {
@@ -6798,6 +7123,100 @@
    "shares": 1,
    "topics": [
     "3D·SLAM"
+   ]
+  },
+  {
+   "id": "2608.10860",
+   "title": "Flex-$π$: A Multi-Stream World-Action Model with Compute Flexibility",
+   "authors": [
+    "Ge Yan",
+    "Jinghao Liu",
+    "Yuzhi Fan",
+    "Lei Cai",
+    "Minwen Liao",
+    "Jesse Zhang",
+    "Dieter Fox"
+   ],
+   "category": "cs.RO",
+   "published": "2026-08-11",
+   "abstract": "World-action models (WAMs) predict the future to act better, but nearly all of them predict only RGB latents, trained purely for pixel reconstruction, with no explicit signal for the 3D geometry or object semantics manipulation needs. We find a surprising free lunch: the same frozen video-generation VAE that encodes RGB also encodes 3D pointmaps almost losslessly, with no pointmap-specific training at all. This lets us supervise Flex-$π$, a 6B-parameter WAM, on 3D geometry and object-centric DINO semantics alongside RGB, at no cost in new sensors, new pre-training, or inference latency. Every visual signal is projected into this shared latent space and denoised jointly with actions inside a Mixture-of-Transformers backbone; per-stream dropout with cross-modality forcing then lets a single trained checkpoint run on any subset of these streams, from a fast action-only mode to full joint generation. The result is a policy that is exceptionally demonstration-efficient and generalizes well, beating the strongest baselines by up to 2-7$\\times$ on dexterous, precise, real-world bimanual manipulation tasks both in and out of distribution, all while running faster than $π_{0.5}$. Our project website: https://flex-pi.github.io/",
+   "firstShared": "2026-08-13",
+   "lastShared": "2026-08-13",
+   "shares": 1,
+   "topics": [
+    "손·조작"
+   ]
+  },
+  {
+   "id": "2608.05248",
+   "title": "WorldClaw: Agentic 3D Open-World Generation at Scale",
+   "authors": [
+    "Chunchao Guo",
+    "Jinpeng Li",
+    "Yang Li",
+    "Zilong Huang"
+   ],
+   "category": "cs.AI",
+   "published": "2026-08-05",
+   "abstract": "Generating large-scale, freely explorable 3D worlds from open-ended text remains challenging because a system must jointly maintain global spatial coherence, rich local content, and explicit assets suitable for downstream editing and reuse. We present WorldClaw, a fully agentic, coarse-to-fine framework for open-world 3D scene generation. Planning agents translate a text prompt into a structured specification of regions, terrain, assets, materials, and spatial relations. WorldClaw then builds a globally coherent terrain foundation from semantic layouts, reusable assets, generative or procedural materials, and a region-aware height field. For detail-demanding regions, it generates terrain-conditioned compositions, reconstructs editable textured meshes, and recovers their placement on the terrain; render-based agents further refine terrain, objects, appearance, and contacts. Across diverse open-world prompts, WorldClaw produces large-scale scenes with coherent spatial organization, visually compelling local content, and editable instance-level assets while preserving a consistent global terrain structure.",
+   "firstShared": "2026-08-12",
+   "lastShared": "2026-08-12",
+   "shares": 1,
+   "topics": [
+    "3D·SLAM",
+    "LLM·에이전트"
+   ]
+  },
+  {
+   "id": "2509.14932",
+   "title": "Robot Control Stack: A Lean Ecosystem for Robot Learning at Scale",
+   "authors": [
+    "Tobias Jülg",
+    "Pierre Krack",
+    "Seongjin Bien",
+    "Yannik Blei",
+    "Khaled Gamal",
+    "Ken Nakahara",
+    "Johannes Hechtl",
+    "Roberto Calandra",
+    "Wolfram Burgard",
+    "Florian Walter"
+   ],
+   "category": "cs.RO",
+   "published": "2025-09-18",
+   "abstract": "Vision-Language-Action models (VLAs) mark a major shift in robot learning. They replace specialized architectures and task-tailored components of expert policies with large-scale data collection and setup-specific fine-tuning. In this machine learning-focused workflow that is centered around models and scalable training, traditional robotics software frameworks become a bottleneck, while robot simulations offer only limited support for transitioning from and to real-world experiments. In this work, we close this gap by introducing Robot Control Stack (RCS), a lean ecosystem designed from the ground up to support research in robot learning with large-scale generalist policies. At its core, RCS features a modular and easily extensible layered architecture with a unified interface for simulated and physical robots, facilitating sim-to-real transfer. Despite its minimal footprint and dependencies, it offers a complete feature set, enabling both real-world experiments and large-scale training in simulation. Our contribution is twofold: First, we introduce the architecture of RCS and explain its design principles. Second, we evaluate its usability and performance along the development cycle of VLA and RL policies. Our experiments also provide an extensive evaluation of Octo, OpenVLA, and Pi Zero on multiple robots and shed light on how simulation data can improve real-world policy performance. Our code, datasets, weights, and videos are available at: https://robotcontrolstack.github.io/",
+   "firstShared": "2026-08-10",
+   "lastShared": "2026-08-10",
+   "shares": 2,
+   "topics": [
+    "VLA",
+    "시뮬레이션",
+    "계획·제어"
+   ]
+  },
+  {
+   "id": "2607.26991",
+   "title": "RL$^2$-VLA: Adaptive RL Latent Compositional Steering with Test-Time Scaling for Vision-Language-Action Models",
+   "authors": [
+    "Derek Ming Siang Tan",
+    "Shailesh Shailesh",
+    "Srikrishna Iyer",
+    "William Wei Jie Teo",
+    "Yuanliang Ju",
+    "Qiao Gu",
+    "Guillaume Sartoretti"
+   ],
+   "category": "cs.RO",
+   "published": "2026-07-29",
+   "abstract": "Despite the impressive visuomotor capabilities enabled by Vision-Language-Action (VLA) models, their performance often degrades on challenging and out-of-domain tasks. Recent test-time steering and scaling methods improve performance without extensive data collection and retraining, but action samples often remain concentrated around similar behaviors and therefore inherit correlated failure modes. Moreover, existing methods apply the same intervention strategy at every timestep, regardless of whether the base policy is already likely to succeed. To address these limitations, we introduce $RL^2$, an adaptive inference-time steering framework that leverages Reinforcement Learning on VLA Latents. First, we train a lightweight offline RL policy conditioned on expressive latents extracted from the VLA action expert and compose its flow velocity with that of the frozen VLA during inference. This compositional steering strategy combines the behavioral priors of large-scale imitation learning with the action diversity induced by offline RL beyond dominant demonstration modes. We further discover that inference-time steering follows fundamentally different scaling laws under success and failure states, revealing that action diversity is most beneficial when the base VLA is likely to fail, but can unnecessarily perturb already-accurate actions when success is likely. Building on this insight, $RL^2$ activates compositional steering only when failure is predicted. Across the SIMPLER and PolaRiS benchmarks, $RL^2$ improves success rates by up to +17.2% points in out-of-domain settings, while ablations and scaling studies demonstrate the importance of latent representations and RL training. Finally, real-world experiments demonstrate that these gains transfer beyond simulation, establishing $RL^2$ as a practical and modular steering framework for VLA deployment.",
+   "firstShared": "2026-08-06",
+   "lastShared": "2026-08-06",
+   "shares": 1,
+   "topics": [
+    "VLA",
+    "모방학습·정책",
+    "강화학습",
+    "비전·표현 학습"
    ]
   },
   {
@@ -6827,6 +7246,52 @@
    "topics": []
   },
   {
+   "id": "2608.01402",
+   "title": "Demystifying When and Why VLAs Fail in Contact-Rich Tasks and How to Fix Them",
+   "authors": [
+    "Carlota Parés-Morlans",
+    "Nils Kuhn",
+    "Y. Isabel Liu",
+    "Alberta Longhini",
+    "Jeannette Bohg"
+   ],
+   "category": "cs.RO",
+   "published": "2026-08-02",
+   "abstract": "We address the problem of understanding when and why Vision-Language-Action models struggle with contact-rich manipulation tasks that require precise physical interaction. Prior work has primarily focused on addressing contact failures through force-augmented architectures and training-time regularizers, yet the factors contributing to these failures remain underexplored. We identify two distinct failure modes underlying this gap. Precision failures occur when policies struggle to produce the small, accurate corrective actions required during contact and force failures occur when policies fail to respond to contact forces. To address these failures, we propose FACT. During post-training, FACT increases low noise sampling to improve fine action prediction and incorporates structured force conditioning to guide action generation using contact state and force history. FACT achieves an average success rate of 66% across five contact-rich tasks against 41% for the best prior baseline, in an evaluation spanning almost 2,500 real-world rollouts.",
+   "firstShared": "2026-08-05",
+   "lastShared": "2026-08-05",
+   "shares": 1,
+   "topics": [
+    "VLA",
+    "손·조작"
+   ]
+  },
+  {
+   "id": "2607.25516",
+   "title": "A Causality-aware Infer-diagnose-refine Framework for Test-time Modality Adaptation in VLA Models",
+   "authors": [
+    "Haoyu Zhang",
+    "Yuwei Wu",
+    "Jin Chen",
+    "Gao Zhi",
+    "Zhenxin Diao",
+    "Mingyang Gao",
+    "Kun Wu",
+    "Yongchun Liu",
+    "Fan Li"
+   ],
+   "category": "cs.RO",
+   "published": "2026-07-28",
+   "abstract": "Vision-language-action (VLA) models predict sequential actions to execute tasks specified by language instructions, conditioned on visual observations and proprioceptive states. However, how to fuse modalities in VLA models remains an open problem, since robot manipulation involves dynamic phases, such as long-distance movements and close-range interactions, in which the importance of visual observations may vary over time. In this paper, we propose an infer-diagnose-refine (IDR) framework, a model-agnostic framework that can be integrated with diverse VLA architectures for refining action predictions at test time. IDR first infers actions under factual and counterfactual scenarios of visual observations, and then diagnoses the causal effects of visual observations as the estimated dynamic importance, which is finally used to refine the action predictions in a training-free manner. We further design a causality-aware action refiner to realize the IDR framework, including zero-padding interventions for inferring counterfactual actions, norm-based quantification for diagnosing causal effects, and gated residual fusion for refining actions. Extensive experiments on both simulation benchmarks and real-world tasks show improvements in overall performance across multiple VLA backbones, demonstrating the efficacy of dynamically adjusting visual importance at test time.",
+   "firstShared": "2026-08-04",
+   "lastShared": "2026-08-04",
+   "shares": 1,
+   "topics": [
+    "VLA",
+    "손·조작"
+   ]
+  },
+  {
    "id": "2602.07050",
    "title": "Interpreting Physics in Video World Models",
    "authors": [
@@ -6848,6 +7313,56 @@
    "topics": [
     "월드 모델",
     "영상 생성"
+   ]
+  },
+  {
+   "id": "2607.20912",
+   "title": "URF: A Unified Robot Control-Policy Framework for Stable Contact Aware Manipulation",
+   "authors": [
+    "Jiyou Shin",
+    "Youngjin Seo",
+    "Jaeseog Won",
+    "Sungwon Seo",
+    "Hyunjun Kim",
+    "Seokmin Yoon",
+    "Tuan Luong",
+    "Hyungpil Moon"
+   ],
+   "category": "cs.RO",
+   "published": "2026-07-23",
+   "abstract": "Learning-based manipulation policies usually predict robot actions from sensory observations and leave their execution to a separate low-level controller. In rigid contact, this separation can be problematic: the same motion to a virtual target or compliant motion command can lead to unstable contact, tracking error, excessive loading, or tool damage, depending on the low-level controller. In this paper, we propose a \\textit{Unified Robot Control-Policy Framework} (URF), which connects compliant action prediction with unified impedance-admittance control. Given multimodal observations, URF predicts a virtual target, a stiffness matrix, and an impedance-admittance switch ratio. The switch ratio determines when the controller should behave more like admittance control for accurate motion tracking and when it should move toward impedance control for safer rigid contact. Because demonstration data do not provide ground-truth environment stiffness, we construct switch-ratio labels from measured contact forces and use them to supervise controller-mode prediction. Across box-flipping and line-pressing tasks, URF achieves higher task success rates while reducing failure modes observed with admittance-only execution, including rapid force buildup, large force oscillations, tool breakage, and robot safety stops. These results suggest that contact-aware policies benefit from predicting not only compliant actions but also the controller behavior used to execute them. Project page: https://jiyou384.github.io/urf_project_page/",
+   "firstShared": "2026-08-03",
+   "lastShared": "2026-08-03",
+   "shares": 1,
+   "topics": [
+    "손·조작",
+    "계획·제어"
+   ]
+  },
+  {
+   "id": "2607.21400",
+   "title": "VoLN: Vision-Only Long-Horizon Navigation---Paradigm, Benchmark, and Method",
+   "authors": [
+    "Jiabin Lou",
+    "Haopeng Wang",
+    "Yuanshuai Wang",
+    "Xinyu Liu",
+    "Xuxin Lv",
+    "Yuxin Guo",
+    "Lei Huang",
+    "Rongye Shi",
+    "Wenjun Wu"
+   ],
+   "category": "cs.RO",
+   "published": "2026-07-23",
+   "abstract": "Vision-and-Language Navigation (VLN) enables embodied agents to follow natural-language instructions. However, route-level instructions commonly encode spatial priors, such as orientation, distance, and layout, that are not explicitly available from onboard sensing at deployment in open, GPS-denied environments. Benchmark performance under such interfaces therefore jointly reflects visual navigation ability and the use of route structure explicitly supplied by the task description. As a complementary formulation, we propose Vision-Only Long-Horizon Navigation (VoLN), which shifts route-relevant information from externally supplied instructions and global guidance to locally observable in-scene cues. In VoLN, goal views specify the destination, while route-relevant information is available only through locally observable in-scene cues that the agent must detect, interpret, and select online. We instantiate VoLN for aerial navigation through VoLN-UAV, a 7,210-episode benchmark that combines long-horizon goal-directed flight, continuous 3D motion, large viewpoint changes, and context-dependent beacon selection. We further provide VoLN-MLLM as an initial reference baseline. It aligns self-supervised visual features with a structured semantic space and predicts short-horizon waypoint segments from observation history, goal views, retrieved visual--semantic tokens, and proprioception. On the five-environment Test-Unseen split, it obtains success rates of 7.4%, 4.5%, and 1.8% on Easy, Normal, and Hard episodes, respectively. These results provide an initial evaluation of VoLN and reveal substantial remaining challenges in long-horizon evidence integration, cross-view goal matching, and closed-loop stability. Project page: https://admire-ljb.github.io/VoLN-UAV/",
+   "firstShared": "2026-08-03",
+   "lastShared": "2026-08-03",
+   "shares": 1,
+   "topics": [
+    "이동·내비게이션",
+    "벤치마크·데이터셋",
+    "비전·표현 학습"
    ]
   },
   {
@@ -9637,6 +10152,119 @@
     "휴머노이드",
     "손·조작",
     "강화학습"
+   ]
+  },
+  {
+   "url": "https://hritam-98.github.io/exo2egopolicy/",
+   "title": "Exo2EgoPolicy: Geometry-Aware Policy Transfer from Exocentric Human Demonstrations",
+   "firstShared": "2026-08-26",
+   "lastShared": "2026-08-26",
+   "shares": 1,
+   "topics": [
+    "손·조작"
+   ]
+  },
+  {
+   "url": "https://varungiridhar.github.io/qplanning/",
+   "title": "Q-Planning has moved",
+   "firstShared": "2026-08-25",
+   "lastShared": "2026-08-25",
+   "shares": 1,
+   "topics": [
+    "모방학습·정책",
+    "계획·제어"
+   ]
+  },
+  {
+   "url": "https://research.nvidia.com/labs/prl/",
+   "title": "NVIDIA High Fidelity Simulation Research",
+   "firstShared": "2026-08-21",
+   "lastShared": "2026-08-21",
+   "shares": 1,
+   "topics": [
+    "시뮬레이션"
+   ]
+  },
+  {
+   "url": "https://nvidia-isaac.github.io/video_to_data/",
+   "title": "Video to Data — NVIDIA Isaac",
+   "firstShared": "2026-08-16",
+   "lastShared": "2026-08-16",
+   "shares": 1,
+   "topics": []
+  },
+  {
+   "url": "https://rinechran.github.io/raw_pixels_viewer/",
+   "title": "RAW Pixels Viewer",
+   "firstShared": "2026-08-14",
+   "lastShared": "2026-08-14",
+   "shares": 1,
+   "topics": []
+  },
+  {
+   "url": "https://research.meta.ai/blog/introducing-muse-glimmer-open-agentic-model",
+   "title": "Introducing Muse Glimmer: An Open Agentic Model That Runs on Your Device",
+   "firstShared": "2026-08-11",
+   "lastShared": "2026-08-11",
+   "shares": 1,
+   "topics": [
+    "LLM·에이전트"
+   ]
+  },
+  {
+   "url": "https://selfwam.github.io/",
+   "title": "SelfWAM — Self-Grounded Unified World Action Model",
+   "firstShared": "2026-08-10",
+   "lastShared": "2026-08-10",
+   "shares": 1,
+   "topics": [
+    "월드 모델"
+   ]
+  },
+  {
+   "url": "https://openderm.github.io/",
+   "title": "OpenDerm — Open-source robotic 3D skin imaging",
+   "firstShared": "2026-08-09",
+   "lastShared": "2026-08-09",
+   "shares": 1,
+   "topics": [
+    "3D·SLAM"
+   ]
+  },
+  {
+   "url": "https://mschoene.github.io/",
+   "title": "Myriam Schönenberger",
+   "firstShared": "2026-08-04",
+   "lastShared": "2026-08-04",
+   "shares": 1,
+   "topics": []
+  },
+  {
+   "url": "https://axisaiorg.github.io/AXIS-V1/",
+   "title": "AXIS: A Growable Community-Driven Data Engine",
+   "firstShared": "2026-08-03",
+   "lastShared": "2026-08-03",
+   "shares": 1,
+   "topics": [
+    "손·조작"
+   ]
+  },
+  {
+   "url": "https://ppniv.github.io/",
+   "title": "IROS 26 Workshop",
+   "firstShared": "2026-07-28",
+   "lastShared": "2026-07-28",
+   "shares": 1,
+   "topics": []
+  },
+  {
+   "url": "https://next-state.github.io/open-dreamer/",
+   "title": "Open Dreamer: How to train a frontier-level world model",
+   "firstShared": "2026-07-25",
+   "lastShared": "2026-07-25",
+   "shares": 1,
+   "topics": [
+    "월드 모델"
    ]
   },
   {
