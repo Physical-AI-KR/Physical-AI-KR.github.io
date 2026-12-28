@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-28T04:51:21.673Z",
+ "updated": "2026-12-28T06:53:43.407Z",
  "source": "arXiv API metadata (CC0); papers shared in a Korean Physical AI open chat",
- "count": 405,
+ "count": 425,
  "papers": [
   {
    "id": "2612.37755",
@@ -566,6 +566,10 @@
    "firstShared": "2026-12-14",
    "lastShared": "2026-12-14",
    "shares": 1,
+   "video": {
+    "url": "https://www.youtube.com/watch?v=yA25Flka6Cs",
+    "title": "RobotDLSS: Making Robot Simulation Look Real From a Few Photos"
+   },
    "topics": [
     "모방학습·정책",
     "손·조작",
@@ -9851,6 +9855,25 @@
    ]
   },
   {
+   "id": "2606.04463",
+   "title": "OSCAR: Omni-Embodiment Action-Conditioned World Model for Robotics",
+   "authors": [
+    "Zhuoyuan Wu",
+    "Jun Gao"
+   ],
+   "category": "cs.RO",
+   "published": "2026-06-03",
+   "abstract": "We present OSCAR, a precise action-conditioned video world model that generalizes across different robot embodiments and enables robot policy evaluation. Existing video world models face three main challenges for real-world robot evaluation: limited scenario diversity in current robot training datasets, imprecise action following, and poor generalization across embodiments for broad adoption. We tackle these challenges from two perspectives. At its core is a large-scale standardized data pipeline that curates, filters, and deduplicates broad robotics and egocentric human datasets, yielding a clean joint-training dataset that spans diverse tasks, scenarios, actions, and robot embodiments. To condition the video model, we adopt 2D kinematic skeleton rendering as a unified conditioning representation that generalizes across different robot arms or even human hands. We finetune the Cosmos-Predict2.5-2B model on a single GH200 GPU. Our model achieves significant improvement on action following, appearance quality, and motion consistency, compared to existing baselines, which either have a much larger model size or require more GPUs. We further deploy OSCAR to evaluate robot policies from RoboArena. Extensive experiments demonstrate the significant correlation between our virtual policy evaluation in OSCAR and real-world evaluation, paving the way for the future where robot policies can be purely evaluated in virtual generated worlds.",
+   "firstShared": "2026-06-12",
+   "lastShared": "2026-06-12",
+   "shares": 1,
+   "topics": [
+    "모방학습·정책",
+    "월드 모델",
+    "영상 생성"
+   ]
+  },
+  {
    "id": "2410.18967",
    "title": "Ferret-UI 2: Mastering Universal User Interface Understanding Across Platforms",
    "authors": [
@@ -9980,6 +10003,33 @@
    ]
   },
   {
+   "id": "2606.07118",
+   "title": "QuadVerse: An Integrated Framework Aligning Visual-Physical Reality for Quadruped Simulation",
+   "authors": [
+    "Yuxiang Chen",
+    "Yuanhao Wang",
+    "Ziheng Zhang",
+    "Meng Zhang",
+    "Yu Liu",
+    "Yufei Jia",
+    "Tiancai Wang",
+    "Erjin Zhou",
+    "Jin Xie"
+   ],
+   "category": "cs.RO",
+   "published": "2026-06-05",
+   "abstract": "Simulation is central to robot learning, yet the sim-to-real gap remains a major bottleneck. Existing approaches often tackle visual or dynamic gaps separately, overlooking how these individual mismatches accumulate and propagate throughout the robot's state evolution. In this paper, we introduce QuadVerse, an integrated framework that uses reconstructed scenes as a calibration substrate for aligning visual perception, physical interaction, and actuator dynamics. From captured RGB videos, we reconstruct geometry-constrained 3D Gaussian Splatting (3DGS) scenes that support batched photorealistic ego-view rendering and collision-ready semantic mesh extraction. The meshes further enable contact calibration by initializing spatially varying friction priors and refining them through trajectory-based posterior search. To address remaining actuator discrepancies, QuadVerse trains a residual dynamics compensator by replaying real-world trajectories on the contact-calibrated terrain, reducing the entanglement between terrain-induced contact errors and actuator non-idealities. Experiments show that QuadVerse improves reconstruction quality and locomotion tracking over relevant baselines. Leveraging this foundation, we demonstrate robust zero-shot visual-navigation policy deployment without task-specific real-world rollouts.",
+   "firstShared": "2026-06-08",
+   "lastShared": "2026-06-08",
+   "shares": 1,
+   "topics": [
+    "이동·내비게이션",
+    "3D·SLAM",
+    "시뮬레이션",
+    "비전·표현 학습"
+   ]
+  },
+  {
    "id": "2508.13103",
    "title": "Grounding Actions in Camera Space: Observation-Centric Vision-Language-Action Policy",
    "authors": [
@@ -10024,6 +10074,70 @@
    "abstract": "Cross-embodiment robot learning requires a unified action representation with consistent semantics across robot platforms. Existing representations suffer from platform-specific inconsistencies, while current solutions either maintain embodiment-specific action heads or learn latent action spaces, without fundamentally resolving the mismatch. We propose to unify robot actions in the camera frame using camera extrinsics, so that actions share consistent geometric semantics across different robot embodiments, including both single-arm and bimanual robots. However, most existing datasets lack camera extrinsic annotations, and existing offline calibration methods either suffer from local minima or require robot-specific training data. To address this gap, we present CalibAll, a training-free, robot-independent annotation pipeline that estimates camera extrinsics for offline datasets and converts heterogeneous robot actions into standardized camera-frame actions. CalibAll follows a coarse-to-fine calibration strategy: temporal PnP provides a stable initialization, followed by differentiable rendering-based refinement for high precision. Beyond extrinsics, CalibAll produces standardized TCP-pose actions and auxiliary annotations. We apply CalibAll to 16 datasets across 4 robot platforms, producing approximately 97K calibrated data episodes. Downstream simulation and real-robot experiments show that cross-embodiment pretraining with camera-frame actions achieves state-of-the-art performance.",
    "firstShared": "2026-06-08",
    "lastShared": "2026-06-08",
+   "shares": 1,
+   "topics": [
+    "손·조작"
+   ]
+  },
+  {
+   "id": "2603.02413",
+   "title": "TruckDrive: Long-Range Autonomous Highway Driving Dataset",
+   "authors": [
+    "Filippo Ghilotti",
+    "Edoardo Palladin",
+    "Samuel Brucker",
+    "Adam Sigal",
+    "Mario Bijelic",
+    "Felix Heide"
+   ],
+   "category": "cs.CV",
+   "published": "2026-03-02",
+   "abstract": "Safe highway autonomy for heavy trucks remains an open and unsolved challenge: due to long braking distances, scene understanding of hundreds of meters is required for anticipatory planning and to allow safe braking margins. However, existing driving datasets primarily cover urban scenes, with perception effectively limited to short ranges of only up to 100 meters. To address this gap, we introduce TruckDrive, a highway-scale multimodal driving dataset, captured with a sensor suite purpose-built for long range sensing: seven long-range FMCW LiDARs measuring range and radial velocity, three high-resolution short-range LiDARs, eleven 8MP surround cameras with varying focal lengths and ten 4D FMCW radars. The dataset offers 475 thousands samples with 165 thousands densely annotated frames for driving perception benchmarking up to 1,000 meters for 2D detection and 400 meters for 3D detection, depth estimation, tracking, planning and end to end driving over 20 seconds sequences at highway speeds. We find that state-of-the-art autonomous driving models do not generalize to ranges beyond 150 meters, with drops between 31% and 99% in 3D perception tasks, exposing a systematic long-range gap that current architectures and training signals cannot close.",
+   "firstShared": "2026-06-06",
+   "lastShared": "2026-06-06",
+   "shares": 1,
+   "topics": [
+    "자율주행",
+    "벤치마크·데이터셋"
+   ]
+  },
+  {
+   "id": "2605.24975",
+   "title": "Bridging the Gap: Enabling Soft Actor Critic for High Performance Legged Locomotion",
+   "authors": [
+    "Gianluca Sabatini",
+    "Chenhao Li",
+    "Marco Hutter"
+   ],
+   "category": "cs.RO",
+   "published": "2026-05-24",
+   "abstract": "Proximal Policy Optimization (PPO) has become the de facto standard for training legged robots, thanks to its robustness and scalability in massively parallel simulation environments like IsaacLab. However, its on-policy nature makes it inherently sample-inefficient, preventing its use for continuous adaptation and fine-tuning on real hardware. Soft Actor-Critic (SAC), by contrast, is an off-policy algorithm that can reuse past experience, making it a natural candidate for sim-to-real transfer workflows where the same algorithm can be used both in simulation and for online learning on the real robot. Despite these advantages, SAC has consistently failed to match PPO's empirical performance in massively parallel training settings. This work identifies the root causes of this gap and introduces targeted modifications, covering policy initialization, timeout-aware critic targets, and multi-step return estimation, that enable SAC to train stably at scale. Evaluated across multiple legged robot platforms and diverse locomotion tasks, our approach closes the performance gap with PPO entirely.",
+   "firstShared": "2026-06-05",
+   "lastShared": "2026-06-05",
+   "shares": 1,
+   "topics": [
+    "이동·내비게이션",
+    "시뮬레이션"
+   ]
+  },
+  {
+   "id": "2606.00998",
+   "title": "GraspGen-X: Cross-Embodiment 6-DOF Diffusion-based Grasping",
+   "authors": [
+    "Beining Han",
+    "Yu-Wei Chao",
+    "Erwin Coumans",
+    "Clemens Eppner",
+    "Balakumar Sundaralingam",
+    "Jia Deng",
+    "Stan Birchfield",
+    "Adithyavairavan Murali"
+   ],
+   "category": "cs.RO",
+   "published": "2026-05-31",
+   "abstract": "We study cross-embodiment 6-DOF robot grasping. Unlike prior works, we require the model not only to generalize to novel objects / scenes but also to novel gripper morphologies and physical grasping processes. Our method extends diffusion model based generative 6-DOF grasping models to condition on the additional gripper's representation. We propose a swept-volume heuristic for encoding the gripper. We train our cross-embodiment model with procedural grippers and a large-scale dataset of 2 Billion grasps. In simulation experiments, our model has the best zero-shot generalization to novel real-world grippers and objects over baseline methods. Our model also serves as a good initialization for fine-tuning to adapt to novel grippers. In ablations, we demonstrate the efficiency of our sweep-volume gripper representation and our procedural gripper training dataset. Last, we show zero-shot generalization to real-world novel grippers for 6-DOF grasping, surpassing baselines in cross-embodiment generalization.",
+   "firstShared": "2026-06-05",
+   "lastShared": "2026-06-05",
    "shares": 1,
    "topics": [
     "손·조작"
@@ -10077,6 +10191,77 @@
    ]
   },
   {
+   "id": "2603.22527",
+   "title": "Learning Sidewalk Autopilot from Multi-Scale Imitation with Corrective Behavior Expansion",
+   "authors": [
+    "Honglin He",
+    "Yukai Ma",
+    "Brad Squicciarini",
+    "Wayne Wu",
+    "Bolei Zhou"
+   ],
+   "category": "cs.RO",
+   "published": "2026-03-23",
+   "abstract": "Sidewalk micromobility is a promising solution for last-mile transportation, but current learning-based control methods struggle in complex urban environments. Imitation learning (IL) learns policies from human demonstrations, yet its reliance on fixed offline data often leads to compounding errors, limited robustness, and poor generalization. To address these challenges, we propose a framework that advances IL through corrective behavior expansion and multi-scale imitation learning. On the data side, we augment teleoperation datasets with diverse corrective behaviors and sensor augmentations to enable the policy to learn to recover from its own mistakes. On the model side, we introduce a multi-scale IL architecture that captures both short-horizon interactive behaviors and long-horizon goal-directed intentions via horizon-based trajectory clustering and hierarchical supervision. Real-world experiments show that our approach significantly improves robustness and generalization in diverse sidewalk scenarios.",
+   "firstShared": "2026-06-04",
+   "lastShared": "2026-06-04",
+   "shares": 1,
+   "topics": [
+    "모방학습·정책"
+   ]
+  },
+  {
+   "id": "2606.03159",
+   "title": "NVIDIA OmniDreams: Real-Time Generative World Model for Closed-Loop Autonomous Vehicle Simulation",
+   "authors": [
+    "Aarti Basant",
+    "Amlan Kar",
+    "Despoina Paschalidou",
+    "Fangyin Wei",
+    "Francesco Ferroni",
+    "Guillermo Garcia Cobo",
+    "Haithem Turki",
+    "Huan Ling",
+    "Jaewoo Seo",
+    "James Lucas",
+    "Jay Zhangjie Wu",
+    "Jialiang Wang",
+    "Jonathan Lorraine",
+    "Jun Gao",
+    "Kai He",
+    "Katarina Tothova",
+    "Kevin Xie",
+    "Michal Tyszkiewicz",
+    "Qi Wu",
+    "Riccardo de Lutio",
+    "Ruilong Li",
+    "Sanja Fidler",
+    "Seung Wook Kim",
+    "Tianchang Shen",
+    "Tianshi Cao",
+    "Tobias Pfaff",
+    "William Lew",
+    "Xindi Wu",
+    "Xuanchi Ren",
+    "Yifan Lu",
+    "Yuxuan Zhang",
+    "Zan Gojcic",
+    "Zian Wang"
+   ],
+   "category": "cs.CV",
+   "published": "2026-06-02",
+   "abstract": "As autonomous vehicle capabilities advance, the safe evaluation of driving policies in long-tail scenarios remains a critical bottleneck. In closed-loop simulation, the driving policy model actively interacts with the environment, where its actions dynamically update the simulator state and directly influence the next set of generated sensor observations. While recent reconstruction-based neural simulators offer photorealism, they are fundamentally constrained by their initial captured data and struggle to generalize to highly dynamic or novel scenes. To overcome these limitations, we introduce OmniDreams, a foundation generative world model mid- and post-trained from the Cosmos diffusion model to autoregressively generate action-conditioned videos in real time. By leveraging the rich visual priors of Cosmos and mid- and post-training on 21k hours of driving scenarios, OmniDreams synthesizes complex, unobserved phenomena that are hard for traditional simulators to capture, such as extreme weather and unpredictable dynamic agent behaviors. Crucially, it autoregressively conditions its photorealistic sensor generation on past frames, the current simulator state, and immediate driving actions. Deployed in a closed-loop system with the Alpamayo 1 policy model and AlpaSim orchestrator, OmniDreams acts as a highly responsive, reactive environment, providing a scalable and comprehensive solution for training and evaluating next-generation autonomous driving policies. We additionally show preliminary results indicating that a world-action model (WAM) post-trained from OmniDreams achieves strong performance on the Physical AI Autonomous Vehicles NuRec dataset, surpassing the VLA-based Alpamayo 1.5 research policy model while using only 1/5 the total parameters. These results highlight the potential for a real-time world model like OmniDreams to also serve as a backbone for policy architectures.",
+   "firstShared": "2026-06-04",
+   "lastShared": "2026-06-04",
+   "shares": 1,
+   "topics": [
+    "VLA",
+    "월드 모델",
+    "자율주행",
+    "시뮬레이션"
+   ]
+  },
+  {
    "id": "2606.03985",
    "title": "Humanoid-GPT: Scaling Data and Structure for Zero-Shot Motion Tracking",
    "authors": [
@@ -10106,6 +10291,57 @@
    ]
   },
   {
+   "id": "2605.23163",
+   "title": "Fast-dDrive: Efficient Block-Diffusion VLM for Autonomous Driving",
+   "authors": [
+    "Kewei Zhang",
+    "Jin Wang",
+    "Sensen Gao",
+    "Chengyue Wu",
+    "Yulong Cao",
+    "Songyang Han",
+    "Boris Ivanovic",
+    "Langechuan Liu",
+    "Marco Pavone",
+    "Song Han",
+    "Daquan Zhou",
+    "Enze Xie"
+   ],
+   "category": "cs.CL",
+   "published": "2026-05-22",
+   "abstract": "End-to-end autonomous driving via Vision-Language-Action (VLA) models demands a precarious balance between high-fidelity trajectory planning and efficient inference. Existing paradigms typically fall short: autoregressive (AR) VLAs are memory-bandwidth-bound on edge hardware and prone to exposure-bias drift, while full-sequence diffusion models preclude KV-cache reuse and suffer from \"logical leakage\" that violates the fundamental perceive-then-plan causality. We present Fast-dDrive, a block-diffusion VLA that performs bidirectional refinement within semantic units while enforcing strict causal ordering across them. Leveraging the observation that driving VLAs often emit structured JSON-like outputs, Fast-dDrive freezes structural tokens into a section scaffold and employs a section-aware training recipe that prioritizes safety-critical planning. We further introduce Scaffold Speculative Decoding to achieve AR-equivalent quality at significantly higher throughput. Finally, we propose a low-overhead test-time scaling scheme: by forking $N$ stochastic trajectory rollouts from a single shared-prefix KV cache and averaging them, we effectively suppress prediction variance at a fractional computational cost. Empirical results demonstrate that Fast-dDrive redefines the speed-accuracy frontier for driving agents. On the WOD-E2E test set, Fast-dDrive achieves SOTA ADE@3s and ADE@5s, alongside the highest RFS among diffusion-based VLAs; on nuScenes, it reduces average L2 error to $0.32$m (a $22\\%$ improvement). When integrated with SGLang, our framework delivers $12\\times$ throughput speedup over the AR baseline, narrowing the gap between high-capacity VLAs and the efficiency demands of real-time on-vehicle deployment.",
+   "firstShared": "2026-06-02",
+   "lastShared": "2026-06-02",
+   "shares": 1,
+   "topics": [
+    "VLA",
+    "자율주행"
+   ]
+  },
+  {
+   "id": "2605.28812",
+   "title": "Beyond Binary: Sim-to-Real Dexterous Manipulation with Physics-Grounded Contact Representation",
+   "authors": [
+    "Jiahe Pan",
+    "Stelian Coros",
+    "Jitendra Malik",
+    "Toru Lin"
+   ],
+   "category": "cs.RO",
+   "published": "2026-05-27",
+   "abstract": "A primary bottleneck in contact-rich manipulation is the difficulty of collecting real-world data. Sim-to-real reinforcement learning offers a scalable alternative, but the simulation-reality gap prevents information-dense modalities like touch from being effectively used. Existing sim-to-real methods often mitigate this gap by simplifying tactile data into coarse low-dimensional features -- sacrificing the richness required for complex manipulation. In this work, we introduce Center-of-Pressure (CoP), an effective tactile representation grounded in physical principles that preserves dense contact information while maintaining robustness for sim-to-real transfer. To support this representation, we propose a sensor calibration scheme based on differentiable dynamics, enabling the estimation of taxel orientations without requiring ground-truth force measurements. We evaluate CoP on two blind, challenging contact-rich manipulation tasks: peg-in-hole insertion and ball balancing. Across both tasks, policies conditioned on CoP achieve zero-shot sim-to-real transfer on a multi-fingered hand, and outperform both coarse binary-contact and raw-taxel baselines. Analysis of learned policy states further suggests that CoP-conditioned policies encode task-relevant physical properties, such as object mass, as an emergent byproduct of control.",
+   "firstShared": "2026-06-02",
+   "lastShared": "2026-06-02",
+   "shares": 1,
+   "topics": [
+    "손·조작",
+    "촉각",
+    "시뮬레이션",
+    "강화학습",
+    "비전·표현 학습"
+   ]
+  },
+  {
    "id": "2605.26103",
    "title": "Global Structure-from-Motion Meets Feedforward Reconstruction",
    "authors": [
@@ -10121,6 +10357,81 @@
    "shares": 1,
    "topics": [
     "3D·SLAM"
+   ]
+  },
+  {
+   "id": "2604.12626",
+   "title": "Habitat-GS: A High-Fidelity Navigation Simulator with Dynamic Gaussian Splatting",
+   "authors": [
+    "Ziyuan Xia",
+    "Jingyi Xu",
+    "Chong Cui",
+    "Yuanhong Yu",
+    "Jiazhao Zhang",
+    "Qingsong Yan",
+    "Tao Ni",
+    "Junbo Chen",
+    "Xiaowei Zhou",
+    "Hujun Bao",
+    "Ruizhen Hu",
+    "Sida Peng"
+   ],
+   "category": "cs.RO",
+   "published": "2026-04-14",
+   "abstract": "Training embodied AI agents depends critically on the visual fidelity of simulation environments and the ability to model dynamic humans. Current simulators predominantly rely on mesh-based rasterization, for which photorealistic assets are costly to author at scale, and their support for dynamic human avatars is largely constrained to mesh representations, hindering agent generalization to human-populated real-world scenarios. We present Habitat-GS, a navigation-centric embodied AI simulator extended from Habitat-Sim that integrates 3D Gaussian Splatting scene rendering and drivable gaussian avatars while maintaining full compatibility with the Habitat ecosystem. Our system implements a 3DGS renderer for real-time photorealistic rendering and supports scalable 3DGS asset import from diverse sources. For dynamic human modeling, we introduce a gaussian avatar module that enables each avatar to simultaneously serve as a photorealistic visual entity and an effective navigation obstacle, allowing agents to learn human-aware behaviors in realistic settings. Experiments on point-goal navigation demonstrate that agents trained on 3DGS scenes achieve stronger cross-domain generalization. Evaluations on avatar-aware navigation further confirm that gaussian avatars enable effective human-aware navigation, while performance benchmarks validate the system's scalability. Code is available at https://github.com/zju3dv/habitat-gs.",
+   "firstShared": "2026-06-02",
+   "lastShared": "2026-06-02",
+   "shares": 1,
+   "topics": [
+    "이동·내비게이션",
+    "3D·SLAM",
+    "시뮬레이션"
+   ]
+  },
+  {
+   "id": "2605.25477",
+   "title": "EXPO-FT: Sample-Efficient Reinforcement Learning Finetuning for Vision-Language-Action Models",
+   "authors": [
+    "Perry Dong",
+    "Kuo-Han Hung",
+    "Tian Gao",
+    "Dorsa Sadigh",
+    "Chelsea Finn"
+   ],
+   "category": "cs.RO",
+   "published": "2026-05-25",
+   "abstract": "The ability to efficiently and reliably learn new tasks has been a foundational challenge in robotics. Vision-Language-Action (VLA) models have demonstrated strong generalization across diverse manipulation tasks, yet pretrained policies consistently fall short of the reliability required for real-world deployment. Reinforcement learning (RL) fine-tuning offers a promising path to bridge this gap, but existing approaches either train from scratch without fully leveraging pretrained priors, or fine-tune VLAs without achieving the sample efficiency and success rates that practical deployment demands. We present EXPO-FT, a system for stable, sample-efficient RL finetuning of pretrained VLA policies that closes this gap. Our system solves a suite of challenging manipulation tasks, including routing string lights and inserting the plug to light it up, striking a pool ball into a pocket, and inserting a flower into a wine bottle, each requiring combinations of high precision, dynamic actions, and robustness to varied initial states. Our system achieves perfect task performance (30/30 successes) across all evaluated tasks within an average of 19.1 minutes of online robot data, outperforming both prior RL-from-scratch and VLA finetuning approaches. We release an open-source codebase with the aim of facilitating broader adoption of RL finetuning of VLA models in robotics.",
+   "firstShared": "2026-06-01",
+   "lastShared": "2026-06-01",
+   "shares": 1,
+   "topics": [
+    "VLA",
+    "손·조작",
+    "강화학습",
+    "비전·표현 학습"
+   ]
+  },
+  {
+   "id": "2605.29663",
+   "title": "EXACT-MPPI: Exact Signed-Distance Navigation for Arbitrary-Footprint Robots from Point Clouds via Path Integral Control",
+   "authors": [
+    "Chen Peng",
+    "Zhikang Ge",
+    "Wenwu Lu",
+    "Haiming Gao",
+    "Stavros Vougioukas",
+    "Peng Wei"
+   ],
+   "category": "cs.RO",
+   "published": "2026-05-28",
+   "abstract": "Ground robots often carry payloads, implements, or other attachments that turn their effective footprint into complex, non-convex shapes. Navigating safely through clutter then requires reasoning about this true geometry, yet most local planners simplify it with convex or inflated proxies and rasterize sensor data into occupancy grids or distance fields. Both choices eliminate feasible motions when clearance is comparable to the footprint geometry. We present EXACT-MPPI, a training-free local navigation framework that maps local point-cloud observations and sparse guidance directly to motion commands, without any intermediate map representation. The framework embeds an analytic, exact signed-distance evaluator into a Model Predictive Path Integral (MPPI) controller. The footprint is represented as a simple polygon for general convex or concave planar shapes, with a rectangle-cover specialization for faster evaluation of rectilinear footprints, enabling footprint-aware collision costs without convex decomposition, inflation, or learned encoders. During each MPPI rollout, observed obstacle points are transformed into the predicted body frame and evaluated against the footprint. All operations are batched in JAX, leveraging GPU parallelism for real-time receding-horizon control. Experiments show that EXACT-MPPI accelerates batched distance evaluation over a learned point-to-robot baseline, preserves feasible motion where convex-footprint planners fail, and remains robust under dense static and moving obstacles. The same framework deploys on differential-drive, Ackermann, omnidirectional, and hybrid-mode platforms by changing only the footprint description and motion model without per-platform training. Pairing exact footprint geometry with sampling-based predictive control thus offers a practical, training-free path to footprint-aware local navigation across diverse robots.",
+   "firstShared": "2026-06-01",
+   "lastShared": "2026-06-01",
+   "shares": 1,
+   "topics": [
+    "이동·내비게이션",
+    "3D·SLAM",
+    "계획·제어"
    ]
   },
   {
@@ -10169,6 +10480,33 @@
    "topics": [
     "강화학습",
     "계획·제어"
+   ]
+  },
+  {
+   "id": "2605.30215",
+   "title": "Déjà View: Looping Transformers for Multi-View 3D Reconstruction",
+   "authors": [
+    "Alessandro Burzio",
+    "Tobias Fischer",
+    "Sven Elflein",
+    "Qunjie Zhou",
+    "Riccardo de Lutio",
+    "Jiawei Ren",
+    "Jiahui Huang",
+    "Shengyu Huang",
+    "Marc Pollefeys",
+    "Laura Leal-Taixé",
+    "Zan Gojcic",
+    "Haithem Turki"
+   ],
+   "category": "cs.CV",
+   "published": "2026-05-28",
+   "abstract": "Recent feed-forward 3D reconstruction transformers have scaled to over a billion parameters, following the broader trend of increasing model capacity in computer vision. Yet emerging evidence suggests that contiguous transformer layers often behave like repeated applications of similar operations, and multi-view reconstruction transformers refine their predictions progressively across decoder depth. We posit that model depth partially buys iteration, paid for inefficiently in unique parameters, and instead make that iteration explicit in architecture. Our model, DéjàView, applies a single looped transformer block recurrently to per-view features for K refinement steps. Trained once, it exposes K as an inference-time compute knob, matching or outperforming substantially larger feed-forward baselines across five reconstruction benchmarks spanning indoor, outdoor, object-centric, and driving scenes, while using a fraction of their parameters and comparable or lower compute. Importantly, the same looped block formulation outperforms an otherwise identical variant with independent per-step parameters under matched training data and compute, suggesting that explicit iteration is not merely a compute-efficient substitute for capacity but a stronger inductive bias for multi-view 3D reconstruction.",
+   "firstShared": "2026-05-30",
+   "lastShared": "2026-05-30",
+   "shares": 1,
+   "topics": [
+    "3D·SLAM"
    ]
   },
   {
@@ -10237,6 +10575,67 @@
    ]
   },
   {
+   "id": "2511.21135",
+   "title": "SocialNav: Training Human-Inspired Foundation Model for Socially-Aware Embodied Navigation",
+   "authors": [
+    "Ziyi Chen",
+    "Yingnan Guo",
+    "Zedong Chu",
+    "Minghua Luo",
+    "Yanfen Shen",
+    "Mingchao Sun",
+    "Junjun Hu",
+    "Shichao Xie",
+    "Kuan Yang",
+    "Pei Shi",
+    "Zhining Gu",
+    "Lu Liu",
+    "Honglin Han",
+    "Xiaolong Wu",
+    "Mu Xu",
+    "Yu Zhang",
+    "Ning Guo"
+   ],
+   "category": "cs.RO",
+   "published": "2025-11-26",
+   "abstract": "Embodied navigation that adheres to social norms remains an open research challenge. Our SocialNav is a foundational model for socially-aware navigation with a hierarchical \"brain-action\" architecture, capable of understanding high-level social norms and generating low-level, socially compliant trajectories. To enable such dual capabilities, we construct the SocNav Dataset, a large-scale collection of 7 million samples, comprising (1) a Cognitive Activation Dataset providing social reasoning signals such as chain-of-thought explanations and social traversability prediction, and (2) an Expert Trajectories Pyramid aggregating diverse navigation demonstrations from internet videos, simulated environments, and real-world robots. A multi-stage training pipeline is proposed to gradually inject and refine navigation intelligence: we first inject general navigation skills and social norms understanding into the model via imitation learning, and then refine such skills through a deliberately designed Socially-Aware Flow Exploration GRPO (SAFE-GRPO), the first flow-based reinforcement learning framework for embodied navigation that explicitly rewards socially compliant behaviors. SocialNav achieves +38% success rate and +46% social compliance rate compared to the state-of-the-art method, demonstrating strong gains in both navigation performance and social compliance. Our project page: https://amap-eai.github.io/SocialNav/",
+   "firstShared": "2026-05-29",
+   "lastShared": "2026-05-29",
+   "shares": 1,
+   "topics": [
+    "모방학습·정책",
+    "이동·내비게이션",
+    "강화학습"
+   ]
+  },
+  {
+   "id": "2605.28816",
+   "title": "Gamma-World: Generative Multi-Agent World Modeling Beyond Two Players",
+   "authors": [
+    "Fangfu Liu",
+    "Kai He",
+    "Tianchang Shen",
+    "Tianshi Cao",
+    "Sanja Fidler",
+    "Yueqi Duan",
+    "Jun Gao",
+    "Igor Gilitschenski",
+    "Zian Wang",
+    "Xuanchi Ren"
+   ],
+   "category": "cs.CV",
+   "published": "2026-05-27",
+   "abstract": "World models for interactive video generation have largely focused on single-agent settings, where future observations are generated from a single control signal. However, many generated environments require multi-agent interaction: multiple players, robots, or embodied agents act simultaneously within a shared space. Scaling world models to such settings requires a principled multi-agent design: agents should remain independently controllable, permutation-symmetric, and support efficient inference while maintaining consistency across time and perspectives. In this paper, we present our generative multi-agent world model for interactive simulation. It introduces Simplex Rotary Agent Encoding, a parameter-free extension of 3D RoPE that represents agents as vertices of a regular simplex in rotary angle space. This gives each agent a distinct phase while making all agents permutation-equivalent, enabling scalable agent identity without learned per-slot identities or a fixed agent ordering. To avoid dense all-to-all attention across agents, we further propose Sparse Hub Attention, where learnable hub tokens mediate token interaction across agents, reducing cross-agent attention cost from quadratic to linear in the number of agents. For real-time rollout, we distill a full-context diffusion teacher into a causal student that generates temporal blocks sequentially with KV caching, enabling action-responsive generation at 24 FPS. Experiments in multiplayer virtual environments show that our model improves video fidelity, action controllability, and inter-agent consistency over slot-based and dense-attention baselines, while generalizing from two to four players without additional training.",
+   "firstShared": "2026-05-28",
+   "lastShared": "2026-05-28",
+   "shares": 1,
+   "topics": [
+    "월드 모델",
+    "영상 생성",
+    "LLM·에이전트"
+   ]
+  },
+  {
    "id": "2509.07953",
    "title": "RaC: Robot Learning for Long-Horizon Tasks by Scaling Recovery and Correction",
    "authors": [
@@ -10260,6 +10659,79 @@
    ]
   },
   {
+   "id": "2605.27365",
+   "title": "LocateAnything: Fast and High-Quality Vision-Language Grounding with Parallel Box Decoding",
+   "authors": [
+    "Shihao Wang",
+    "Shilong Liu",
+    "Yuanguo Kuang",
+    "Xinyu Wei",
+    "Yangzhou Liu",
+    "Zhiqi Li",
+    "Yunze Man",
+    "Guo Chen",
+    "Andrew Tao",
+    "Guilin Liu",
+    "Jan Kautz",
+    "Lei Zhang",
+    "Zhiding Yu"
+   ],
+   "category": "cs.CV",
+   "published": "2026-05-26",
+   "abstract": "Vision-language models (VLMs) commonly formulate visual grounding and detection as a coordinate-token generation problem, serializing each 2D box into multiple 1D tokens that are learned and decoded largely independently. This token-by-token decoding mismatches the coupled structure of box geometry and creates a practical inference bottleneck due to strictly sequential generation. We introduce LocateAnything, a unified generative grounding and detection framework based on Parallel Box Decoding (PBD). By decoding geometric elements such as bounding boxes and points as atomic units in a single step, LocateAnything preserves intra-box geometric coherence and unlocks substantial parallelism. We show that PBD improves both decoding throughput and localization accuracy. We further develop a scalable data engine and curate LocateAnything-Data, a large-scale dataset with more than 138 million training samples, substantially increasing data diversity for high-precision localization. Extensive evaluations show that LocateAnything advances the speed-accuracy frontier, achieving significantly higher decoding throughput while improving high-IoU localization quality across diverse benchmarks. The results highlight the complementary benefits of Parallel Box Decoding and large-scale training data in enabling efficient and precise unified visual grounding and detection.",
+   "firstShared": "2026-05-28",
+   "lastShared": "2026-05-28",
+   "shares": 1,
+   "topics": [
+    "비전·표현 학습"
+   ]
+  },
+  {
+   "id": "2601.17251",
+   "title": "EMPM: Embodied MPM for Modeling and Simulation of Deformable Objects",
+   "authors": [
+    "Yunuo Chen",
+    "Yafei Hu",
+    "Lingfeng Sun",
+    "Tushar Kusnur",
+    "Laura Herlant",
+    "Chenfanfu Jiang"
+   ],
+   "category": "cs.RO",
+   "published": "2026-01-24",
+   "abstract": "Modeling deformable objects - especially continuum materials - in a way that is physically plausible, generalizable, and data-efficient remains challenging across 3D vision, graphics, and robotic manipulation. Many existing methods oversimplify the rich dynamics of deformable objects or require large training sets, which often limits generalization. We introduce embodied MPM (EMPM), a deformable object modeling and simulation framework built on a differentiable Material Point Method (MPM) simulator that captures the dynamics of challenging materials. From multi-view RGB-D videos, our approach reconstructs geometry and appearance, then uses an MPM physics engine to simulate object behavior by minimizing the mismatch between predicted and observed visual data. We further optimize MPM parameters online using sensory feedback, enabling adaptive, robust, and physics-aware object representations that open new possibilities for robotic manipulation of complex deformables. Experiments show that EMPM outperforms spring-mass baseline models. Project website: https://embodied-mpm.github.io.",
+   "firstShared": "2026-05-28",
+   "lastShared": "2026-05-28",
+   "shares": 1,
+   "topics": [
+    "손·조작",
+    "시뮬레이션"
+   ]
+  },
+  {
+   "id": "2105.12244",
+   "title": "DiSECt: A Differentiable Simulation Engine for Autonomous Robotic Cutting",
+   "authors": [
+    "Eric Heiden",
+    "Miles Macklin",
+    "Yashraj Narang",
+    "Dieter Fox",
+    "Animesh Garg",
+    "Fabio Ramos"
+   ],
+   "category": "cs.RO",
+   "published": "2021-05-25",
+   "abstract": "Robotic cutting of soft materials is critical for applications such as food processing, household automation, and surgical manipulation. As in other areas of robotics, simulators can facilitate controller verification, policy learning, and dataset generation. Moreover, differentiable simulators can enable gradient-based optimization, which is invaluable for calibrating simulation parameters and optimizing controllers. In this work, we present DiSECt: the first differentiable simulator for cutting soft materials. The simulator augments the finite element method (FEM) with a continuous contact model based on signed distance fields (SDF), as well as a continuous damage model that inserts springs on opposite sides of the cutting plane and allows them to weaken until zero stiffness, enabling crack formation. Through various experiments, we evaluate the performance of the simulator. We first show that the simulator can be calibrated to match resultant forces and deformation fields from a state-of-the-art commercial solver and real-world cutting datasets, with generality across cutting velocities and object instances. We then show that Bayesian inference can be performed efficiently by leveraging the differentiability of the simulator, estimating posteriors over hundreds of parameters in a fraction of the time of derivative-free methods. Finally, we illustrate that control parameters in the simulation can be optimized to minimize cutting forces via lateral slicing motions. We publish videos and additional results on our project website at https://diff-cutting-sim.github.io.",
+   "firstShared": "2026-05-28",
+   "lastShared": "2026-05-28",
+   "shares": 1,
+   "topics": [
+    "모방학습·정책",
+    "손·조작",
+    "시뮬레이션"
+   ]
+  },
+  {
    "id": "2503.01783",
    "title": "vS-Graphs: Tightly Coupling Visual SLAM and 3D Scene Graphs Exploiting Hierarchical Scene Understanding",
    "authors": [
@@ -10280,6 +10752,31 @@
    "topics": [
     "3D·SLAM",
     "비전·표현 학습"
+   ]
+  },
+  {
+   "id": "2604.27106",
+   "title": "Reconstruction by Generation: 3D Multi-Object Scene Reconstruction from Sparse Observations",
+   "authors": [
+    "Andrii Zadaianchuk",
+    "Leonardo Barcellona",
+    "Lennard Schuenemann",
+    "Christian Gumbsch",
+    "Zehao Wang",
+    "Muhammad Zubair Irshad",
+    "Fabien Despinoy",
+    "Rahaf Aljundi",
+    "Stratis Gavves",
+    "Sergey Zakharov"
+   ],
+   "category": "cs.CV",
+   "published": "2026-04-29",
+   "abstract": "Accurately reconstructing complex full multi-object scenes from sparse observations remains a core challenge in computer vision and a key step toward scalable and reliable simulation for robotics. In this work, we introduce RecGen, a generative framework for probabilistic joint estimation of object and part shapes, as well as their pose under occlusion and partial visibility from one or multiple RGB-D images. By leveraging compositional synthetic scene generation and strong 3D shape priors, RecGen generalizes across diverse object types and real-world environments. RecGen achieves state-of-the-art performance on complex, heavily occluded datasets, robustly handling severe occlusions, symmetric objects, object parts, and intricate geometry and texture. Despite using nearly 80% fewer training meshes than the previous state of the art SAM3D, RecGen outperforms it by 30.1% in geometric shape quality, 9.1% in texture reconstruction, and 33.9% in pose estimation.",
+   "firstShared": "2026-05-27",
+   "lastShared": "2026-05-27",
+   "shares": 1,
+   "topics": [
+    "3D·SLAM"
    ]
   },
   {
@@ -10944,6 +11441,28 @@
     "3D·SLAM",
     "시뮬레이션",
     "비전·표현 학습"
+   ]
+  },
+  {
+   "id": "2501.09898",
+   "title": "FoundationStereo: Zero-Shot Stereo Matching",
+   "authors": [
+    "Bowen Wen",
+    "Matthew Trepte",
+    "Joseph Aribido",
+    "Jan Kautz",
+    "Orazio Gallo",
+    "Stan Birchfield"
+   ],
+   "category": "cs.CV",
+   "published": "2025-01-17",
+   "abstract": "Tremendous progress has been made in deep stereo matching to excel on benchmark datasets through per-domain fine-tuning. However, achieving strong zero-shot generalization - a hallmark of foundation models in other computer vision tasks - remains challenging for stereo matching. We introduce FoundationStereo, a foundation model for stereo depth estimation designed to achieve strong zero-shot generalization. To this end, we first construct a large-scale (1M stereo pairs) synthetic training dataset featuring large diversity and high photorealism, followed by an automatic self-curation pipeline to remove ambiguous samples. We then design a number of network architecture components to enhance scalability, including a side-tuning feature backbone that adapts rich monocular priors from vision foundation models to mitigate the sim-to-real gap, and long-range context reasoning for effective cost volume filtering. Together, these components lead to strong robustness and accuracy across domains, establishing a new standard in zero-shot stereo depth estimation. Project page: https://nvlabs.github.io/FoundationStereo/",
+   "firstShared": "2026-04-28",
+   "lastShared": "2026-06-04",
+   "shares": 2,
+   "topics": [
+    "3D·SLAM",
+    "시뮬레이션"
    ]
   }
  ],
@@ -11772,6 +12291,86 @@
    "lastShared": "2026-06-15",
    "shares": 1,
    "topics": []
+  },
+  {
+   "url": "https://gisbi-kim.github.io/icra2026-explorer/output/icra2026_explorer.html",
+   "title": "ICRA 2026 · Paper Explorer",
+   "firstShared": "2026-06-11",
+   "lastShared": "2026-06-11",
+   "shares": 1,
+   "topics": []
+  },
+  {
+   "url": "https://warp-rm.github.io/",
+   "title": "WARP-RM: Warp-Augmented Relative Progress Reward Modeling",
+   "firstShared": "2026-06-09",
+   "lastShared": "2026-06-09",
+   "shares": 1,
+   "topics": []
+  },
+  {
+   "url": "https://research.nvidia.com/labs/gear/egoscale/",
+   "title": "EgoScale",
+   "firstShared": "2026-06-08",
+   "lastShared": "2026-06-08",
+   "shares": 1,
+   "topics": []
+  },
+  {
+   "url": "https://research.nvidia.com/labs/cosmos-lab/cosmos3/",
+   "title": "Cosmos 3",
+   "firstShared": "2026-06-01",
+   "lastShared": "2026-06-03",
+   "shares": 2,
+   "topics": [
+    "월드 모델"
+   ]
+  },
+  {
+   "url": "https://minwoo0611.github.io/icra2026-schedule/",
+   "title": "ICRA 2026 Schedule Explorer",
+   "firstShared": "2026-06-01",
+   "lastShared": "2026-06-01",
+   "shares": 1,
+   "topics": []
+  },
+  {
+   "url": "https://yonghdong.github.io/blog/trqam/",
+   "title": "Yonghoon Dong | Trust Region Q Adjoint Matching: Stable Off-Policy RL for Flow Policies",
+   "firstShared": "2026-05-28",
+   "lastShared": "2026-05-28",
+   "shares": 1,
+   "topics": [
+    "강화학습"
+   ]
+  },
+  {
+   "url": "https://simchowitzlabpublic.github.io/nano-world-model/",
+   "title": "Nano World Models",
+   "firstShared": "2026-05-28",
+   "lastShared": "2026-05-28",
+   "shares": 1,
+   "topics": [
+    "월드 모델"
+   ]
+  },
+  {
+   "url": "https://vision3d-lab.github.io/corner2tag/",
+   "title": "SOCIAL MEDIA TITLE TAG",
+   "firstShared": "2026-05-27",
+   "lastShared": "2026-05-27",
+   "shares": 1,
+   "topics": []
+  },
+  {
+   "url": "https://earth-rover-challenge.github.io/",
+   "title": "Earth Rover Challenge — IROS 2026",
+   "firstShared": "2026-05-25",
+   "lastShared": "2026-05-25",
+   "shares": 1,
+   "topics": [
+    "이동·내비게이션"
+   ]
   }
  ]
 }
