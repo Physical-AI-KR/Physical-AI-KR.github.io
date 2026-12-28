@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-28T06:53:43.407Z",
+ "updated": "2026-12-28T08:55:42.521Z",
  "source": "arXiv API metadata (CC0); papers shared in a Korean Physical AI open chat",
- "count": 425,
+ "count": 435,
  "papers": [
   {
    "id": "2612.37755",
@@ -10947,6 +10947,44 @@
    ]
   },
   {
+   "id": "2605.00080",
+   "title": "World Model for Robot Learning: A Comprehensive Survey",
+   "authors": [
+    "Bohan Hou",
+    "Gen Li",
+    "Jindou Jia",
+    "Tuo An",
+    "Xinying Guo",
+    "Sicong Leng",
+    "Haoran Geng",
+    "Yanjie Ze",
+    "Tatsuya Harada",
+    "Philip Torr",
+    "Oier Mees",
+    "Marc Pollefeys",
+    "Zhuang Liu",
+    "Jiajun Wu",
+    "Pieter Abbeel",
+    "Jitendra Malik",
+    "Yilun Du",
+    "Jianfei Yang"
+   ],
+   "category": "cs.RO",
+   "published": "2026-04-30",
+   "abstract": "World models, which are predictive representations of how environments evolve under actions, have become a central component of robot learning. They support policy learning, planning, simulation, evaluation, data generation, and have advanced rapidly with the rise of foundation models and large-scale video generation. However, the literature remains fragmented across architectures, functional roles, and embodied application domains. To address this gap, we present a comprehensive review of world models from a robot-learning perspective. We examine how world models are coupled with robot policies, how they serve as learned simulators for reinforcement learning and evaluation, and how robotic video world models have progressed from imagination-based generation to controllable, structured, and foundation-scale formulations. We further connect these ideas to navigation and autonomous driving, and summarize representative datasets, benchmarks, and evaluation protocols. Overall, this survey systematically reviews the rapidly growing literature on world models for robot learning, clarifies key paradigms and applications, and highlights major challenges and future directions for predictive modeling in embodied agents. To facilitate continued access to newly emerging works, benchmarks, and resources, we will maintain and regularly update the accompanying GitHub repository alongside this survey.",
+   "firstShared": "2026-05-24",
+   "lastShared": "2026-05-24",
+   "shares": 1,
+   "topics": [
+    "모방학습·정책",
+    "월드 모델",
+    "이동·내비게이션",
+    "자율주행",
+    "강화학습",
+    "영상 생성"
+   ]
+  },
+  {
    "id": "2603.09668",
    "title": "DiffWind: Physics-Informed Differentiable Modeling of Wind-Driven Object Dynamics",
    "authors": [
@@ -10969,7 +11007,7 @@
    "abstract": "Modeling wind-driven object dynamics from video observations is highly challenging due to the invisibility and spatio-temporal variability of wind, as well as the complex deformations of objects. We present DiffWind, a physics-informed differentiable framework that unifies wind-object interaction modeling, video-based reconstruction, and forward simulation. Specifically, we represent wind as a grid-based physical field and objects as particle systems derived from 3D Gaussian Splatting, with their interaction modeled by the Material Point Method (MPM). To recover wind-driven object dynamics, we introduce a reconstruction framework that jointly optimizes the spatio-temporal wind force field and object motion through differentiable rendering and simulation. To ensure physical validity, we incorporate the Lattice Boltzmann Method (LBM) as a physics-informed constraint, enforcing compliance with fluid dynamics laws. Beyond reconstruction, our method naturally supports forward simulation under novel wind conditions and enables new applications such as wind retargeting. We further introduce WD-Objects, a dataset of synthetic and real-world wind-driven scenes. Extensive experiments demonstrate that our method significantly outperforms prior dynamic scene modeling approaches in both reconstruction accuracy and simulation fidelity, opening a new avenue for video-based wind-object interaction modeling.",
    "firstShared": "2026-05-24",
    "lastShared": "2026-05-24",
-   "shares": 1,
+   "shares": 2,
    "topics": [
     "3D·SLAM"
    ]
@@ -11075,6 +11113,29 @@
    ]
   },
   {
+   "id": "2602.07322",
+   "title": "Action-to-Action Flow Matching",
+   "authors": [
+    "Jindou Jia",
+    "Gen Li",
+    "Xiangyu Chen",
+    "Tuo An",
+    "Yuxuan Hu",
+    "Jingliang Li",
+    "Xinying Guo",
+    "Jianfei Yang"
+   ],
+   "category": "cs.RO",
+   "published": "2026-02-07",
+   "abstract": "Diffusion-based policies have recently achieved remarkable success in robotics by formulating action prediction as a conditional denoising process. However, the standard practice of sampling from random Gaussian noise often requires multiple iterative steps to produce clean actions, leading to high inference latency that incurs a major bottleneck for real-time control. In this paper, we challenge the necessity of uninformed noise sampling and propose Action-to-Action flow matching (A2A), a novel policy paradigm that shifts from random sampling to initialization informed by the previous proprioceptive action. Unlike existing methods that treat proprioceptive action feedback as static conditions, A2A leverages historical proprioceptive sequences, embedding them into a high-dimensional latent space as the starting point for action generation. This design bypasses costly iterative denoising while effectively capturing the robot's physical dynamics and temporal continuity. Extensive experiments demonstrate that A2A exhibits high training efficiency, fast inference speed, and improved generalization. Notably, A2A enables high-quality action generation in as few as a single inference step, and exhibits superior robustness to visual perturbations and enhanced generalization to unseen configurations. Lastly, we also extend A2A to video generation, demonstrating its broader versatility in temporal modeling. Project site: https://lorenzo-0-0.github.io/A2A_Flow_Matching.",
+   "firstShared": "2026-05-22",
+   "lastShared": "2026-05-22",
+   "shares": 1,
+   "topics": [
+    "영상 생성"
+   ]
+  },
+  {
    "id": "2605.16713",
    "title": "GeoWorld-VLM: Geometry from World Models for Vision-Language Models",
    "authors": [
@@ -11097,6 +11158,53 @@
    ]
   },
   {
+   "id": "2605.13403",
+   "title": "RotVLA: Rotational Latent Action for Vision-Language-Action Model",
+   "authors": [
+    "Qiwei Li",
+    "Xicheng Gong",
+    "Xinghang Li",
+    "Peiyan Li",
+    "Quanyun Zhou",
+    "Hangjun Ye",
+    "Jiahuan Zhou",
+    "Yadong Mu"
+   ],
+   "category": "cs.RO",
+   "published": "2026-05-13",
+   "abstract": "Latent Action Models (LAMs) have emerged as an effective paradigm for handling heterogeneous datasets during Vision-Language-Action (VLA) model pretraining, offering a unified action space across embodiments. However, existing LAMs often rely on discrete quantization encode and decode pipelines, which can lead to trivial frame reconstruction behavior, limited representational capacity, and a lack of physically meaningful structure. We introduce RotVLA, a VLA framework built on a continuous rotational latent action representation. Latent actions are modeled as elements of SO(n), providing continuity, compositionality, and structured geometry aligned with real-world action dynamics. A triplet frame learning framework further enforces meaningful temporal dynamics while avoiding degeneration. RotVLA consists of a VLM backbone and a flow-matching action head, pretrained on large-scale cross-embodiment robotic datasets and human videos with latent-action supervision. For downstream robot control, the flow-matching head is extended into a unified action expert that jointly denoises latent and robot actions. Here, latent actions serve as a latent planner, providing high-level guidance that conditions action generation. With only 1.7B parameters and 1700+ hours of pretraining data, RotVLA achieves 98.2% on LIBERO and 89.6% / 88.5% on RoboTwin2.0 under clean and randomized settings, respectively. It also demonstrates strong real-world performance on manipulation tasks, consistently outperforming existing VLA models.",
+   "firstShared": "2026-05-19",
+   "lastShared": "2026-05-19",
+   "shares": 1,
+   "topics": [
+    "VLA",
+    "손·조작",
+    "비전·표현 학습"
+   ]
+  },
+  {
+   "id": "2511.22364",
+   "title": "BINDER: Instantly Adaptive Mobile Manipulation with Open-Vocabulary Commands",
+   "authors": [
+    "Seongwon Cho",
+    "Daechul Ahn",
+    "Donghyun Shin",
+    "Hyeonbeom Choi",
+    "San Kim",
+    "Jonghyun Choi"
+   ],
+   "category": "cs.RO",
+   "published": "2025-11-27",
+   "abstract": "Open-vocabulary mobile manipulation (OVMM) requires robots to follow language instructions, navigate, and manipulate while updating their world representation under dynamic environmental changes. However, most prior approaches update their world representation only at discrete update points such as navigation targets, waypoints, or the end of an action step, leaving robots blind between updates and causing cascading failures: overlooked objects, late error detection, and delayed replanning. To address this limitation, we propose BINDER (Bridging INstant and DEliberative Reasoning), a dual process framework that decouples strategic planning from continuous environment monitoring. Specifically, BINDER integrates a Deliberative Response Module (DRM, a multimodal LLM for task planning) with an Instant Response Module (IRM, a VideoLLM for continuous monitoring). The two modules play complementary roles: the DRM performs strategic planning with structured 3D scene updates and guides what the IRM attends to, while the IRM analyzes video streams to update memory, correct ongoing actions, and trigger replanning when necessary. Through this bidirectional coordination, the modules address the trade off between maintaining awareness and avoiding costly updates, enabling robust adaptation under dynamic conditions. Evaluated in three real world environments with dynamic object placement, BINDER achieves substantially higher success and efficiency than SoTA baselines, demonstrating its effectiveness for real world deployment.",
+   "firstShared": "2026-05-18",
+   "lastShared": "2026-05-18",
+   "shares": 1,
+   "topics": [
+    "손·조작",
+    "이동·내비게이션"
+   ]
+  },
+  {
    "id": "2605.09693",
    "title": "Do multimodal models imagine electric sheep?",
    "authors": [
@@ -11114,6 +11222,27 @@
    "shares": 1,
    "topics": [
     "월드 모델"
+   ]
+  },
+  {
+   "id": "2602.01576",
+   "title": "Generative Visual Code Mobile World Models",
+   "authors": [
+    "Woosung Koh",
+    "Sungjun Han",
+    "Segyu Lee",
+    "Se-Young Yun",
+    "Jamin Shin"
+   ],
+   "category": "cs.LG",
+   "published": "2026-02-02",
+   "abstract": "Mobile Graphical User Interface (GUI) World Models (WMs) offer a promising path for improving mobile GUI agent performance at train- and inference-time. However, current approaches face a critical trade-off: text-based WMs sacrifice visual fidelity, while the inability of visual WMs in precise text rendering led to their reliance on slow, complex pipelines dependent on numerous external models. We propose a novel paradigm: visual world modeling via renderable code generation, where a single Vision-Language Model (VLM) predicts the next GUI state as executable web code that renders to pixels, rather than generating pixels directly. This combines the strengths of both approaches: VLMs retain their linguistic priors for precise text rendering while their pre-training on structured web code enables high-fidelity visual generation. We introduce gWorld (8B, 32B), the first open-weight visual mobile GUI WMs built on this paradigm, along with a data generation framework (gWorld) that automatically synthesizes code-based training data. In extensive evaluation across 4 in- and 2 out-of-distribution benchmarks, gWorld sets a new pareto frontier in accuracy versus model size, outperforming 8 frontier open-weight models over 50.25x larger. Further analyses show that (1) scaling training data via gWorld yields meaningful gains, (2) each component of our pipeline improves data quality, and (3) stronger world modeling improves downstream mobile GUI policy performance.",
+   "firstShared": "2026-05-16",
+   "lastShared": "2026-05-16",
+   "shares": 1,
+   "topics": [
+    "월드 모델",
+    "비전·표현 학습"
    ]
   },
   {
@@ -11323,6 +11452,26 @@
    ]
   },
   {
+   "id": "2602.10104",
+   "title": "Olaf-World: Orienting Latent Actions for Video World Modeling",
+   "authors": [
+    "Yuxin Jiang",
+    "Yuchao Gu",
+    "Ivor W. Tsang",
+    "Mike Zheng Shou"
+   ],
+   "category": "cs.CV",
+   "published": "2026-02-10",
+   "abstract": "Scaling action-controllable world models is limited by the scarcity of action labels. While latent action learning promises to extract control interfaces from unlabeled video, learned latents often fail to transfer across contexts: they entangle scene-specific cues and lack a shared coordinate system. This occurs because standard objectives operate only within each clip, providing no mechanism to align action semantics across contexts. Our key insight is that although actions are unobserved, their semantic effects are observable and can serve as a shared reference. We introduce Seq$Δ$-REPA, a sequence-level control-effect alignment objective that anchors integrated latent action to temporal feature differences from a frozen, self-supervised video encoder. Building on this, we present Olaf-World, a pipeline that pretrains action-conditioned video world models from large-scale passive video. Extensive experiments demonstrate that our method learns a more structured latent action space, leading to stronger zero-shot action transfer and more data-efficient adaptation to new control interfaces than state-of-the-art baselines.",
+   "firstShared": "2026-05-05",
+   "lastShared": "2026-05-05",
+   "shares": 1,
+   "topics": [
+    "월드 모델",
+    "영상 생성"
+   ]
+  },
+  {
    "id": "2604.25050",
    "title": "DiscreteRTC: Discrete Diffusion Policies are Natural Asynchronous Executors",
    "authors": [
@@ -11396,6 +11545,45 @@
    "topics": []
   },
   {
+   "id": "2511.11533",
+   "title": "Volumetric Ergodic Control",
+   "authors": [
+    "Jueun Kwon",
+    "Max M. Sun",
+    "Todd Murphey"
+   ],
+   "category": "cs.RO",
+   "published": "2025-11-14",
+   "abstract": "Ergodic control synthesizes optimal coverage behaviors over spatial distributions for nonlinear systems. However, existing formulations model the robot as a non-volumetric point, whereas in practice a robot interacts with the environment through its body and sensors with physical volume. In this work, we introduce a new ergodic control formulation that optimizes spatial coverage using a volumetric state representation. Our method preserves the asymptotic coverage guarantees of ergodic control, adds minimal computational overhead for real-time control, and supports arbitrary sample-based volumetric models. We evaluate our method across search and manipulation tasks -- with multiple robot dynamics and end-effector geometries or sensor models -- and show that it improves coverage efficiency by more than a factor of two while maintaining a 100% task completion rate across all experiments, outperforming the standard ergodic control method. Finally, we demonstrate the effectiveness of our method on a robot arm performing mechanical erasing tasks. Project website: https://murpheylab.github.io/vec/",
+   "firstShared": "2026-04-30",
+   "lastShared": "2026-04-30",
+   "shares": 1,
+   "topics": [
+    "손·조작",
+    "계획·제어"
+   ]
+  },
+  {
+   "id": "2604.18933",
+   "title": "Gated Memory Policy: In-Context Memorization and Adaptation",
+   "authors": [
+    "Yihuai Gao",
+    "Jeff Jinyun Liu",
+    "Shuang Li",
+    "Shuran Song"
+   ],
+   "category": "cs.RO",
+   "published": "2026-04-21",
+   "abstract": "Robotic manipulation tasks exhibit varying memory requirements, ranging from Markovian tasks that require no memory to non-Markovian tasks that demand in-context memorization of historical information within a single trial or in-context adaptation based on the outcomes of multiple past trials. Surprisingly, simply extending observation histories of a visuomotor policy often leads to a significant performance drop due to distribution shift and overfitting. To address these issues, we propose Gated Memory Policy (GMP), a visuomotor policy that learns both when to recall memory and what to recall. To learn when to recall memory, GMP employs a learned memory gate mechanism that selectively activates history context only when necessary, improving robustness and reactivity. To learn what to recall efficiently, GMP introduces a lightweight cross-attention module that constructs effective latent memory representations. To further enhance robustness, GMP injects diffusion noise into historical actions, mitigating sensitivity to noisy or inaccurate histories during both training and inference. On our proposed non-Markovian benchmark MemMimic, GMP achieves a 30.1% average success rate improvement over long-history baselines, while maintaining competitive performance on Markovian tasks in RoboMimic. All code, data and in-the-wild deployment instructions are available on our project website https://gated-memory-policy.github.io/.",
+   "firstShared": "2026-04-30",
+   "lastShared": "2026-04-30",
+   "shares": 1,
+   "topics": [
+    "모방학습·정책",
+    "손·조작"
+   ]
+  },
+  {
    "id": "2604.19344",
    "title": "Quadruped Agile Locomotion: Sparsely Gated Mixture of Experts with Visual Input",
    "authors": [
@@ -11413,6 +11601,75 @@
    "shares": 1,
    "topics": [
     "이동·내비게이션",
+    "비전·표현 학습"
+   ]
+  },
+  {
+   "id": "2604.18486",
+   "title": "Xiaomi OneVL: One-Step Latent Reasoning and Planning with Vision-Language Explanation",
+   "authors": [
+    "Jinghui Lu",
+    "Jiayi Guan",
+    "Zhijian Huang",
+    "Jinlong Li",
+    "Guang Li",
+    "Lingdong Kong",
+    "Yingyan Li",
+    "Han Wang",
+    "Shaoqing Xu",
+    "Yuechen Luo",
+    "Fang Li",
+    "Chenxu Dang",
+    "Junli Wang",
+    "Tao Xu",
+    "Jing Wu",
+    "Jianhua Wu",
+    "Xiaoshuai Hao",
+    "Wen Zhang",
+    "Tianyi Jiang",
+    "Lingfeng Zhang",
+    "Lei Zhou",
+    "Yingbo Tang",
+    "Jie Wang",
+    "Yinfeng Gao",
+    "Xizhou Bu",
+    "Haochen Tian",
+    "Yihang Qiu",
+    "Feiyang Jia",
+    "Lin Liu",
+    "Yigu Ge",
+    "Hanbing Li",
+    "Yuannan Shen",
+    "Jianwei Cui",
+    "Hongwei Xie",
+    "Bing Wang",
+    "Haiyang Sun",
+    "Jingwei Zhao",
+    "Jiahui Huang",
+    "Pei Liu",
+    "Zeyu Zhu",
+    "Yuncheng Jiang",
+    "Zibin Guo",
+    "Chuhong Gong",
+    "Hanchao Leng",
+    "Kun Ma",
+    "Naiyan Wang",
+    "Guang Chen",
+    "Kuiyuan Yang",
+    "Hangjun Ye",
+    "Long Chen"
+   ],
+   "category": "cs.CV",
+   "published": "2026-04-20",
+   "abstract": "Chain-of-Thought (CoT) reasoning has become a powerful driver of trajectory prediction in VLA-based autonomous driving, yet its autoregressive nature imposes a latency cost that is prohibitive for real-time deployment. Latent CoT methods attempt to close this gap by compressing reasoning into continuous hidden states, but consistently fall short of their explicit counterparts. We suggest that this is due to purely linguistic latent representations compressing a symbolic abstraction of the world, rather than the causal dynamics that actually govern driving. Thus, we present OneVL (One-step latent reasoning and planning with Vision-Language explanations), a unified VLA and World Model framework that routes reasoning through compact latent tokens supervised by dual auxiliary decoders. Alongside a language decoder that reconstructs text CoT, we introduce a visual world model decoder that predicts future-frame tokens, forcing the latent space to internalize the causal dynamics of road geometry, agent motion, and environmental change. A three-stage training pipeline progressively aligns these latents with trajectory, language, and visual objectives, ensuring stable joint optimization. In inference, the auxiliary decoders are discarded, and all latent tokens are prefilled in a single parallel pass, matching the speed of answer-only prediction. Across four benchmarks, OneVL becomes the first latent CoT method to surpass explicit CoT, delivering superior accuracy at answer-only latency. These results show that with world model supervision, latent CoT produces more generalizable representations than verbose token-by-token reasoning. Code has been open-sourced to the community. Project Page: https://xiaomi-embodied-intelligence.github.io/OneVL",
+   "firstShared": "2026-04-28",
+   "lastShared": "2026-04-28",
+   "shares": 1,
+   "topics": [
+    "VLA",
+    "월드 모델",
+    "자율주행",
+    "계획·제어",
     "비전·표현 학습"
    ]
   },
@@ -11441,6 +11698,24 @@
     "3D·SLAM",
     "시뮬레이션",
     "비전·표현 학습"
+   ]
+  },
+  {
+   "id": "2512.11130",
+   "title": "Fast-FoundationStereo: Real-Time Zero-Shot Stereo Matching",
+   "authors": [
+    "Bowen Wen",
+    "Shaurya Dewan",
+    "Stan Birchfield"
+   ],
+   "category": "cs.CV",
+   "published": "2025-12-11",
+   "abstract": "Stereo foundation models achieve strong zero-shot generalization but remain computationally prohibitive for real-time applications. Efficient stereo architectures, on the other hand, sacrifice robustness for speed and require costly per-domain fine-tuning. To bridge this gap, we present Fast-FoundationStereo, a family of architectures that achieve, for the first time, strong zero-shot generalization at real-time frame rate. We employ a divide-and-conquer acceleration strategy with three components: (1) knowledge distillation to compress the hybrid backbone into a single efficient student; (2) blockwise neural architecture search for automatically discovering optimal cost filtering designs under latency budgets, reducing search complexity exponentially; and (3) structured pruning for eliminating redundancy in the iterative refinement module. Furthermore, we introduce an automatic pseudo-labeling pipeline used to curate 1.4M in-the-wild stereo pairs to supplement synthetic training data and facilitate knowledge distillation. The resulting model can run over 10x faster than FoundationStereo while closely matching its zero-shot accuracy, thus establishing a new state-of-the-art among real-time methods. Project page: https://nvlabs.github.io/Fast-FoundationStereo/",
+   "firstShared": "2026-04-28",
+   "lastShared": "2026-04-28",
+   "shares": 1,
+   "topics": [
+    "3D·SLAM"
    ]
   },
   {
@@ -12371,6 +12646,121 @@
    "topics": [
     "이동·내비게이션"
    ]
+  },
+  {
+   "url": "https://robotic-origami-challenge.github.io/",
+   "title": "The Robotic Origami Challenge — IROS 2026",
+   "firstShared": "2026-05-25",
+   "lastShared": "2026-05-25",
+   "shares": 1,
+   "topics": [
+    "손·조작"
+   ]
+  },
+  {
+   "url": "https://humanoid-ikea-assembly-challenge.github.io/",
+   "title": "The Humanoid IKEA Assembly Challenge — IROS 2026",
+   "firstShared": "2026-05-25",
+   "lastShared": "2026-05-25",
+   "shares": 1,
+   "topics": [
+    "휴머노이드"
+   ]
+  },
+  {
+   "url": "https://pollen-robotics.github.io/PincOpen/",
+   "title": "PincOpen",
+   "firstShared": "2026-05-19",
+   "lastShared": "2026-05-19",
+   "shares": 1,
+   "topics": []
+  },
+  {
+   "url": "https://vggt-omega.github.io/",
+   "title": "VGGT-Ω — Jianyuan Wang",
+   "firstShared": "2026-05-17",
+   "lastShared": "2026-05-17",
+   "shares": 1,
+   "topics": [
+    "3D·SLAM"
+   ]
+  },
+  {
+   "url": "https://nvlabs.github.io/Sana/WM/",
+   "title": "SANA-WM | Efficient Minute-Scale World Modeling",
+   "firstShared": "2026-05-16",
+   "lastShared": "2026-05-18",
+   "shares": 2,
+   "topics": [
+    "월드 모델",
+    "영상 생성"
+   ]
+  },
+  {
+   "url": "https://limhyungtae.github.io/2024/11/23/latex-paper-writing-01-introduction/",
+   "title": "LaTex을 통한 심화 논문 작성법 - 1. Introduction",
+   "firstShared": "2026-05-15",
+   "lastShared": "2026-05-15",
+   "shares": 1,
+   "topics": []
+  },
+  {
+   "url": "https://equicontact.github.io/EquiContact-website/",
+   "title": "EquiContact",
+   "firstShared": "2026-05-14",
+   "lastShared": "2026-05-14",
+   "shares": 1,
+   "topics": []
+  },
+  {
+   "url": "https://genesis-embodied-ai.github.io/",
+   "title": "Redirecting to Genesis",
+   "firstShared": "2026-05-13",
+   "lastShared": "2026-05-13",
+   "shares": 1,
+   "topics": []
+  },
+  {
+   "url": "https://baai-humanoid.github.io/DECO-webpage/",
+   "title": "DECO",
+   "firstShared": "2026-05-11",
+   "lastShared": "2026-05-11",
+   "shares": 1,
+   "topics": []
+  },
+  {
+   "url": "https://limhyungtae.github.io/pcl_tutorial/",
+   "title": "【Interactive】 PCL Tutorial · Point Cloud Library · PCL 튜토리얼",
+   "firstShared": "2026-05-07",
+   "lastShared": "2026-05-07",
+   "shares": 1,
+   "topics": [
+    "3D·SLAM"
+   ]
+  },
+  {
+   "url": "https://tna001-ai.github.io/LeFlexiTac/index.html",
+   "title": "LeFlexiTac: giving robots a sense of touch",
+   "firstShared": "2026-05-07",
+   "lastShared": "2026-05-07",
+   "shares": 1,
+   "topics": []
+  },
+  {
+   "url": "https://gisbi-kim.github.io/motivation-is-not-novelty/",
+   "title": "Motivation ≠ Novelty — APRL, DGIST",
+   "firstShared": "2026-05-02",
+   "lastShared": "2026-05-02",
+   "shares": 1,
+   "topics": []
+  },
+  {
+   "url": "https://research.nvidia.com/labs/cosmos-lab/scenethesis/",
+   "title": "Scenethesis — Cosmos Lab",
+   "firstShared": "2026-04-30",
+   "lastShared": "2026-04-30",
+   "shares": 1,
+   "topics": []
   }
  ]
 }
