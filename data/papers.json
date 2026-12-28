@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-27T17:42:45.159Z",
+ "updated": "2026-12-28T02:50:41.584Z",
  "source": "arXiv API metadata (CC0); papers shared in a Korean Physical AI open chat",
- "count": 377,
+ "count": 404,
  "papers": [
   {
    "id": "2612.31969",
@@ -8400,6 +8400,38 @@
    ]
   },
   {
+   "id": "2607.00272",
+   "title": "ASPIRE: Agentic /Skills Discovery for Robotics",
+   "authors": [
+    "Runyu Lu",
+    "Yubo Wu",
+    "Ethan Kou",
+    "Haotian Lin",
+    "Letian Fu",
+    "Wenli Xiao",
+    "Ajay Mandlekar",
+    "Yinzhen Xu",
+    "Guanya Shi",
+    "Ken Goldberg",
+    "Ang Chen",
+    "Mosharaf Chowdhury",
+    "Jan Kautz",
+    "Yuke Zhu",
+    "Linxi \"Jim\" Fan",
+    "Guanzhi Wang"
+   ],
+   "category": "cs.RO",
+   "published": "2026-06-30",
+   "abstract": "Traditional robot programming is notoriously challenging: it requires orchestrating multimodal perception, managing physical contact dynamics, and handling diverse environment configurations and execution failures. We introduce ASPIRE (Agentic Skill Programming through Iterative Robot Exploration), a continual learning system that autonomously writes and refines robot control programs in a code-as-policy paradigm while compounding experience into a reusable skill library. ASPIRE operates in an open-ended learning loop, consisting of three components: (1) a closed-loop robot execution engine that exposes fine-grained multimodal traces, enabling the agent to autonomously diagnose failures, synthesize repairs, and validate outcomes; (2) a continually expanding skill library that distills validated fixes into reusable, transferable robotic knowledge; and (3) an evolutionary search procedure that generates diverse programs, systematically debugging them to explore beyond single-trajectory refinement. ASPIRE surpasses prior methods by up to 77% on manipulation tasks under perturbation, 72% on Robosuite's bimanual handover task, and up to 32% on long-horizon household tasks. The accumulated skill library further enables zero-shot generalization: on representative unseen long-horizon tasks, ASPIRE achieves 31% success, outperforming the 4% success rate of prior methods. Performance scales with the capabilities of frontier models. With Claude Opus 5.5, ASPIRE nearly saturates these benchmarks, achieving 99% average success across all 80 LIBERO-Pro tasks and 100% success on representative Robosuite and BEHAVIOR-1K tasks. Beyond simulation, skills discovered in simulation reduce real-world robot programming effort across embodiments and robot APIs, while skills acquired through online interaction with physical robots enable ASPIRE to solve a Rubik's Cube with progressively improving efficiency.",
+   "firstShared": "2026-07-01",
+   "lastShared": "2026-07-01",
+   "shares": 1,
+   "topics": [
+    "손·조작",
+    "LLM·에이전트"
+   ]
+  },
+  {
    "id": "2606.25985",
    "title": "Action ControlNet: A Lightweight Delay-Aware Adapter for Smooth Asynchronous Control in Vision-Language-Action Models",
    "authors": [
@@ -8417,6 +8449,71 @@
     "손·조작",
     "계획·제어",
     "비전·표현 학습"
+   ]
+  },
+  {
+   "id": "2602.13579",
+   "title": "TactAlign: Human-to-Robot Policy Transfer via Tactile Alignment",
+   "authors": [
+    "Youngsun Wi",
+    "Jessica Yin",
+    "Elvis Xiang",
+    "Akash Sharma",
+    "Jitendra Malik",
+    "Mustafa Mukadam",
+    "Nima Fazeli",
+    "Tess Hellebrekers"
+   ],
+   "category": "cs.RO",
+   "published": "2026-02-14",
+   "abstract": "Human demonstrations collected by wearable devices (e.g., tactile gloves) provide fast and dexterous supervision for policy learning, and are guided by rich, natural tactile feedback. However, a key challenge is how to transfer human-collected tactile signals to robots despite the differences in sensing modalities and embodiment. Existing human-to-robot (H2R) approaches that incorporate touch often assume identical tactile sensors, require paired data, and involve little to no embodiment gap between human demonstrator and the robots, limiting scalability and generality. We propose TactAlign, a cross-embodiment tactile alignment method that transfers human-collected tactile signals to a robot with different embodiment. TactAlign transforms human and robot tactile observations into a shared latent representation using a rectified flow, without paired datasets, manual labels, or privileged information. Our method enables low-cost latent transport guided by hand-object interaction-derived pseudo-pairs. We demonstrate that TactAlign improves H2R policy transfer across multiple contact-rich tasks (pivoting, insertion, lid closing), generalizes to unseen objects and tasks with human data (less than 5 minutes), and enables zero-shot H2R transfer on a highly dexterous tasks (light bulb screwing).",
+   "firstShared": "2026-06-30",
+   "lastShared": "2026-06-30",
+   "shares": 1,
+   "topics": [
+    "모방학습·정책",
+    "손·조작",
+    "촉각"
+   ]
+  },
+  {
+   "id": "2603.26360",
+   "title": "Realtime-VLA V2: Learning to Run VLAs Fast, Smooth, and Accurate",
+   "authors": [
+    "Chen Yang",
+    "Yucheng Hu",
+    "Yunchao Ma",
+    "Yunhuan Yang",
+    "Jing Tan",
+    "Haoqiang Fan"
+   ],
+   "category": "cs.RO",
+   "published": "2026-03-27",
+   "abstract": "In deployment of the VLA models to real-world robotic tasks, execution speed matters. In previous work arXiv:2510.26742 we analyze how to make neural computation of VLAs on GPU fast. However, we leave the question of how to actually deploy the VLA system on the real robots open. In this report we describe a set of practical techniques to achieve the end-to-end result of running a VLA-driven robot at an impressive speed in real world tasks that require both accuracy and dexterity. The stack of technology ranges across calibration, planning & control, and learning based method to identify optimal execution speed. In the tasks we show, the robot even executes in a speed on par with casual human operation and approaching the hardware limit of our lightweight arm. The unaccelerated videos and inference traces are provided in https://dexmal.github.io/realtime-vla-v2/.",
+   "firstShared": "2026-06-30",
+   "lastShared": "2026-06-30",
+   "shares": 1,
+   "topics": [
+    "VLA",
+    "손·조작"
+   ]
+  },
+  {
+   "id": "2605.13178",
+   "title": "CLIP Tricks You: Training-free Token Pruning for Efficient Pixel Grounding in Large VIsion-Language Models",
+   "authors": [
+    "Sangin Lee",
+    "Yukyung Choi"
+   ],
+   "category": "cs.CV",
+   "published": "2026-05-13",
+   "abstract": "In large vision-language models, visual tokens typically constitute the majority of input tokens, leading to substantial computational overhead. To address this, recent studies have explored pruning redundant or less informative visual tokens for image understanding tasks. However, these methods struggle with pixel grounding tasks, where token importance is highly contingent on the input text. Through an in-depth analysis of CLIP, we observe that visual tokens within referent regions often exhibit low similarity to their textual representation. Motivated by this insight, we introduce LiteLVLM, a training-free, text-guided token pruning strategy for efficient pixel grounding inference. By reversing the ranking of CLIP's visual-text similarity, LiteLVLM effectively retains visual tokens covering the referent regions, while recovering context tokens to enable clear foreground-background separation. Extensive experiments demonstrate that LiteLVLM significantly outperforms existing methods by over 5% across diverse token budgets. Without any training or fine-tuning, LiteLVLM maintains 90% of the original performance with a 22% speedup and a 2.3X memory reduction. Our code is available at https://github.com/sejong-rcv/LiteLVLM.",
+   "firstShared": "2026-06-30",
+   "lastShared": "2026-06-30",
+   "shares": 1,
+   "topics": [
+    "비전·표현 학습",
+    "LLM·에이전트"
    ]
   },
   {
@@ -8534,6 +8631,32 @@
    ]
   },
   {
+   "id": "2603.00492",
+   "title": "ArtiFixer: Enhancing and Extending 3D Reconstruction with Auto-Regressive Diffusion Models",
+   "authors": [
+    "Riccardo de Lutio",
+    "Tobias Fischer",
+    "Yen-Yu Chang",
+    "Yuxuan Zhang",
+    "Jay Zhangjie Wu",
+    "Xuanchi Ren",
+    "Tianchang Shen",
+    "Katarina Tothova",
+    "Zan Gojcic",
+    "Haithem Turki"
+   ],
+   "category": "cs.CV",
+   "published": "2026-02-28",
+   "abstract": "Per-scene optimization methods such as 3D Gaussian Splatting provide state-of-the-art novel view synthesis quality but extrapolate poorly to under-observed areas. Methods that leverage generative priors to correct artifacts in these areas hold promise but currently suffer from two shortcomings. The first is scalability, as existing methods use image diffusion models or bidirectional video models that are limited in the number of views they can generate in a single pass (and thus require a costly iterative distillation process for consistency). The second is quality itself, as generators used in prior work tend to produce outputs that are inconsistent with existing scene content and fail entirely in completely unobserved regions. To solve these, we propose a two-stage pipeline that leverages two key insights. First, we train a powerful bidirectional generative model with a novel opacity mixing strategy that encourages consistency with existing observations while retaining the model's ability to extrapolate novel content in unseen areas. Second, we distill it into a causal auto-regressive model that generates hundreds of frames in a single pass. This model can directly produce novel views or serve as pseudo-supervision to improve the underlying 3D representation in a simple and highly efficient manner. We evaluate our method extensively and demonstrate that it can generate plausible reconstructions in scenarios where existing approaches fail completely. When measured on commonly benchmarked datasets, we outperform all existing baselines by a wide margin, exceeding prior state-of-the-art methods by 1-3 dB PSNR.",
+   "firstShared": "2026-06-28",
+   "lastShared": "2026-06-28",
+   "shares": 1,
+   "topics": [
+    "3D·SLAM",
+    "영상 생성"
+   ]
+  },
+  {
    "id": "2606.19836",
    "title": "World Engine: Towards the Era of Post-Training for Autonomous Driving",
    "authors": [
@@ -8610,6 +8733,65 @@
     "휴머노이드",
     "강화학습",
     "계획·제어"
+   ]
+  },
+  {
+   "id": "2312.08344",
+   "title": "FoundationPose: Unified 6D Pose Estimation and Tracking of Novel Objects",
+   "authors": [
+    "Bowen Wen",
+    "Wei Yang",
+    "Jan Kautz",
+    "Stan Birchfield"
+   ],
+   "category": "cs.CV",
+   "published": "2023-12-13",
+   "abstract": "We present FoundationPose, a unified foundation model for 6D object pose estimation and tracking, supporting both model-based and model-free setups. Our approach can be instantly applied at test-time to a novel object without fine-tuning, as long as its CAD model is given, or a small number of reference images are captured. We bridge the gap between these two setups with a neural implicit representation that allows for effective novel view synthesis, keeping the downstream pose estimation modules invariant under the same unified framework. Strong generalizability is achieved via large-scale synthetic training, aided by a large language model (LLM), a novel transformer-based architecture, and contrastive learning formulation. Extensive evaluation on multiple public datasets involving challenging scenarios and objects indicate our unified approach outperforms existing methods specialized for each task by a large margin. In addition, it even achieves comparable results to instance-level methods despite the reduced assumptions. Project page: https://nvlabs.github.io/FoundationPose/",
+   "firstShared": "2026-06-25",
+   "lastShared": "2026-06-25",
+   "shares": 1,
+   "topics": [
+    "3D·SLAM",
+    "비전·표현 학습"
+   ]
+  },
+  {
+   "id": "2605.13435",
+   "title": "Q-Flow: Stable and Expressive Reinforcement Learning with Flow-Based Policy",
+   "authors": [
+    "JaeHyeok Doo",
+    "Byeongguk Jeon",
+    "Seonghyeon Ye",
+    "Kimin Lee",
+    "Minjoon Seo"
+   ],
+   "category": "cs.LG",
+   "published": "2026-05-13",
+   "abstract": "There is growing interest in utilizing flow-based models as decision-making policies in reinforcement learning due to their high expressive capacity. However, effectively leveraging this expressivity for value maximization remains challenging, as naive gradient-based optimization requires backpropagating through numerical solvers and often leads to instability. Existing approaches typically address this issue by restricting the expressive capacity of flow-based policies, resulting in a trade-off between optimization stability and representational flexibility. To resolve this, we introduce Q-Flow, a framework that leverages the deterministic nature of flow dynamics to explicitly propagate terminal trajectory value to intermediate latent states along the policy-induced flow. This formulation enables stable policy optimization using intermediate value gradients without unrolling the numerical solver, effectively bridging the gap between stability and expressivity. We evaluate Q-Flow in the offline learning setting on the challenging OGBench suite, where it consistently outperforms state-of-the-art baselines by an average of 10.6 percentage points, while also enabling stable online adaptation within the same framework.",
+   "firstShared": "2026-06-24",
+   "lastShared": "2026-06-24",
+   "shares": 1,
+   "topics": [
+    "강화학습"
+   ]
+  },
+  {
+   "id": "2606.22749",
+   "title": "RaysUp: Ultra-light Universal Feature Upsampling via Geometry-Aware Ray Representation",
+   "authors": [
+    "Yuchuan Ding",
+    "Linfei Li",
+    "Lin Zhang",
+    "Ying Shen"
+   ],
+   "category": "cs.CV",
+   "published": "2026-06-22",
+   "abstract": "Pre-trained Vision Foundation Models (VFMs) have become central to modern computer vision due to their powerful semantic representations and strong generalization ability. However, their patchified or pooled outputs are inherently low-resolution, limiting their effectiveness in tasks requiring fine-grained, pixel-level reasoning. Existing feature upsampling approaches either degrade semantic fidelity or rely on VFM-specific retraining and heavy architectures, hindering efficiency and scalability. To address these challenges, we propose RaysUp, an ultra-lightweight, task-agnostic, and VFM-agnostic feature upsampling framework that reconstructs high-resolution feature maps at arbitrary resolutions. Unlike conventional 2D interpolation or attention-based schemes, RaysUp lifts feature reconstruction into a geometry-aware ray domain. Specifically, we introduce a Spatially Decoupled Guidance Encoder for direction-aware guidance encoding, an Any-Resolution Cross-Attention mechanism for resolution-flexible reconstruction, and a novel Ray Positional Encoding (RayPE) that injects implicit 3D geometric priors via 6D Plucker ray coordinates. Finally, a Geometry-Aware Neighborhood Attention module further ensures content-adaptive bilateral aggregation while preserving geometric consistency. Extensive experiments across diverse dense prediction tasks demonstrate that RaysUp achieves state-of-the-art performance while using only 16% of the parameters of AnyUp and delivering approximately 7x faster inference. These results highlight a substantially improved accuracy-efficiency trade-off and establish RaysUp as a practical and scalable solution for universal feature upsampling. Code is available at https://github.com/MAP-RaysUp/RaysUp.",
+   "firstShared": "2026-06-24",
+   "lastShared": "2026-06-24",
+   "shares": 1,
+   "topics": [
+    "비전·표현 학습"
    ]
   },
   {
@@ -8730,6 +8912,123 @@
    ]
   },
   {
+   "id": "2606.17385",
+   "title": "EgoInfinity: A Web-Scale 4D Hand-Object Interaction Data Engine for Any-View Robot Retargeting and Video-to-Action Robot Learning",
+   "authors": [
+    "Gaotian Wang",
+    "Kejia Ren",
+    "Andrew Morgan",
+    "Yiting Chen",
+    "Howard H. Qian",
+    "Podshara Chanrungmaneekul",
+    "Kaiyu Hang"
+   ],
+   "category": "cs.RO",
+   "published": "2026-06-16",
+   "abstract": "Internet videos constitute the largest reservoir of embodied human manipulation knowledge, yet converting arbitrary RGB footage into actionable robot training data remains a major bottleneck. Existing lab- or factory-collected datasets are narrow in scale and diversity, limiting open-world robot learning. Instead of proposing a static dataset, we introduce EgoInfinity, a universal 4D hand-object interaction data engine that enables web-scale data generation for robot retargeting and learning. EgoInfinity is a modular engine integrating perception, segmentation, reconstruction, interaction-aware refinement, and retargeting to automate this traditionally unscalable video-to-action problem without human-in-the-loop annotation. Its modular design lets the engine continuously benefit from advances in any incorporated component. With EgoInfinity, in-the-wild human manipulation videos are lifted into agent-agnostic, metric 4D hand-object representations, including hand trajectories, 6-DoF object poses, and contact-relevant states. Rather than naively connecting standalone components, EgoInfinity combines cross-module metric calibration with interaction-aware refinement to improve physical reliability, reducing drift and contact inconsistencies common in pure visual reconstruction. We further propose a novel motion retargeter that compiles the recovered 3D hand motions into executable joint trajectories for diverse robot morphologies, enabling video-to-action retargeting on any robot from arbitrary viewpoints and shot sizes (e.g., the human body is only partially visible). We validate EgoInfinity across perception fidelity, kinematic feasibility, contact consistency, cross-embodiment generalization, and real-robot skill acquisition (e.g., grasping, cutting, wiping, and pouring), demonstrating a scalable bridge from internet videos to executable robot behavior for open-world robot learning.",
+   "firstShared": "2026-06-23",
+   "lastShared": "2026-06-23",
+   "shares": 1,
+   "topics": [
+    "손·조작",
+    "3D·SLAM"
+   ]
+  },
+  {
+   "id": "2601.16296",
+   "title": "Memory-V2V: Memory-Augmented Video-to-Video Diffusion for Consistent Multi-Turn Editing",
+   "authors": [
+    "Dohun Lee",
+    "Chun-Hao Paul Huang",
+    "Xuelin Chen",
+    "Jong Chul Ye",
+    "Duygu Ceylan",
+    "Hyeonho Jeong"
+   ],
+   "category": "cs.CV",
+   "published": "2026-01-22",
+   "abstract": "Video-to-video diffusion models achieve impressive single-turn editing performance, but practical editing workflows are inherently iterative. When edits are applied sequentially, existing models treat each turn independently, often causing previously generated regions to drift or be overwritten. We identify this failure mode as the problem of cross-turn consistency in multi-turn video editing. We introduce Memory-V2V, a memory-augmented framework that treats prior edits as structured constraints for subsequent generations. Memory-V2V maintains an external memory of previous outputs, retrieves task-relevant edits, and integrates them through relevance-aware tokenization and adaptive compression. These technical ingredients enable scalable conditioning without linear growth in computation. We demonstrate Memory-V2V on iterative video novel view synthesis and text-guided long video editing. Memory-V2V substantially enhances cross-turn consistency while maintaining visual quality, outperforming strong baselines with modest overhead.",
+   "firstShared": "2026-06-22",
+   "lastShared": "2026-06-22",
+   "shares": 1,
+   "topics": [
+    "영상 생성"
+   ]
+  },
+  {
+   "id": "2606.20246",
+   "title": "Finetuning Vision-Language-Action Models Requires Fewer Layers Than You Think",
+   "authors": [
+    "Gia-Binh Nguyen",
+    "Trong-Bao Ho",
+    "Thien-Loc Ha",
+    "Khoa Vo",
+    "Philip Lund Møller",
+    "Quang T. Nguyen",
+    "Long Dinh",
+    "Tung M. Luu",
+    "Tuan Dam",
+    "Vu Duong",
+    "Trung Le",
+    "Nghi D. Q. Bui",
+    "Minh Vu",
+    "Tran Nguyen Le",
+    "An Thai Le",
+    "Ngan Le",
+    "Daniel Sonntag",
+    "James Zou",
+    "Jan Peters",
+    "Duy M. H. Nguyen",
+    "Ngo Anh Vien"
+   ],
+   "category": "cs.RO",
+   "published": "2026-06-18",
+   "abstract": "Vision-Language-Action (VLA) models pre-trained on massive video-robot datasets have revolutionized robotic manipulation, yet their multi-billion parameter architectures impose prohibitive computational burdens during downstream fine-tuning and real-time inference. In this work, we reveal a highly non-trivial architectural characteristic of these continuous control foundation policies (e.g., pi_0, GR00T-N1.5): despite being trained on diverse physical trajectories, they exhibit severe layer-wise representational redundancy. To exploit this, we introduce a structural compression pipeline that is entirely training-free, bypassing the need of existing methods to load full-scale models to learn optimized token reductions or dynamic layer selectors. Instead, using only a single forward pass via Centered Kernel Alignment to identify redundant layer features, we remove twin layers to permanently compress the model depth by up to 50% across both the VLM backbone and the continuous control policy head. Downstream fine-tuning of this streamlined architecture yields a dual acceleration benefit: a 40-50% reduction in training time and up to 30% faster real-time inference, while matching or exceeding full-scale base model performance. We comprehensively validate our method across three simulation benchmarks (LIBERO, RoboCasa, SimplerEnv) and 10 diverse real-world manipulation tasks across 4 unique robotic embodiments. These results prove that advanced VLAs require significantly fewer layers than previously assumed, offering a highly compute-efficient paradigm for scalable robot learning.",
+   "firstShared": "2026-06-22",
+   "lastShared": "2026-06-22",
+   "shares": 1,
+   "topics": [
+    "VLA",
+    "손·조작",
+    "비전·표현 학습"
+   ]
+  },
+  {
+   "id": "2606.10382",
+   "title": "UMI-Bench 1.0: An Open and Reproducible Real-World Benchmark for Tabletop Robotic Manipulation with UMI Data",
+   "authors": [
+    "Shi Jin",
+    "Yuntian Wang",
+    "Yuhui Duan",
+    "Di Wu",
+    "Gaoqi Dong",
+    "Xiaohang Liu",
+    "Xiaotong Li",
+    "Hongfei Jia",
+    "Zehao Zhang",
+    "Tianyu Wang",
+    "Zhongjie Jia",
+    "Yuanqi Yao",
+    "Chenjia Bai",
+    "Zhaxizhuoma",
+    "Siao Liu",
+    "Nieqing Cao",
+    "Jin Wang",
+    "Chao Yu",
+    "Yan Ding"
+   ],
+   "category": "cs.RO",
+   "published": "2026-06-09",
+   "abstract": "Real-robot evaluation is essential for understanding whether learned manipulation policies can operate reliably outside curated demonstrations. This need is particularly pressing for Universal Manipulation Interface (UMI)-style policies, whose performance depends on the coupling between wrist-view observations, action representation, data collection, and physical deployment. Existing real-world benchmarks have made important progress, but they are not designed around this UMI data-to-deployment setting. We present UMI-Bench 1.0, a local-first real-robot benchmark for standardized evaluation of UMI-style manipulation policies. To the best of our knowledge, this is the first benchmark dedicated to real-world evaluation of UMI-based manipulation models. UMI-Bench aligns data collection, scene reset, policy execution, result logging, and task-factor analysis within a unified protocol. By making the full evaluation process reproducible and auditable, UMI-Bench provides a practical testbed for measuring how UMI-trained policies generalize to real physical manipulation.",
+   "firstShared": "2026-06-19",
+   "lastShared": "2026-06-19",
+   "shares": 1,
+   "topics": [
+    "손·조작",
+    "벤치마크·데이터셋"
+   ]
+  },
+  {
    "id": "2603.14482",
    "title": "V-JEPA 2.1: Unlocking Dense Features in Video Self-Supervised Learning",
    "authors": [
@@ -8758,6 +9057,28 @@
     "손·조작",
     "이동·내비게이션",
     "비전·표현 학습"
+   ]
+  },
+  {
+   "id": "2606.16202",
+   "title": "EgoPhys: Physics-Informed Digital Twins for Deformable Objects from Egocentric Video",
+   "authors": [
+    "Hyunjin Kim",
+    "Ri-Zhao Qiu",
+    "Rocktim Jyoti Das",
+    "Guangqi Jiang",
+    "Dinesh Manocha",
+    "Xiaolong Wang"
+   ],
+   "category": "cs.CV",
+   "published": "2026-06-15",
+   "abstract": "Humans naturally understand object physics through everyday interactions, but predicting how deformable objects, such as soft objects and fabrics, respond to manipulation remains a major challenge for computer vision and robotics. Existing deformable physical twin methods typically rely on controlled multi-view or depth capture and costly per-object physical refinement. We present EgoPhys, a framework for constructing predictive deformable physical twins from a single egocentric RGB interaction. EgoPhys combines persistent correspondences with per-frame monocular 3D observations to fit a sequence-specific spring-mass model from moving-camera observations. Because a short interaction weakly constrains fine-grained local stiffness, EgoPhys amortizes this refinement across training interactions using a compact state-conditioned residual model that predicts bounded local corrections around the sequence-specific estimate and remains frozen at test time. Experiments show improved held-out future prediction over adapted deformable-twin baselines, with the amortized residual further improving prediction while reducing local-refinement cost by approximately 10-59x over dense per-spring optimization. The resulting twins also support deformable-object action selection, with representative physical robot manipulation providing a qualitative proof of concept.",
+   "firstShared": "2026-06-19",
+   "lastShared": "2026-06-19",
+   "shares": 1,
+   "topics": [
+    "손·조작",
+    "시뮬레이션"
    ]
   },
   {
@@ -8802,6 +9123,53 @@
    ]
   },
   {
+   "id": "2606.15631",
+   "title": "Retrieve, Don't Retrain: Extending Vision Language Action Models to New Tasks at Test Time",
+   "authors": [
+    "Jeongeun Park",
+    "Juhan Park",
+    "Taekyung Kim",
+    "Sungjoon Choi",
+    "Dongyoon Han",
+    "Sangdoo Yun"
+   ],
+   "category": "cs.RO",
+   "published": "2026-06-14",
+   "abstract": "Extending a vision-language-action (VLA) policy to a new task typically requires task-specific teleoperated demonstrations and per-task fine-tuning, making adaptation costly in both data collection and compute. In this paper, we show that this target-side per-task adaptation cost can be replaced by retrieval. Our retrieval-augmented policy is trained once on paired demonstrations from the target embodiment (query) and a cheaper embodiment (pool, e.g., human-hand video), then frozen. New tasks are added at deployment by appending pool-side demonstrations to a retrieval pool. The frozen policy conditions on retrieved trajectories at every control step, so new tasks are absorbed by indexing data rather than updating parameters. Fine-tuning is needed only to take on a new, unseen embodiment, not for each new task. We show that retrieval improves policies beyond a specific backbone, including standard VLA policies, but its effect is especially pronounced in Cosmos Policy, a video-generation-based world-action model (WAM). In this setting, retrieval supplies coarse task progression, while the WAM's future-image objective provides an additional visual consistency signal that strengthens the retrieval-conditioned actions. On PushT, we study how retrieval provides a reusable high-level motion prior for cross-embodiment generalization to unseen goal angles, while on RoboTwin 2.0 our method outperforms cross-embodiment baselines on unseen tasks, and we additionally demonstrate the method on a real robot.",
+   "firstShared": "2026-06-17",
+   "lastShared": "2026-06-17",
+   "shares": 1,
+   "topics": [
+    "VLA",
+    "비전·표현 학습"
+   ]
+  },
+  {
+   "id": "2606.12403",
+   "title": "World Pilot: Steering Vision-Language-Action Models with World-Action Priors",
+   "authors": [
+    "Zefu Lin",
+    "Rongxu Cui",
+    "Junjia Xu",
+    "Xiaojuan Jin",
+    "Wenling Li",
+    "Lue Fan",
+    "Zhaoxiang Zhang"
+   ],
+   "category": "cs.RO",
+   "published": "2026-06-10",
+   "abstract": "Vision-Language-Action (VLA) models inherit semantic grounding from large-scale pretraining and perform competently across in-distribution manipulation tasks. This grounding, however, is built on static image-text pairs, whereas manipulation is a continuous, contact-rich process whose dynamics this pretraining cannot capture. We present World Pilot, a VLA framework that augments the policy with priors from a World-Action Model (WAM), routed into the decision chain through two complementary pathways. Latent Steering conditions the perception layer on a scene-evolution latent, and Action Steering supplies an anticipated trajectory as a motion prior to the action generator. Together the two priors equip the VLA with an anticipated view of the scene and a trajectory-level motion hint alongside its semantic conditioning, and the scene-evolution prior remains effective even when supplied by a video-pretrained world model that has not been action-post-trained. World Pilot attains a state-of-the-art Total success rate of 84.7% on the LIBERO-Plus zero-shot OOD benchmark and the highest success rate on every real-robot setting across four manipulation tasks, with the largest margins under shifts in viewpoint, geometry, deformable state, and pose. Project Website: https://world-pilot.github.io/",
+   "firstShared": "2026-06-17",
+   "lastShared": "2026-06-17",
+   "shares": 1,
+   "topics": [
+    "VLA",
+    "월드 모델",
+    "손·조작",
+    "비전·표현 학습"
+   ]
+  },
+  {
    "id": "2606.19980",
    "title": "ENPIRE: Agentic Robot Policy Self-Improvement in the Real World",
    "authors": [
@@ -8833,6 +9201,89 @@
     "모방학습·정책",
     "손·조작",
     "LLM·에이전트"
+   ]
+  },
+  {
+   "id": "2605.26230",
+   "title": "Geometry-Aware Representation Denoising for Robust Multi-view 3D Reconstruction",
+   "authors": [
+    "Jin Hyeon Kim",
+    "Jaeeun Lee",
+    "Claire Kim",
+    "Kyoungjin Oh",
+    "Paul Hyunbin Cho",
+    "Jaewon Min",
+    "Yeji Choi",
+    "Jihye Park",
+    "Hyunhee Park",
+    "Minkyu Park",
+    "Seungryong Kim"
+   ],
+   "category": "cs.CV",
+   "published": "2026-05-25",
+   "abstract": "Multi-view 3D reconstruction has achieved remarkable progress with the advent of feed-forward 3D reconstruction models. However, these models are typically trained and evaluated under ideal, degradation-free imaging conditions, whereas real-world observations often contain degradations that differ significantly from such settings. Improving robustness for multi-view 3D reconstruction under degraded conditions therefore remains an important challenge. We present Geometry-Aware Representation Denoising (GARD), a novel framework that performs diffusion-based multi-view restoration directly in the feature space of a feed-forward 3D reconstruction model. This design exploits the geometry-aware feature representations of the 3D reconstructor to effectively recover accurate scene geometry. Furthermore, by employing an additional RGB image decoder, the refined representations can also be used to restore high-quality RGB images, thereby enabling the simultaneous recovery of 3D scene geometry and high-quality imagery. Comprehensive experiments on the Depth Anything 3 (DA3) benchmark demonstrate the effectiveness of the proposed GARD framework.",
+   "firstShared": "2026-06-16",
+   "lastShared": "2026-06-16",
+   "shares": 1,
+   "topics": [
+    "3D·SLAM",
+    "비전·표현 학습"
+   ]
+  },
+  {
+   "id": "2512.02006",
+   "title": "MV-TAP: Tracking Any Point in Multi-View Videos",
+   "authors": [
+    "Jahyeok Koo",
+    "Inès Hyeonsu Kim",
+    "Mungyeom Kim",
+    "Junghyun Park",
+    "Seohyun Park",
+    "Jaeyeong Kim",
+    "Jung Yi",
+    "Seokju Cho",
+    "Seungryong Kim"
+   ],
+   "category": "cs.CV",
+   "published": "2025-12-01",
+   "abstract": "Multi-view camera systems enable rich observations of complex real-world scenes, and understanding dynamic objects in multi-view settings has become central to various applications. In this work, we present MV-TAP, a novel point tracker that tracks points across multi-view videos of dynamic scenes by leveraging cross-view information. MV-TAP utilizes camera geometry and a cross-view attention mechanism to aggregate spatio-temporal information across views, enabling more complete and reliable trajectory estimation in multi-view videos. To support this task, we construct a large-scale synthetic training dataset and real-world evaluation sets tailored for multi-view tracking. Extensive experiments demonstrate that MV-TAP outperforms existing point-tracking methods on challenging benchmarks, establishing an effective baseline for advancing research in multi-view point tracking.",
+   "firstShared": "2026-06-16",
+   "lastShared": "2026-06-16",
+   "shares": 1,
+   "topics": [
+    "비전·표현 학습"
+   ]
+  },
+  {
+   "id": "2604.24833",
+   "title": "MotionBricks: Scalable Real-Time Motions with Modular Latent Generative Model and Smart Primitives",
+   "authors": [
+    "Tingwu Wang",
+    "Olivier Dionne",
+    "Michael De Ruyter",
+    "David Minor",
+    "Davis Rempe",
+    "Kaifeng Zhao",
+    "Mathis Petrovich",
+    "Ye Yuan",
+    "Chenran Li",
+    "Zhengyi Luo",
+    "Brian Robison",
+    "Xavier Blackwell",
+    "Bernardo Antoniazzi",
+    "Xue Bin Peng",
+    "Yuke Zhu",
+    "Simon Yuen"
+   ],
+   "category": "cs.RO",
+   "published": "2026-04-27",
+   "abstract": "Despite transformative advances in generative motion synthesis, real-time interactive motion control remains dominated by traditional techniques. In this work, we identify two key challenges in bridging research and production: 1) Real-time scalability: Industry applications demand real-time generation of a vast repertoire of motion skills, while generative methods exhibit significant degradation in quality and scalability under real-time computation constraints, and 2) Integration: Industry applications demand fine-grained multi-modal control involving velocity commands, style selection, and precise keyframes, a need largely unmet by existing text- or tag-driven models. To overcome these limitations, we introduce MotionBricks: a large-scale, real-time generative framework with a two-fold solution. First, we propose a large-scale modular latent generative backbone tailored for robust real-time motion generation, effectively modeling a dataset of over 350,000 motion clips with a single model. Second, we introduce smart primitives that provide a unified, robust, and intuitive interface for authoring both navigation and object interaction. Applications can be designed in a plug-and-play manner like assembling bricks without expert animation knowledge. Quantitatively, we show that MotionBricks produces state-of-the-art motion quality on open-source and proprietary datasets of various scales, while also achieving a real-time throughput of 15,000 FPS with 2ms latency. We demonstrate the flexibility and robustness of MotionBricks in a complete production-level animation demo, covering navigation and object-scene interaction across various styles with a unified model. To showcase our framework's application beyond animation, we deploy MotionBricks on the Unitree G1 humanoid robot to demonstrate its flexibility and generalization for real-time robotic control.",
+   "firstShared": "2026-06-16",
+   "lastShared": "2026-06-16",
+   "shares": 1,
+   "topics": [
+    "휴머노이드",
+    "이동·내비게이션"
    ]
   },
   {
@@ -8922,6 +9373,32 @@
    ]
   },
   {
+   "id": "2606.14218",
+   "title": "Universal Manipulation Exoskeleton: Learning Compliant Whole-body Policies with Real-time Torque Feedback",
+   "authors": [
+    "Litian Liang",
+    "Jingxi Xu",
+    "Xinda Qi",
+    "Yujun Cai",
+    "Houzhu Ding",
+    "Luqi Wang",
+    "Zhixin Sun",
+    "Jyh-Herng Chow",
+    "Ming Yang",
+    "Mark Cutkosky"
+   ],
+   "category": "cs.RO",
+   "published": "2026-06-12",
+   "abstract": "For robots to work safely in household environments, they need to be compliant and react to torque and force feedback during contact. However, the majority of existing data collection pipelines still lack the ability to capture force and torque data for learning active compliant policies. In this paper, we present Universal Manipulation Exoskeleton (UME), an upper-limb exoskeleton that provides real-time haptic torque feedback while recording whole-arm configurations and joint torque signals for teleoperation. With transparent torque feedback, human operators can even unsheathe kinematically constrained objects while blindfolded. UME is low-cost, lightweight, and portable. Equipped with an embedded IMU, it enables teleoperation for mobile manipulation. With our proposed universal retargeting algorithm, UME can teleoperate a range of robots, including the 7DoF OpenArm, 7DoF Franka, and 6DoF X-ARM. We demonstrate that this combination of capabilities enables learning bimanual, whole-body, and active compliant policies that operate effectively in highly constrained spaces. The learned robust autonomous policies achieve high success rates across a variety of tasks, including long-horizon mobile manipulation, force-mediated box flipping, visually occluded box pushing, and space-constrained tabletop manipulation. Videos, code, and additional information can be found at https://ume-exo.github.io.",
+   "firstShared": "2026-06-16",
+   "lastShared": "2026-06-16",
+   "shares": 1,
+   "topics": [
+    "손·조작",
+    "촉각"
+   ]
+  },
+  {
    "id": "2603.28090",
    "title": "To View Transform or Not to View Transform: NeRF-based Pre-training Perspective",
    "authors": [
@@ -8962,6 +9439,112 @@
    "topics": [
     "모방학습·정책",
     "손·조작"
+   ]
+  },
+  {
+   "id": "2606.13494",
+   "title": "NavWAM: A Navigation World Action Model for Goal-Conditioned Visual Navigation",
+   "authors": [
+    "Daichi Azuma",
+    "Taiki Miyanishi",
+    "Koya Sakamoto",
+    "Shuhei Kurita",
+    "Yaonan Zhu",
+    "Petr Khrapchenkov",
+    "Motoaki Kawanabe",
+    "Yusuke Iwasawa",
+    "Yutaka Matsuo"
+   ],
+   "category": "cs.RO",
+   "published": "2026-06-11",
+   "abstract": "Goal-conditioned visual navigation requires a robot to act under partial observability by anticipating how its motion will change the future egocentric view and whether that change brings it closer to the goal. Navigation world models provide such visual foresight, but they remain prediction modules that require an external planner to convert predicted futures into closed-loop control. We propose Navigation World Action Model (NavWAM), a diffusion-transformer policy that turns navigation world-model prediction into executable action by representing future observations, goal-progress values, and action chunks in a shared latent sequence. By learning future prediction jointly with the action and value targets that determine closed-loop behavior, NavWAM makes visual foresight directly usable for robot control. We build NavWAM through simulation pretraining and real-robot adaptation, and evaluate it on image-goal navigation against planning-based world models and a representative direct navigation policy. Across offline benchmarks and closed-loop real-robot deployment, NavWAM improves over planning-based world-model baselines in our evaluations while using the default policy mode without CEM-style action search. Project page: https://dachii-azm.github.io/navwam/",
+   "firstShared": "2026-06-15",
+   "lastShared": "2026-06-15",
+   "shares": 1,
+   "topics": [
+    "월드 모델",
+    "이동·내비게이션",
+    "비전·표현 학습"
+   ]
+  },
+  {
+   "id": "2605.18137",
+   "title": "Xiaomi Auto World Model: A Joint World Model Integrating Reconstruction and Generation for Autonomous Driving",
+   "authors": [
+    "Lijun Zhou",
+    "Hongcheng Luo",
+    "Zhenxin Zhu",
+    "Cheng Chi",
+    "Mingfei Tu",
+    "Kaixin Xiong",
+    "Lei Gong",
+    "Zhanqian Wu",
+    "Zehan Zhang",
+    "Fangzhen Li",
+    "Hao Li",
+    "Yingying Shen",
+    "Jiale He",
+    "Haohui Zhu",
+    "Shan Zhao",
+    "Kai Wang",
+    "Zhiwei Zhan",
+    "Yuechuan Pu",
+    "Kaiyuan Tan",
+    "Ruiling Yang",
+    "Xianqi Wang",
+    "Tianyi Yan",
+    "Jiawei Zhou",
+    "Lei Zhang",
+    "Jingyang Zhao",
+    "Xi Zhou",
+    "Chitian Sun",
+    "Chenming Wu",
+    "Jiong Deng",
+    "Hongwei Xie",
+    "Ming Lu",
+    "Kun Ma",
+    "Long Chen",
+    "Guang Chen",
+    "Hangjun Ye",
+    "Bing Wang",
+    "Haiyang Sun"
+   ],
+   "category": "cs.CV",
+   "published": "2026-05-18",
+   "abstract": "This report presents a unified technical system addressing the two core capabilities of world models for autonomous driving: world representation and world generation. For world representation, we propose WorldRec, a feed-forward reconstruction architecture driven by sparse scene queries. WorldRec initializes structured queries in 3D space, leveraging them to aggregate cross-view, cross-temporal features, thereby naturally enforcing spatial consistency across frames and yielding compact yet high-fidelity 3D Gaussian scene representations. For world generation, we propose WorldGen, a two-stage training framework of bidirectional pretraining followed by causal fine-tuning through three progressive stages (Teacher Forcing, ODE distillation, and DMD), enabling high-quality online causal video generation in as few as 4 denoising steps. Building on both modules, we further introduce the JWM, which deeply integrates WorldRec and WorldGen to achieve synergistic gains in generation stability, cross-frame consistency, and visual fidelity, providing a solid foundation for closed-loop simulation, data synthesis, and end-to-end training in autonomous driving.",
+   "firstShared": "2026-06-15",
+   "lastShared": "2026-06-15",
+   "shares": 1,
+   "video": {
+    "url": "https://www.youtube.com/watch?v=vhF9NC30NVc",
+    "title": "Rebuild a 10 s drive in 3D in about 10 s: Xiaomi's world model"
+   },
+   "topics": [
+    "월드 모델",
+    "자율주행",
+    "3D·SLAM",
+    "영상 생성"
+   ]
+  },
+  {
+   "id": "2606.13677",
+   "title": "Mana: Dexterous Manipulation of Articulated Tools",
+   "authors": [
+    "Zhao-Heng Yin",
+    "Guanya Shi",
+    "Pieter Abbeel",
+    "C. Karen Liu"
+   ],
+   "category": "cs.RO",
+   "published": "2026-06-11",
+   "abstract": "Articulated tool manipulation remains a major challenge in dexterous robotics due to the need to coordinate internal degrees of freedom and contact-rich interactions. While prior work has largely focused on rigid objects, articulated tool use remains underexplored because of its physical complexity and the difficulty of learning functional grasping and manipulation policies. We present Mana (Manipulation Animator), a general sim-to-real framework that reinterprets dexterous manipulation as an animation problem. Inspired by computer animation, Mana employs a coarse-to-fine pipeline that transforms procedurally-generated grasp keyframes into manipulation trajectories through motion planning and reinforcement learning. The data generation process is largely automatic, requiring only a few mouse clicks to specify functional affordances (<1 minute per tool). Across four articulated tools spanning different scales and joint types, Mana achieves zero-shot sim-to-real transfer for both grasping and in-hand manipulation, demonstrating a scalable approach to dexterous articulated tool use.",
+   "firstShared": "2026-06-15",
+   "lastShared": "2026-06-15",
+   "shares": 1,
+   "topics": [
+    "손·조작",
+    "시뮬레이션",
+    "강화학습"
    ]
   },
   {
@@ -9059,6 +9642,77 @@
    ]
   },
   {
+   "id": "2606.12579",
+   "title": "G-MAPP: GPU-accelerated Multi-Agent Planning and Perception for Reactive Motion Generation",
+   "authors": [
+    "Tanmay Bishnoi",
+    "Riddhiman Laha",
+    "Tobias Löw",
+    "Jose Alex Chandy",
+    "Luis F. C. Figueredo",
+    "Sami Haddadin"
+   ],
+   "category": "cs.RO",
+   "published": "2026-06-10",
+   "abstract": "Reactive motion generation in unstructured environments remains an open challenge in robotics. Due to the computational complexity of collision-free motion generation, existing methods either generate global trajectories for static scenarios, or employ models that make conservative assumptions about the environment. This paper identifies the primary bottleneck as the runtime performance demand of planning on high-fidelity environments, and the temporal integration between the perception and planning modules. Therefore, we propose a framework that does not compromise on runtime performance and world representations for perception and planning by accelerating world modeling and vector-field based planning using the GPU. This allows us to achieve faster parallel state exploration for quasi-global trajectory planning, and tighter coupling of the perception-action loop in real-time for dynamic cluttered environments with off-the-shelf depth sensors. We quantitatively evaluate the computation-time and success rate differences for the CPU and GPU versions of our planner, and perform qualitative evaluations of our coupled framework using real-world experiments on a 7-DoF Franka Emika robot. Experimental results demonstrate that our GPU-based framework achieves up to a 5x speedup over the CPU version and successfully avoids collisions across both trivial and challenging physical world scenarios.",
+   "firstShared": "2026-06-15",
+   "lastShared": "2026-06-15",
+   "shares": 1,
+   "topics": [
+    "월드 모델",
+    "계획·제어",
+    "LLM·에이전트"
+   ]
+  },
+  {
+   "id": "2606.12402",
+   "title": "DIRECT: When and Where Should You Allocate Test-Time Compute in Embodied Planners?",
+   "authors": [
+    "Jadelynn Dao",
+    "Milan Ganai",
+    "Yasmina Abukhadra",
+    "Ajay Sridhar",
+    "Mozhgan Nasr Azadani",
+    "Katie Luo",
+    "Clark Barrett",
+    "Jiajun Wu",
+    "Chelsea Finn",
+    "Marco Pavone"
+   ],
+   "category": "cs.RO",
+   "published": "2026-06-10",
+   "abstract": "Vision-Language Models (VLMs) are increasingly deployed as high-level planners for embodied agents, with an emerging strategy of scaling test-time compute to improve capability. However, we observe that doing so increases latency, token usage, and FLOPs while yielding uneven, often diminishing gains in downstream success, limiting where embodied agents can be deployed. We argue that choosing when and where to spend test-time compute is central to bringing frontier performance to the real world, and we can budget inference at the planning level. We introduce DIRECT, a routing framework that uses multimodal scene context to allocate compute at each step of a closed-loop agent, selecting a planner for every subtask, improving the success--cost Pareto frontier over fixed model selection. Across three dominant scaling axes, namely chain-of-thought depth, model size, and memory history, our experiments on VLABench and RoboMME show that test-time compute is not a uniform lever: different axes yield qualitatively distinct capability gains. We validate these insights on a physical Franka arm in a DROID setup spanning zero-shot manipulation and long-horizon chaining, where our router matches or exceeds a stronger model's success rate at up to 65% lower average latency. Ultimately, our results show that naively scaling test-time compute is wasteful, and DIRECT can provide frontier-level embodied planning at a fraction of the cost. Project page can be found at jadee-dao.github.io/direct/.",
+   "firstShared": "2026-06-13",
+   "lastShared": "2026-06-13",
+   "shares": 1,
+   "topics": [
+    "손·조작",
+    "계획·제어"
+   ]
+  },
+  {
+   "id": "2606.13652",
+   "title": "World Tracing: Generative Pixel-Aligned Geometry Beyond the Visible",
+   "authors": [
+    "Hao Zhang",
+    "Mohamed El Banani",
+    "Jen-Hao Cheng",
+    "Paul Zhang",
+    "Yi Hua",
+    "Ben Mildenhall",
+    "Christoph Lassner",
+    "Narendra Ahuja",
+    "Gengshan Yang"
+   ],
+   "category": "cs.CV",
+   "published": "2026-06-11",
+   "abstract": "Image-to-3D methods often trade off faithfulness and completeness: depth estimators are anchored to input pixels but stop at the visible surface, while image-to-3D models generate complete shapes that are often misaligned with the input. We introduce World Tracing, a generative pixel-aligned geometry representation that predicts 3D points aligned with observed pixels while completing geometry beyond the visible surface. For each input pixel, World Tracing predicts an ordered stack of camera-space 3D points, where the first layer represents the visible surface and subsequent layers represent front-to-back intersections with occluded surfaces. We instantiate this representation with a world-tracing diffusion transformer, WT-DiT, which treats multiple geometry layers as separate denoising tokens coupled through factorized and global attention. WT-DiT is trained with pixel-space flow matching and a mixed noise schedule that balances visible-surface reconstruction with occluded-geometry generation. World Tracing achieves strong performance on visible-surface reconstruction and complete geometry generation across object, scene, and dynamic benchmarks, outperforming both depth predictors and image-to-3D generators. It also preserves 2D-to-3D correspondence, enabling text-driven 3D scene editing, geometry-conditioned novel-view video synthesis, and training-free integration with textured-mesh generators.",
+   "firstShared": "2026-06-13",
+   "lastShared": "2026-06-13",
+   "shares": 1,
+   "topics": []
+  },
+  {
    "id": "2306.08640",
    "title": "AssistGPT: A General Multi-modal Assistant that can Plan, Execute, Inspect, and Learn",
    "authors": [
@@ -9077,6 +9731,31 @@
    "lastShared": "2026-06-12",
    "shares": 1,
    "topics": []
+  },
+  {
+   "id": "2512.04069",
+   "title": "SpaceTools: Tool-Augmented Spatial Reasoning via Double Interactive RL",
+   "authors": [
+    "Siyi Chen",
+    "Mikaela Angelina Uy",
+    "Chan Hee Song",
+    "Faisal Ladhak",
+    "Adithyavairavan Murali",
+    "Qing Qu",
+    "Stan Birchfield",
+    "Valts Blukis",
+    "Jonathan Tremblay"
+   ],
+   "category": "cs.CV",
+   "published": "2025-12-03",
+   "abstract": "Vision Language Models (VLMs) demonstrate strong qualitative visual understanding, but struggle with metrically precise spatial reasoning required for embodied applications. The agentic paradigm promises that VLMs can use a wide variety of tools that could augment these capabilities, such as depth estimators, segmentation models, and pose estimators. Yet it remains an open challenge how to realize this vision without solely relying on handcrafted prompting strategies or enforcing fixed, predefined tool pipelines that limit VLMs' ability to discover optimal tool-use patterns. Reinforcement Learning could overcome this gap, but has so far been limited to reasoning with a single visual tool due to the large search space in multi-tool reasoning. We introduce Double Interactive Reinforcement Learning (DIRL), a two-phase training framework where VLMs learn to coordinate multiple tools through interactive exploration and feedback. In the teaching phase, we combine demonstrations from a single tool specialist trained via interactive RL with traces from a frontier model using all tools. In the exploration phase, the model further refines multi-tool coordination through continued RL. Our model, SpaceTools, with tool-augmented spatial reasoning ability, achieves state-of-the-art performance on spatial understanding benchmarks (RoboSpatial-Home, BLINK, BOP-ASK) and demonstrates reliable real-world manipulation using a 7-DOF robot as a tool. DIRL provides substantial improvements over the vanilla SFT (+12% on RoboSpatial) and RL (+16% on RoboSpatial) baselines. Project page: https://spacetools.github.io/.",
+   "firstShared": "2026-06-12",
+   "lastShared": "2026-06-12",
+   "shares": 1,
+   "topics": [
+    "손·조작",
+    "강화학습"
+   ]
   },
   {
    "id": "2510.07181",
@@ -9101,6 +9780,33 @@
    "topics": [
     "손·조작",
     "비전·표현 학습",
+    "LLM·에이전트"
+   ]
+  },
+  {
+   "id": "2606.13673",
+   "title": "SpatialClaw: Rethinking Action Interface for Agentic Spatial Reasoning",
+   "authors": [
+    "Seokju Cho",
+    "Ryo Hachiuma",
+    "Abhishek Badki",
+    "Hang Su",
+    "Byung-Kwan Lee",
+    "Chan Hee Song",
+    "Sifei Liu",
+    "Subhashree Radhakrishnan",
+    "Seungryong Kim",
+    "Yu-Chiang Frank Wang",
+    "Min-Hung Chen"
+   ],
+   "category": "cs.CV",
+   "published": "2026-06-11",
+   "abstract": "Spatial reasoning, the ability to determine where objects are, how they relate, and how they move in 3D, remains a fundamental challenge for vision-language models (VLMs). Tool-augmented agents attempt to address this by augmenting VLMs with specialist perception modules, yet their effectiveness is bounded by the action interface through which those tools are invoked. In this work, we study how the design of this interface shapes the agent's capacity for open-ended spatial reasoning. Existing spatial agents either employ single-pass code execution, which commits to a full analysis strategy before any intermediate result is observed, or rely on a structured tool-call interface that often offers less flexibility for freely composing operations or tailoring the analysis to each task. Both designs offer limited flexibility for open-ended, complex 3D/4D spatial reasoning. We therefore propose SpatialClaw, a training-free framework for spatial reasoning that adopts code as the action interface. SpatialClaw maintains a stateful Python kernel pre-loaded with input frames and a suite of perception and geometry primitives, letting a VLM-backed agent write one executable cell per step conditioned on all prior outputs, enabling the agent to flexibly compose and manipulate perception results and adapt its analysis to both intermediate text and visual observations and the demands of each problem. Evaluated across 20 spatial reasoning benchmarks spanning a broad range of static and dynamic 3D/4D spatial reasoning tasks, SpatialClaw achieves 59.9% average accuracy, outperforming the recent spatial agent by +11.2 points, with consistent gains across six VLM backbones from two model families without any benchmark- or model-specific adaptation.",
+   "firstShared": "2026-06-12",
+   "lastShared": "2026-06-12",
+   "shares": 1,
+   "topics": [
+    "손·조작",
     "LLM·에이전트"
    ]
   },
@@ -10974,11 +11680,61 @@
    "topics": []
   },
   {
+   "url": "https://csi-dgist.github.io/ros2probe-page/",
+   "title": "ros2probe · Non-intrusive Observability for ROS 2",
+   "firstShared": "2026-06-29",
+   "lastShared": "2026-06-29",
+   "shares": 1,
+   "topics": []
+  },
+  {
+   "url": "https://dagroup-pku.github.io/PhysisForcing.github.io/",
+   "title": "PhysisForcing",
+   "firstShared": "2026-06-29",
+   "lastShared": "2026-06-29",
+   "shares": 1,
+   "topics": [
+    "손·조작"
+   ]
+  },
+  {
+   "url": "https://graph-robots.github.io/graph-as-policy-anonymous/",
+   "title": "GaP — Graph-as-Policy",
+   "firstShared": "2026-06-22",
+   "lastShared": "2026-06-22",
+   "shares": 1,
+   "topics": []
+  },
+  {
+   "url": "https://graph-robots.github.io/graph-as-policy/docs/index.html",
+   "title": "GaP — Graph-as-Policy — graph-as-policy documentation",
+   "firstShared": "2026-06-22",
+   "lastShared": "2026-06-22",
+   "shares": 1,
+   "topics": []
+  },
+  {
    "url": "https://efficientwam.github.io/",
    "title": "Efficient-WAM",
    "firstShared": "2026-06-20",
    "lastShared": "2026-10-05",
    "shares": 2,
+   "topics": []
+  },
+  {
+   "url": "https://nvlabs.github.io/curobo/latest/",
+   "title": "cuRobo",
+   "firstShared": "2026-06-19",
+   "lastShared": "2026-06-19",
+   "shares": 1,
+   "topics": []
+  },
+  {
+   "url": "https://selen-suyue.github.io/WoGNet/",
+   "title": "WoG",
+   "firstShared": "2026-06-18",
+   "lastShared": "2026-06-18",
+   "shares": 1,
    "topics": []
   },
   {
@@ -10990,6 +11746,14 @@
    "topics": [
     "3D·SLAM"
    ]
+  },
+  {
+   "url": "https://mind-omni.github.io/",
+   "title": "Mind-Omni",
+   "firstShared": "2026-06-15",
+   "lastShared": "2026-06-15",
+   "shares": 1,
+   "topics": []
   }
  ]
 }
