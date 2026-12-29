@@ -1,8 +1,80 @@
 {
- "updated": "2026-12-29T00:56:30.766Z",
+ "updated": "2026-12-29T02:56:49.449Z",
  "source": "arXiv API metadata (CC0); papers shared in a Korean Physical AI open chat",
- "count": 436,
+ "count": 439,
  "papers": [
+  {
+   "id": "2612.18627",
+   "title": "Lento 1.0: Unlocking Real-time Generalist Robot-Use Agents via Minimal-Complete Interfaces",
+   "authors": [
+    "Yixian Zhang",
+    "Yi Nie",
+    "Zuojun Li",
+    "Huanming Zhang",
+    "Jing Wei",
+    "Zhipeng Hu",
+    "Wenbo Li",
+    "Jiakai Zhou",
+    "Ke Cheng",
+    "Xu Fu",
+    "Zhijun Chen",
+    "Chunyang Zhu",
+    "Xin Xu",
+    "Jiaji Rao",
+    "Xi Luo",
+    "Lei Ke",
+    "Wenhao Tang",
+    "Qiuyi Gu",
+    "Xu Chen",
+    "Rui Ao",
+    "Kangyu Li",
+    "Minhang Huang",
+    "Chao Chen",
+    "Yuzhuo Miao",
+    "Jialin Zhang",
+    "Baodong Wu",
+    "Quanlu Zhang",
+    "Boxun Li",
+    "Wenbo Ding",
+    "Yu Wang",
+    "Feng Gao",
+    "Chao Yu"
+   ],
+   "category": "cs.RO",
+   "published": "2026-12-11",
+   "abstract": "Robot-use agents (RUAs) built on large proprietary vision-language models (VLMs) generalize beyond specialist visuomotor policies, yet remain too slow for real-time control due to remote APIs, verbose chain-of-thought (CoT) code, and growing visual histories. Compact open-weight VLMs run far faster but lag sharply on manipulation, while direct training over unconstrained coding obscures what drives generalist control. We study the action-and-feedback layer between a VLM and robot hardware, termed the Agent-Robot Interface (ARI), and uncover a bias-variance trade-off. Missing primitives or closed-loop feedback cause approximation bias, whereas redundant APIs and unconstrained coding inflate finite-data learning variance. Balancing both reveals an inverted-U effect of ARIs favoring a Minimal-Complete ARI (Min ARI) regime near expressivity saturation. Within this regime, manipulation reduces to core primitives governed by semantic-spatial grounding, 3D relative motion, and closed-loop self-correction, enabling zero-shot transfer to unseen benchmarks and physical robots. Guided by these findings, we introduce Lento 1.0, an open-weight RUA built on Qwen3.8-27B at a concrete Min ARI via pure-simulation closed-loop SFT on 6.6k trajectories without RL or real-robot data. Lento internalizes all three capabilities without explicit CoT over compact structured inputs and outputs. At runtime, RUAInfer combines cloud and cloud-edge acceleration to cut turn-to-turn latency. Across eight simulation benchmarks spanning four seen and six unseen splits, six general multimodal benchmarks, and three physical robots covering cluttered manipulation, disturbance recovery, and unseen tasks such as Sudoku, Lento outperforms open-weight RUAs and approaches GPT-6 Astra while preserving general knowledge, achieving 0.89s network-excluded real-world end-to-end latency, over 10x faster than GPT-6 Astra.",
+   "firstShared": "2026-12-29",
+   "lastShared": "2026-12-29",
+   "shares": 1,
+   "topics": [
+    "모방학습·정책",
+    "손·조작",
+    "LLM·에이전트"
+   ]
+  },
+  {
+   "id": "2612.33472",
+   "title": "No Single Recipe: Agentic Configuration Selection for Post-Training Vision-Language-Action Policies",
+   "authors": [
+    "Zirui Li",
+    "Yujie Yan",
+    "Haoran Xu",
+    "Yangang Ren",
+    "Ziwei Liu",
+    "Chen Lv"
+   ],
+   "category": "cs.RO",
+   "published": "2026-12-20",
+   "abstract": "Supervised post-training can teach a generalist vision-language-action (VLA) policy a new task at the cost of prior skills. We present CHEF, to our knowledge the first agentic method to select post-training configurations for generalist VLA policies by estimating forgetting without rollouts. For each task, a large language model (LLM) agent proposes how to combine and tune remedies for forgetting. A fixed rule keeps candidates that match or exceed the best fixed remedy's success on development layouts. It then selects the one with the smallest rise in flow-matching loss on stored demonstrations of prior tasks. Our preregistered tests used $π_{0.5}$ fine-tuned on LIBERO and data from repair programs written by a coding agent. Fixed remedies ranked differently across the three object-swap tasks. On average, CHEF learned more and forgot less than naive fine-tuning. Against the best fixed remedy and random search, CHEF achieved non-inferior learning and higher retention at about a third of random search's probe compute. CHEF's per-task settings also improved sequential learning over naive fine-tuning, whereas a single recipe distilled from them yielded little learning on three new tasks.",
+   "firstShared": "2026-12-29",
+   "lastShared": "2026-12-29",
+   "shares": 1,
+   "topics": [
+    "VLA",
+    "비전·표현 학습",
+    "LLM·에이전트"
+   ]
+  },
   {
    "id": "2612.41434",
    "title": "ProDigi: Towards Generalized Dexterous Manipulation with Agentic Policies",
@@ -9215,6 +9287,27 @@
    ]
   },
   {
+   "id": "2606.12603",
+   "title": "From Imitation to Alignment: Human-Preference Flow Policies for Long-Horizon Sidewalk Navigation",
+   "authors": [
+    "Honglin He",
+    "Zhizheng Liu",
+    "Yukai Ma",
+    "Bolei Zhou"
+   ],
+   "category": "cs.RO",
+   "published": "2026-06-10",
+   "abstract": "Autonomous long-horizon sidewalk navigation is essential for micro-mobility applications such as robotic food delivery and assistive electronic wheelchairs. Unlike autonomous driving on the road, long-horizon sidewalk navigation requires precise maneuvering through unpredictable sidewalk terrains and pedestrians, with a lightweight perception stack as minimal as a single monocular RGB camera. While imitation learning (IL) from demonstrations offers a practical solution, the resulting autopilot policy often suffers from compounding errors, a lack of social compliance on sidewalks, and deficiencies in counterfactual reasoning to handle complex situations. To address these challenges, we introduce FlowPilot, a mapless navigation policy that achieves robust and efficient long-horizon navigation performance using only a monocular RGB camera. We first propose to use anchored flow matching as an action representation for policy pre-training on large-scale robot fleet data and to capture the diverse, complex, multimodal distribution of sidewalk navigation behaviors. To bridge the gap between imitation and alignment, we further design a human-in-the-loop preference learning scheme to tune the policy on a small amount of human intervention data. It strengthens the model's counterfactual reasoning and social compliance on sidewalks. We evaluate FlowPilot through extensive simulation and real-world experiments in diverse sidewalk environments. FlowPilot achieves 42% success rate and 66% route completion in simulation, while FlowPilot-HP further improves real-world robustness and social compliance, reducing IR by 40.0% and NIR by 52.1% relative to the base model.",
+   "firstShared": "2026-06-17",
+   "lastShared": "2026-06-17",
+   "shares": 1,
+   "topics": [
+    "모방학습·정책",
+    "이동·내비게이션",
+    "자율주행"
+   ]
+  },
+  {
    "id": "2606.19980",
    "title": "ENPIRE: Agentic Robot Policy Self-Improvement in the Real World",
    "authors": [
@@ -11856,8 +11949,8 @@
    "url": "https://robot-opensauce.github.io/",
    "title": "OpenSauce · From My Robot to Yours",
    "firstShared": "2026-12-16",
-   "lastShared": "2026-12-16",
-   "shares": 1,
+   "lastShared": "2026-12-29",
+   "shares": 2,
    "topics": []
   },
   {
